@@ -1,0 +1,297 @@
+﻿[
+    {
+        "id":  "exam_ielts",
+        "examName":  "IELTS Academic \u0026 General Training",
+        "examNameBn":  "à¦†à¦‡à¦‡à¦à¦²à¦Ÿà¦¿à¦à¦¸ (IELTS Academic \u0026 General Training)",
+        "badge":  "Band 0â€“9.0",
+        "durationMinutes":  15,
+        "overviewEn":  "Comprehensive preparation across Listening (4 parts), Reading (3 passages / 40 questions), Writing (Task 1 Data/Letter \u0026 Task 2 Essay), and Speaking (3-part interview). All practice items below are original Wordly study materials.",
+        "overviewBn":  "à¦²à¦¿à¦¸à§‡à¦¨à¦¿à¦‚, à¦°à¦¿à¦¡à¦¿à¦‚, à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚ (à¦Ÿà¦¾à¦¸à§à¦• à§§ à¦“ à¦Ÿà¦¾à¦¸à§à¦• à§¨) à¦à¦¬à¦‚ à¦¸à§à¦ªà¦¿à¦•à¦¿à¦‚â€”à¦à¦‡ à§ªà¦Ÿà¦¿ à¦®à¦¡à¦¿à¦‰à¦²à§‡ à¦¬à§à¦¯à¦¾à¦¨à§à¦¡ à§­.à§«â€“à§®.à§«+ à¦ªà¦¾à¦“à§Ÿà¦¾à¦° à¦ªà§‚à¦°à§à¦£à¦¾à¦™à§à¦— à¦ªà§à¦°à¦¸à§à¦¤à§à¦¤à¦¿à¥¤ (à¦¸à¦•à¦² à¦…à¦¨à§à¦¶à§€à¦²à¦¨à§€ Wordly-à¦à¦° à¦¨à¦¿à¦œà¦¸à§à¦¬ à¦®à§Œà¦²à¦¿à¦• à¦¶à¦¿à¦•à§à¦·à¦¾ à¦‰à¦ªà¦•à¦°à¦£)à¥¤",
+        "rubric":  [
+                       {
+                           "criterion":  "Task Achievement / Response (25%)",
+                           "descEn":  "Fully addresses all parts of the prompt with a clear, developed position.",
+                           "descBn":  "à¦ªà§à¦°à¦¶à§à¦¨à§‡à¦° à¦ªà§à¦°à¦¤à¦¿à¦Ÿà¦¿ à¦…à¦‚à¦¶à§‡à¦° à¦¯à¦¥à¦¾à¦¯à¦¥ à¦‰à¦¤à§à¦¤à¦° à¦à¦¬à¦‚ à¦¸à§à¦¸à§à¦ªà¦·à§à¦Ÿ à¦“ à¦¸à§à¦—à¦ à¦¿à¦¤ à¦…à¦¬à¦¸à§à¦¥à¦¾à¦¨ à¦¤à§à¦²à§‡ à¦§à¦°à¦¾à¥¤"
+                       },
+                       {
+                           "criterion":  "Coherence and Cohesion (25%)",
+                           "descEn":  "Logical paragraphing and seamless use of cohesive devices without mechanical overuse.",
+                           "descBn":  "à¦¯à§Œà¦•à§à¦¤à¦¿à¦• à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦ à¦¬à¦¿à¦¨à§à¦¯à¦¾à¦¸ à¦à¦¬à¦‚ à¦¸à¦‚à¦¯à§‹à¦œà¦• à¦¶à¦¬à§à¦¦à§‡à¦° à¦¸à§à¦¬à¦¾à¦­à¦¾à¦¬à¦¿à¦• à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦°à¥¤"
+                       },
+                       {
+                           "criterion":  "Lexical Resource (25%)",
+                           "descEn":  "Wide range of precise academic vocabulary and natural collocations.",
+                           "descBn":  "à¦‰à¦¨à§à¦¨à¦¤ à¦“ à¦ªà§à¦°à¦¾à¦¸à¦™à§à¦—à¦¿à¦• à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦¶à¦¬à§à¦¦à¦­à¦¾à¦£à§à¦¡à¦¾à¦° à¦à¦¬à¦‚ à¦¸à¦ à¦¿à¦• Collocation-à¦à¦° à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦°à¥¤"
+                       },
+                       {
+                           "criterion":  "Grammatical Range \u0026 Accuracy (25%)",
+                           "descEn":  "Flexible mix of complex structures with majority error-free sentences.",
+                           "descBn":  "à¦¸à¦°à¦², à¦œà¦Ÿà¦¿à¦² à¦“ à¦¯à§Œà¦—à¦¿à¦• à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¨à¦¿à¦°à§à¦­à§à¦² à¦“ à¦¬à§ˆà¦šà¦¿à¦¤à§à¦°à§à¦¯à¦®à§Ÿ à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦°à¥¤"
+                       }
+                   ],
+        "modelWriting":  {
+                             "promptEn":  "Writing Task 2: Some people believe universities should focus solely on practical job skills, while others argue higher education should foster broad critical inquiry. Discuss both views and give your opinion.",
+                             "promptBn":  "à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚ à¦Ÿà¦¾à¦¸à§à¦• à§¨: à¦…à¦¨à§‡à¦•à§‡ à¦®à¦¨à§‡ à¦•à¦°à§‡à¦¨ à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿà§‡à¦° à¦‰à¦šà¦¿à¦¤ à¦•à§‡à¦¬à¦² à¦•à¦°à§à¦®à¦®à§à¦–à§€ à¦¦à¦•à§à¦·à¦¤à¦¾à¦° à¦“à¦ªà¦° à¦œà§‹à¦° à¦¦à§‡à¦“à§Ÿà¦¾, à¦†à¦¬à¦¾à¦° à¦…à¦¨à§à¦¯à¦¦à§‡à¦° à¦®à¦¤à§‡ à¦‰à¦šà§à¦šà¦¶à¦¿à¦•à§à¦·à¦¾à¦° à¦²à¦•à§à¦·à§à¦¯ à¦¹à¦“à§Ÿà¦¾ à¦‰à¦šà¦¿à¦¤ à¦¬à§à¦¯à¦¾à¦ªà¦• à¦šà¦¿à¦¨à§à¦¤à¦¾à¦¶à§€à¦²à¦¤à¦¾ à¦“ à¦œà§à¦žà¦¾à¦¨à¦šà¦°à§à¦šà¦¾à¥¤ à¦‰à¦­à§Ÿ à¦®à¦¤ à¦†à¦²à§‹à¦šà¦¨à¦¾ à¦•à¦°à§‡ à¦†à¦ªà¦¨à¦¾à¦° à¦®à¦¤à¦¾à¦®à¦¤ à¦¦à¦¿à¦¨à¥¤",
+                             "modelAnswerEn":  "While vocational readiness is an undeniable priority in a competitive global economy, reducing universities to mere training centers would impoverish intellectual progress. I contend that higher education must integrate practical competencies with foundational critical inquiry.\n\nOn the one hand, equipping graduates with industry-aligned technical skills facilitates immediate employability. Fields such as software engineering and clinical medicine demand rigorous hands-on proficiency. Nevertheless, technical tools become obsolete rapidly; it is analytical adaptabilityâ€”cultivated through theoretical and humanistic studyâ€”that enables professionals to innovate when industries transform.",
+                             "guidanceBn":  "à¦‰à¦¤à§à¦¤à¦° à¦—à¦ à¦¨à§‡à¦° à¦•à§Œà¦¶à¦² (Band 8.5 Structure):\nà§§. Introduction: à¦‰à¦­à§Ÿ à¦®à¦¤à¦•à§‡ Paraphrase à¦•à¦°à§‡ à§¨à§Ÿ à¦¬à¦¾à¦•à§à¦¯à§‡à¦‡ à¦¨à¦¿à¦œà§‡à¦° à¦¸à§à¦¸à§à¦ªà¦·à§à¦Ÿ Thesis Statement (\u0027I contend that...\u0027) à¦¦à§‡à¦“à§Ÿà¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤\nà§¨. Body Paragraph: à¦à¦• à¦ªà¦•à§à¦·à§‡à¦° à¦¯à§à¦•à§à¦¤à¦¿ à¦¸à§à¦¬à§€à¦•à¦¾à¦° à¦•à¦°à§‡ (\u0027On the one hand...\u0027) à¦ªà¦°à¦•à§à¦·à¦£à§‡à¦‡ \u0027Nevertheless\u0027 à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦¨à¦¿à¦œà§‡à¦° à¦®à§‚à¦² à¦…à¦¬à¦¸à§à¦¥à¦¾à¦¨à§‡à¦° à¦ªà¦•à§à¦·à§‡ à¦—à¦­à§€à¦°à¦¤à¦° à¦¯à§à¦•à§à¦¤à¦¿ à¦‰à¦ªà¦¸à§à¦¥à¦¾à¦ªà¦¨ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤"
+                         },
+        "mockQuestions":  [
+                              {
+                                  "id":  "ielts_q1",
+                                  "skill":  "Reading / True-False-Not Given",
+                                  "question":  "Passage Statement: \u0027Although urban vertical farms reduce water usage by up to 90%, their high electricity demand for artificial LED lighting remains a barrier to widespread adoption.\u0027\nClaim: Vertical farms consume less electricity than traditional open-field farms.",
+                                  "questionBn":  "à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡à¦° à¦¤à¦¥à§à¦¯à§‡à¦° à¦­à¦¿à¦¤à§à¦¤à¦¿à¦¤à§‡ à¦¨à¦¿à¦šà§‡à¦° à¦¦à¦¾à¦¬à¦¿à¦Ÿà¦¿ à¦¯à¦¾à¦šà¦¾à¦‡ à¦•à¦°à§à¦¨: \u0027à¦­à¦¾à¦°à§à¦Ÿà¦¿à¦•à§à¦¯à¦¾à¦² à¦«à¦¾à¦°à§à¦® à¦ªà§à¦°à¦šà¦²à¦¿à¦¤ à¦–à§‹à¦²à¦¾ à¦®à¦¾à¦ à§‡à¦° à¦–à¦¾à¦®à¦¾à¦°à§‡à¦° à¦šà§‡à§Ÿà§‡ à¦•à¦® à¦¬à¦¿à¦¦à§à¦¯à§à§Ž à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§‡à¥¤\u0027",
+                                  "options":  [
+                                                  "TRUE",
+                                                  "FALSE",
+                                                  "NOT GIVEN",
+                                                  "PARTIALLY TRUE"
+                                              ],
+                                  "correctIndex":  1,
+                                  "explanationEn":  "FALSE â€” The text states that vertical farms have a \u0027high electricity demand for artificial LED lighting\u0027, contradicting the claim.",
+                                  "explanationBn":  "FALSE â€” à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡ à¦¸à§à¦ªà¦·à§à¦Ÿ à¦¬à¦²à¦¾ à¦¹à§Ÿà§‡à¦›à§‡ à¦•à§ƒà¦¤à§à¦°à¦¿à¦® LED à¦²à¦¾à¦‡à¦Ÿà§‡à¦° à¦œà¦¨à§à¦¯ à¦ªà§à¦°à¦šà§à¦° à¦¬à¦¿à¦¦à§à¦¯à§à¦¤à§‡à¦° à¦ªà§à¦°à§Ÿà§‹à¦œà¦¨ à¦¹à§Ÿ, à¦¯à¦¾ à¦ªà§à¦°à¦¦à¦¤à§à¦¤ à¦¦à¦¾à¦¬à¦¿à¦° à¦¬à¦¿à¦ªà¦°à§€à¦¤à¥¤"
+                              },
+                              {
+                                  "id":  "ielts_q2",
+                                  "skill":  "Writing / Lexical Resource",
+                                  "question":  "Which sentence best demonstrates Band 8+ Academic Register for IELTS Writing Task 1?",
+                                  "questionBn":  "IELTS Writing Task 1-à¦à¦° à¦œà¦¨à§à¦¯ à¦•à§‹à¦¨ à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿ Band 8+ à¦®à¦¾à¦¨à§‡à¦° à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦­à¦¾à¦·à¦¾ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦›à§‡?",
+                                  "options":  [
+                                                  "Solar energy went up a lot from 2010 to 2025.",
+                                                  "Solar power generation experienced a threefold surge between 2010 and 2025.",
+                                                  "People used way more solar energy in 2025 than before.",
+                                                  "The line of solar energy climbed up very big."
+                                              ],
+                                  "correctIndex":  1,
+                                  "explanationEn":  "\u0027Experienced a threefold surge between 2010 and 2025\u0027 uses precise academic lexis and formal data description.",
+                                  "explanationBn":  "\u0027experienced a threefold surge\u0027 (à¦¤à¦¿à¦¨à¦—à§à¦£ à¦¬à§ƒà¦¦à§à¦§à¦¿ à¦ªà§‡à§Ÿà§‡à¦›à§‡) à¦ªà§à¦°à¦®à¦¿à¦¤ à¦“ à¦¸à§à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦¡à§‡à¦Ÿà¦¾ à¦¬à¦°à§à¦£à¦¨à¦¾à¦° à¦‰à§Žà¦•à§ƒà¦·à§à¦Ÿ à¦‰à¦¦à¦¾à¦¹à¦°à¦£à¥¤"
+                              },
+                              {
+                                  "id":  "ielts_q3",
+                                  "skill":  "Grammar / Cohesion",
+                                  "question":  "Select the grammatically accurate complex sentence:",
+                                  "questionBn":  "à¦¬à§à¦¯à¦¾à¦•à¦°à¦£à¦—à¦¤à¦­à¦¾à¦¬à§‡ à¦¸à¦®à§à¦ªà§‚à¦°à§à¦£ à¦¸à¦ à¦¿à¦• à¦œà¦Ÿà¦¿à¦² à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿ à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨ à¦•à¦°à§à¦¨:",
+                                  "options":  [
+                                                  "Despite public transport is affordable, private car ownership continues to rise.",
+                                                  "Although public transport is affordable, yet private car ownership continues to rise.",
+                                                  "Notwithstanding the affordability of public transport, private car ownership continues to rise.",
+                                                  "However public transport is affordable, private car ownership rises."
+                                              ],
+                                  "correctIndex":  2,
+                                  "explanationEn":  "\u0027Notwithstanding + noun phrase\u0027 is grammatically correct. (\u0027Despite\u0027 cannot take a finite clause directly, and \u0027Although... yet\u0027 is redundant).",
+                                  "explanationBn":  "\u0027Notwithstanding + Noun Phrase\u0027 à¦¸à¦®à§à¦ªà§‚à¦°à§à¦£ à¦¶à§à¦¦à§à¦§à¥¤ (\u0027Despite\u0027-à¦à¦° à¦ªà¦°à§‡ à¦¸à¦°à¦¾à¦¸à¦°à¦¿ Clause à¦¬à¦¸à§‡ à¦¨à¦¾ à¦à¦¬à¦‚ \u0027Although\u0027-à¦à¦° à¦¸à¦¾à¦¥à§‡ \u0027yet\u0027 à¦¬à¦¸à§‡ à¦¨à¦¾)à¥¤"
+                              }
+                          ]
+    },
+    {
+        "id":  "exam_toefl_pte_det",
+        "examName":  "TOEFL iBT, PTE Academic \u0026 Duolingo English Test",
+        "examNameBn":  "TOEFL iBT, PTE Academic à¦à¦¬à¦‚ Duolingo English Test (DET)",
+        "badge":  "TOEFL 0â€“120 | PTE 10â€“90 | DET 10â€“160",
+        "durationMinutes":  15,
+        "overviewEn":  "Integrated academic readiness for computer-adaptive and university-admission proficiency exams: TOEFL Academic Discussion \u0026 Integrated Reading-Listening-Writing, PTE Read Aloud / Summarize Written Text, and DET Interactive Reading \u0026 Read-and-Complete.",
+        "overviewBn":  "à¦•à¦®à§à¦ªà¦¿à¦‰à¦Ÿà¦¾à¦°-à¦­à¦¿à¦¤à§à¦¤à¦¿à¦• à¦†à¦¨à§à¦¤à¦°à§à¦œà¦¾à¦¤à¦¿à¦• à¦­à¦¾à¦·à¦¾ à¦¦à¦•à§à¦·à¦¤à¦¾ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦° à¦ªà§à¦°à¦¸à§à¦¤à§à¦¤à¦¿: TOEFL-à¦à¦° Integrated Writing à¦“ Academic Discussion, PTE-à¦à¦° à¦à¦• à¦¬à¦¾à¦•à§à¦¯à§‡ à¦¸à¦¾à¦°à¦¸à¦‚à¦•à§à¦·à§‡à¦ª (Summarize Written Text) à¦à¦¬à¦‚ Duolingo-à¦à¦° à¦‡à¦¨à§à¦Ÿà¦¾à¦°à§‡à¦•à§à¦Ÿà¦¿à¦­ à¦°à¦¿à¦¡à¦¿à¦‚à¥¤",
+        "rubric":  [
+                       {
+                           "criterion":  "Integrated Synthesis",
+                           "descEn":  "Accurately connects points from the lecture with the reading passage without copying.",
+                           "descBn":  "à¦°à¦¿à¦¡à¦¿à¦‚ à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦ à¦à¦¬à¦‚ à¦²à§‡à¦•à¦šà¦¾à¦°à§‡à¦° à¦ªà§Ÿà§‡à¦¨à§à¦Ÿà¦—à§à¦²à§‹à¦° à¦®à¦§à§à¦¯à§‡ à¦¨à¦¿à¦°à§à¦­à§à¦² à¦¸à¦‚à¦¯à§‹à¦— à¦¸à§à¦¥à¦¾à¦ªà¦¨à¥¤"
+                       },
+                       {
+                           "criterion":  "Syntactic Variety \u0026 Conciseness",
+                           "descEn":  "Constructs complex, single-sentence summaries (5â€“75 words for PTE) with accurate punctuation.",
+                           "descBn":  "à¦¸à¦ à¦¿à¦• à¦¬à¦¿à¦°à¦¾à¦®à¦šà¦¿à¦¹à§à¦¨ à¦“ à¦œà¦Ÿà¦¿à¦² à¦¬à¦¾à¦•à§à¦¯ à¦—à¦ à¦¨à§‡à¦° à¦®à¦¾à¦§à§à¦¯à¦®à§‡ à¦¸à¦‚à¦•à§à¦·à¦¿à¦ªà§à¦¤ à¦“ à¦¨à¦¿à¦°à§à¦­à§à¦² à¦¸à¦¾à¦°à¦¸à¦‚à¦•à§à¦·à§‡à¦ª à¦¤à§ˆà¦°à¦¿à¥¤"
+                       }
+                   ],
+        "modelWriting":  {
+                             "promptEn":  "PTE Summarize Written Text (One Sentence Only, 5â€“75 words): Synthesize a passage explaining how urban green roofs reduce the heat island effect and manage stormwater runoff.",
+                             "promptBn":  "PTE Summarize Written Text: à¦¶à¦¹à¦°à§‡à¦° à¦­à¦¬à¦¨à§‡à¦° à¦›à¦¾à¦¦à§‡ à¦¬à¦¾à¦—à¦¾à¦¨ (Green Roofs) à¦•à§€à¦­à¦¾à¦¬à§‡ à¦¤à¦¾à¦ªà¦®à¦¾à¦¤à§à¦°à¦¾ à¦•à¦®à¦¾à§Ÿ à¦à¦¬à¦‚ à¦¬à§ƒà¦·à§à¦Ÿà¦¿à¦° à¦ªà¦¾à¦¨à¦¿ à¦¬à§à¦¯à¦¬à¦¸à§à¦¥à¦¾à¦ªà¦¨à¦¾à§Ÿ à¦¸à¦¾à¦¹à¦¾à¦¯à§à¦¯ à¦•à¦°à§‡ à¦¤à¦¾ à¦à¦•à¦Ÿà¦¿à¦®à¦¾à¦¤à§à¦° à¦¬à¦¾à¦•à§à¦¯à§‡ (à§«-à§­à§« à¦¶à¦¬à§à¦¦à§‡) à¦¸à¦¾à¦°à¦¸à¦‚à¦•à§à¦·à§‡à¦ª à¦•à¦°à§à¦¨à¥¤",
+                             "modelAnswerEn":  "Urban green roofs significantly mitigate the metropolitan heat island effect while simultaneously absorbing excess stormwater runoff, thereby reducing municipal flooding risks and lowering building energy consumption.",
+                             "guidanceBn":  "à¦‰à¦¤à§à¦¤à¦° à¦—à¦ à¦¨à§‡à¦° à¦•à§Œà¦¶à¦²: PTE-à¦à¦° à¦à¦‡ à¦ªà§à¦°à¦¶à§à¦¨à§‡ à¦ªà§à¦°à§‹ à¦‰à¦¤à§à¦¤à¦°à¦Ÿà¦¿ à¦®à¦¾à¦¤à§à¦° à¦à¦•à¦Ÿà¦¿ à¦¬à¦¾à¦•à§à¦¯à§‡ (à¦¶à§‡à¦·à§‡ à¦à¦•à¦Ÿà¦¿à¦®à¦¾à¦¤à§à¦° Full Stop à¦¦à¦¿à§Ÿà§‡) à¦²à¦¿à¦–à¦¤à§‡ à¦¹à§Ÿà¥¤ à¦à¦–à¦¾à¦¨à§‡ \u0027while simultaneously absorbing...\u0027 à¦à¦¬à¦‚ \u0027, thereby reducing...\u0027 à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§‡ à§¨à§® à¦¶à¦¬à§à¦¦à§‡ à¦ªà§à¦°à§‹ à¦­à¦¾à¦¬ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤"
+                         },
+        "mockQuestions":  [
+                              {
+                                  "id":  "toefl_q1",
+                                  "skill":  "TOEFL Academic Reading / Rhetorical Purpose",
+                                  "question":  "In an academic passage on coral bleaching, the author mentions \u0027the 1998 El NiÃ±o thermal anomaly\u0027 primarily to:",
+                                  "questionBn":  "à¦ªà§à¦°à¦¬à¦¾à¦² à¦ªà§à¦°à¦¾à¦šà§€à¦°à§‡à¦° à¦°à¦‚ à¦¹à¦¾à¦°à¦¾à¦¨à§‹ (Coral Bleaching) à¦¬à¦¿à¦·à§Ÿà¦• à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡ à¦²à§‡à¦–à¦• \u0027à§§à§¯à§¯à§® à¦¸à¦¾à¦²à§‡à¦° à¦à¦² à¦¨à¦¿à¦¨à§‹ à¦¤à¦¾à¦ªà§€à¦¯à¦¼ à¦…à¦¸à¦‚à¦—à¦¤à¦¿\u0027 à¦‰à¦²à§à¦²à§‡à¦– à¦•à¦°à§‡à¦›à§‡à¦¨ à¦®à§‚à¦²à¦¤ à¦•à§€ à¦‰à¦¦à§à¦¦à§‡à¦¶à§à¦¯à§‡?",
+                                  "options":  [
+                                                  "Provide a concrete historical example of mass bleaching triggered by elevated sea temperatures",
+                                                  "Argue that coral reefs only exist in the Pacific Ocean",
+                                                  "Prove that ocean temperatures have been cooling since 1998",
+                                                  "Describe medieval navigation techniques"
+                                              ],
+                                  "correctIndex":  0,
+                                  "explanationEn":  "Specific historical events in scientific passages typically serve as empirical illustrations of the general phenomenon discussed.",
+                                  "explanationBn":  "à¦¬à§ˆà¦œà§à¦žà¦¾à¦¨à¦¿à¦• à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦à¦¤à¦¿à¦¹à¦¾à¦¸à¦¿à¦• à¦˜à¦Ÿà¦¨à¦¾ à¦¸à¦¾à¦§à¦¾à¦°à¦£à¦¤ à¦®à§‚à¦² à¦¤à¦¤à§à¦¤à§à¦¬à§‡à¦° à¦¬à¦¾à¦¸à§à¦¤à¦¬ à¦ªà§à¦°à¦®à¦¾à¦£ à¦¬à¦¾ à¦‰à¦¦à¦¾à¦¹à¦°à¦£ à¦¹à¦¿à¦¸à§‡à¦¬à§‡ à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤"
+                              },
+                              {
+                                  "id":  "det_q2",
+                                  "skill":  "Duolingo / Interactive Cloze Completion",
+                                  "question":  "Complete the academic sentence: \u0027The longitudinal study yielded ___ evidence that early bilingual exposure enhances executive cognitive control.\u0027",
+                                  "questionBn":  "à¦¶à§‚à¦¨à§à¦¯à¦¸à§à¦¥à¦¾à¦¨ à¦ªà§‚à¦°à¦£ à¦•à¦°à§à¦¨: \u0027à¦¦à§€à¦°à§à¦˜à¦®à§‡à¦¯à¦¼à¦¾à¦¦à§€ à¦—à¦¬à§‡à¦·à¦£à¦¾à¦Ÿà¦¿ ___ à¦ªà§à¦°à¦®à¦¾à¦£ à¦¦à¦¿à§Ÿà§‡à¦›à§‡ à¦¯à§‡ à¦¶à§ˆà¦¶à¦¬à§‡ à¦¦à§à¦¬à¦¿à¦­à¦¾à¦·à¦¿à¦• à¦ªà¦°à¦¿à¦¬à§‡à¦¶ à¦®à¦¾à¦¨à¦¸à¦¿à¦• à¦¨à¦¿à§Ÿà¦¨à§à¦¤à§à¦°à¦£ à¦•à§à¦·à¦®à¦¤à¦¾ à¦¬à§ƒà¦¦à§à¦§à¦¿ à¦•à¦°à§‡à¥¤\u0027",
+                                  "options":  [
+                                                  "compelling",
+                                                  "reluctant",
+                                                  "trivial",
+                                                  "obsolete"
+                                              ],
+                                  "correctIndex":  0,
+                                  "explanationEn":  "\u0027Compelling evidence\u0027 (à¦…à¦•à¦¾à¦Ÿà§à¦¯/à¦œà§‹à¦°à¦¾à¦²à§‹ à¦ªà§à¦°à¦®à¦¾à¦£) is a standard academic collocation.",
+                                  "explanationBn":  "\u0027Compelling evidence\u0027 à¦…à¦°à§à¦¥ à¦œà§‹à¦°à¦¾à¦²à§‹ à¦¬à¦¾ à¦…à¦•à¦¾à¦Ÿà§à¦¯ à¦ªà§à¦°à¦®à¦¾à¦£, à¦¯à¦¾ à¦à¦–à¦¾à¦¨à§‡ à¦…à¦°à§à¦¥à¦—à¦¤à¦­à¦¾à¦¬à§‡ à¦¶à¦¤à¦­à¦¾à¦— à¦‰à¦ªà¦¯à§à¦•à§à¦¤à¥¤"
+                              }
+                          ]
+    },
+    {
+        "id":  "exam_sat_uni",
+        "examName":  "SAT Reading \u0026 Writing + University Admission English",
+        "examNameBn":  "SAT Reading \u0026 Writing à¦à¦¬à¦‚ à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ à¦­à¦°à§à¦¤à¦¿ à¦‡à¦‚à¦²à¦¿à¦¶ (IBA / DU / Public \u0026 Private)",
+        "badge":  "SAT 200â€“800 | University Admission",
+        "durationMinutes":  15,
+        "overviewEn":  "High-precision preparation for the Digital SAT Reading \u0026 Writing module (Craft \u0026 Structure, Information \u0026 Ideas, Standard English Conventions, Expression of Ideas) and competitive University Admission tests (IBA, Dhaka University, BUP, Private Universities).",
+        "overviewBn":  "à¦¡à¦¿à¦œà¦¿à¦Ÿà¦¾à¦² SAT (à¦°à¦¿à¦¡à¦¿à¦‚ à¦“ à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚) à¦à¦¬à¦‚ à¦¦à§‡à¦¶-à¦¬à¦¿à¦¦à§‡à¦¶à§‡à¦° à¦¶à§€à¦°à§à¦· à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ à¦­à¦°à§à¦¤à¦¿ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦° (à¦¢à¦¾à¦•à¦¾ à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ, à¦†à¦‡à¦¬à¦¿à¦, à¦¬à¦¿à¦‡à¦‰à¦ªà¦¿ à¦“ à¦¬à§‡à¦¸à¦°à¦•à¦¾à¦°à¦¿ à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ) à¦•à§à¦°à¦¿à¦Ÿà¦¿à¦•à§à¦¯à¦¾à¦² à¦°à¦¿à¦¡à¦¿à¦‚, à¦¸à§‡à¦¨à§à¦Ÿà§‡à¦¨à§à¦¸ à¦•à¦¾à¦°à§‡à¦•à¦¶à¦¨ à¦“ à¦²à¦œà¦¿à¦•à§à¦¯à¦¾à¦² à¦°à¦¿à¦œà¦¨à¦¿à¦‚ à¦ªà§à¦°à¦¸à§à¦¤à§à¦¤à¦¿à¥¤",
+        "rubric":  [
+                       {
+                           "criterion":  "Standard English Conventions",
+                           "descEn":  "Mastery of boundary punctuation (semicolons, colons, em-dashes), modifier placement, and parallel structure.",
+                           "descBn":  "à¦¬à¦¿à¦°à¦¾à¦®à¦šà¦¿à¦¹à§à¦¨à§‡à¦° à¦¸à¦ à¦¿à¦• à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° (à¦¸à§‡à¦®à¦¿à¦•à§‹à¦²à¦¨, à¦•à§‹à¦²à¦¨), Dangling Modifier à¦à§œà¦¾à¦¨à§‹ à¦à¦¬à¦‚ Parallelism à¦¬à¦œà¦¾à§Ÿ à¦°à¦¾à¦–à¦¾à¥¤"
+                       },
+                       {
+                           "criterion":  "Evidence-Based Inference",
+                           "descEn":  "Selecting the logical completion strictly supported by premises in the text.",
+                           "descBn":  "à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡ à¦ªà§à¦°à¦¦à¦¤à§à¦¤ à¦¤à¦¥à§à¦¯à§‡à¦° à¦¬à¦¾à¦‡à¦°à§‡ à¦•à§‹à¦¨à§‹ à¦…à¦¨à§à¦®à¦¾à¦¨ à¦¨à¦¾ à¦•à¦°à§‡ à¦¶à¦¤à¦­à¦¾à¦— à¦ªà§à¦°à¦®à¦¾à¦£à¦­à¦¿à¦¤à§à¦¤à¦¿à¦• à¦¸à¦¿à¦¦à§à¦§à¦¾à¦¨à§à¦¤ à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨à¥¤"
+                       }
+                   ],
+        "modelWriting":  {
+                             "promptEn":  "SAT / IBA Analytical Rule â€” Dangling Modifier Resolution: Fix the sentence \u0027Analyzing the satellite imagery, several previously unknown archaeological settlements were discovered by the researchers.\u0027",
+                             "promptBn":  "Dangling Modifier à¦¸à¦‚à¦¶à§‹à¦§à¦¨: \u0027Analyzing the satellite imagery, several previously unknown archaeological settlements were discovered by the researchers.\u0027 à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿ à¦•à§‡à¦¨ à¦­à§à¦² à¦à¦¬à¦‚ à¦à¦° à¦¸à¦ à¦¿à¦• à¦°à§‚à¦ª à¦•à§€?",
+                             "modelAnswerEn":  "Corrected Sentence: Analyzing the satellite imagery, the researchers discovered several previously unknown archaeological settlements.",
+                             "guidanceBn":  "à¦¬à§à¦¯à¦¾à¦–à§à¦¯à¦¾: à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¶à§à¦°à§à¦¤à§‡ à¦¥à¦¾à¦•à¦¾ Participial Phrase (\u0027Analyzing the satellite imagery\u0027)-à¦à¦° à¦•à¦¾à¦œà¦Ÿà¦¿ à¦¯à§‡ à¦•à¦°à¦›à§‡, à¦¤à¦¾à¦•à§‡ à¦…à¦¬à¦¶à§à¦¯à¦‡ à¦•à¦®à¦¾à¦° (,) à¦ à¦¿à¦• à¦ªà¦°à§‡à¦‡ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦¹à¦¿à¦¸à§‡à¦¬à§‡ à¦¬à¦¸à¦¤à§‡ à¦¹à¦¬à§‡à¥¤ \u0027settlements\u0027 à¦¨à¦¿à¦œà§‡ à¦¸à§à¦¯à¦¾à¦Ÿà§‡à¦²à¦¾à¦‡à¦Ÿ à¦‡à¦®à§‡à¦œ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦•à¦°à¦¤à§‡ à¦ªà¦¾à¦°à§‡ à¦¨à¦¾; à¦•à¦¾à¦œà¦Ÿà¦¿ à¦•à¦°à§‡à¦›à§‡ \u0027the researchers\u0027à¥¤"
+                         },
+        "mockQuestions":  [
+                              {
+                                  "id":  "sat_q1",
+                                  "skill":  "SAT Standard English Conventions / Dangling Modifier",
+                                  "question":  "Having orbited Jupiter for nearly eight years, ___ provided planetary scientists with unprecedented data on the gas giant\u0027s magnetosphere.",
+                                  "questionBn":  "à¦ªà§à¦°à¦¾à§Ÿ à¦†à¦Ÿ à¦¬à¦›à¦° à¦§à¦°à§‡ à¦¬à§ƒà¦¹à¦¸à§à¦ªà¦¤à¦¿ à¦—à§à¦°à¦¹à¦•à§‡ à¦ªà§à¦°à¦¦à¦•à§à¦·à¦¿à¦£ à¦•à¦°à¦¾à¦° à¦ªà¦°, ___ à¦—à§à¦°à¦¹à¦¬à¦¿à¦œà§à¦žà¦¾à¦¨à§€à¦¦à§‡à¦° à¦…à¦­à§‚à¦¤à¦ªà§‚à¦°à§à¦¬ à¦¤à¦¥à§à¦¯ à¦ªà§à¦°à¦¦à¦¾à¦¨ à¦•à¦°à§‡à¦›à§‡à¥¤",
+                                  "options":  [
+                                                  "planetary scientists received data from the Galileo spacecraft that",
+                                                  "the Galileo spacecraft",
+                                                  "unprecedented data from the Galileo spacecraft",
+                                                  "Jupiter\u0027s magnetosphere"
+                                              ],
+                                  "correctIndex":  1,
+                                  "explanationEn":  "The introductory modifier \u0027Having orbited Jupiter...\u0027 must be immediately followed by the subject that actually orbited Jupiter: \u0027the Galileo spacecraft\u0027.",
+                                  "explanationBn":  "à¦¬à§ƒà¦¹à¦¸à§à¦ªà¦¤à¦¿ à¦—à§à¦°à¦¹à¦•à§‡ à¦ªà§à¦°à¦¦à¦•à§à¦·à¦¿à¦£ à¦•à¦°à¦¾à¦° à¦•à¦¾à¦œà¦Ÿà¦¿ à¦•à¦°à§‡à¦›à§‡ \u0027the Galileo spacecraft\u0027, à¦¤à¦¾à¦‡ à¦•à¦®à¦¾à¦° à¦ à¦¿à¦• à¦ªà¦°à§‡à¦‡ à¦à¦Ÿà¦¿ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦¹à¦¿à¦¸à§‡à¦¬à§‡ à¦¬à¦¸à¦¬à§‡à¥¤"
+                              },
+                              {
+                                  "id":  "sat_q2",
+                                  "skill":  "SAT / IBA Parallelism \u0026 Correlative Conjunctions",
+                                  "question":  "The new urban transit initiative aims not only to reduce vehicular congestion ___ pedestrian safety across school zones.",
+                                  "questionBn":  "à¦¨à¦¤à§à¦¨ à¦¨à¦—à¦° à¦ªà¦°à¦¿à¦¬à¦¹à¦¨ à¦‰à¦¦à§à¦¯à§‹à¦—à¦Ÿà¦¿à¦° à¦²à¦•à§à¦·à§à¦¯ à¦•à§‡à¦¬à¦² à¦¯à¦¾à¦¨à¦œà¦Ÿ à¦•à¦®à¦¾à¦¨à§‹à¦‡ à¦¨à§Ÿ ___ à¦¸à§à¦•à§à¦² à¦œà§‹à¦¨à¦—à§à¦²à§‹à¦¤à§‡ à¦ªà¦¥à¦šà¦¾à¦°à§€à¦¦à§‡à¦° à¦¨à¦¿à¦°à¦¾à¦ªà¦¤à§à¦¤à¦¾à¦“ à¦¨à¦¿à¦¶à§à¦šà¦¿à¦¤ à¦•à¦°à¦¾à¥¤",
+                                  "options":  [
+                                                  "and also improving",
+                                                  "but also to enhance",
+                                                  "but also enhancing",
+                                                  "as well as to enhance"
+                                              ],
+                                  "correctIndex":  1,
+                                  "explanationEn":  "\u0027Not only\u0027 is followed by an infinitive (\u0027to reduce\u0027), so \u0027but also\u0027 must be followed by a parallel infinitive (\u0027to enhance\u0027).",
+                                  "explanationBn":  "\u0027not only\u0027-à¦à¦° à¦ªà¦°à§‡ \u0027to reduce\u0027 (to + V1) à¦¥à¦¾à¦•à¦¾à§Ÿ Parallelism à¦¬à¦œà¦¾à§Ÿ à¦°à¦¾à¦–à¦¤à§‡ \u0027but also\u0027-à¦à¦° à¦ªà¦°à§‡à¦“ \u0027to enhance\u0027 (to + V1) à¦¬à¦¸à¦¬à§‡à¥¤"
+                              }
+                          ]
+    },
+    {
+        "id":  "exam_oa_mock",
+        "examName":  "O Level (1123) \u0026 A Level (9093) Timed Mock Examination",
+        "examNameBn":  "à¦“-à¦²à§‡à¦­à§‡à¦² (à§§à§§à§¨à§©) à¦à¦¬à¦‚ à¦-à¦²à§‡à¦­à§‡à¦² (à§¯à§¦à§¯à§©) à¦ªà§‚à¦°à§à¦£à¦¾à¦™à§à¦— à¦®à¦• à¦Ÿà§‡à¦¸à§à¦Ÿ",
+        "badge":  "Syllabus 2024â€“2027",
+        "durationMinutes":  20,
+        "overviewEn":  "Original past-paper-style assessment testing reading inference, writer\u0027s craft, summary synthesis, and stylistic metalanguage for O Level and A Level candidates.",
+        "overviewBn":  "à¦“-à¦²à§‡à¦­à§‡à¦² à¦à¦¬à¦‚ à¦-à¦²à§‡à¦­à§‡à¦² à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦¦à§‡à¦° à¦œà¦¨à§à¦¯ à¦®à§Œà¦²à¦¿à¦• (Original) à¦à¦•à§à¦¸à¦¾à¦®-à¦¸à§à¦Ÿà¦¾à¦‡à¦² à¦®à¦• à¦Ÿà§‡à¦¸à§à¦Ÿ, à¦¯à¦¾ à¦•à¦®à¦ªà§à¦°à¦¿à¦¹à§‡à¦¨à¦¶à¦¨, à¦°à¦¾à¦‡à¦Ÿà¦¾à¦°à§à¦¸ à¦‡à¦«à§‡à¦•à§à¦Ÿ à¦à¦¬à¦‚ à¦­à¦¾à¦·à¦¾à¦—à¦¤ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦¯à¦¾à¦šà¦¾à¦‡ à¦•à¦°à§‡à¥¤",
+        "rubric":  [
+                       {
+                           "criterion":  "AO1 Reading Comprehension \u0026 Synthesis",
+                           "descEn":  "Locate, select, and synthesize explicit and implicit ideas using independent phrasing.",
+                           "descBn":  "à¦ªà§à¦°à¦¤à§à¦¯à¦•à§à¦· à¦“ à¦ªà¦°à§‹à¦•à§à¦· à¦¤à¦¥à§à¦¯ à¦–à§à¦à¦œà§‡ à¦¬à§‡à¦° à¦•à¦°à¦¾ à¦à¦¬à¦‚ à¦¨à¦¿à¦œà§‡à¦° à¦­à¦¾à¦·à¦¾à§Ÿ à¦¸à¦‚à¦•à§à¦·à§‡à¦ªà¦£à¥¤"
+                       },
+                       {
+                           "criterion":  "AO2 Writer\u0027s Craft \u0026 Linguistic Analysis",
+                           "descEn":  "Analyze how language, form, and structure shape meaning and audience response.",
+                           "descBn":  "à¦­à¦¾à¦·à¦¾, à¦•à¦¾à¦ à¦¾à¦®à§‹ à¦à¦¬à¦‚ à¦…à¦²à¦‚à¦•à¦¾à¦° à¦•à§€à¦­à¦¾à¦¬à§‡ à¦…à¦°à§à¦¥ à¦“ à¦ªà¦¾à¦ à¦•à§‡à¦° à¦…à¦¨à§à¦­à§‚à¦¤à¦¿à¦•à§‡ à¦ªà§à¦°à¦­à¦¾à¦¬à¦¿à¦¤ à¦•à¦°à§‡ à¦¤à¦¾ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦•à¦°à¦¾à¥¤"
+                       }
+                   ],
+        "modelWriting":  {
+                             "promptEn":  "O/A Level Stylistic Task: Explain the effect of the contrast in \u0027The city promised boundless horizons, yet delivered a cramped concrete cell.\u0027",
+                             "promptBn":  "\u0027The city promised boundless horizons, yet delivered a cramped concrete cell\u0027â€”à¦à¦‡ à¦¬à¦¾à¦•à§à¦¯à§‡ à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¬à§ˆà¦¸à¦¾à¦¦à§ƒà¦¶à§à¦¯à§‡à¦° (Contrast/Antithesis) à¦ªà§à¦°à¦­à¦¾à¦¬ à¦¬à§à¦¯à¦¾à¦–à§à¦¯à¦¾ à¦•à¦°à§à¦¨à¥¤",
+                             "modelAnswerEn":  "The writer constructs a sharp antithesis between the expansive optimism of \u0027boundless horizons\u0027 and the claustrophobic reality of a \u0027cramped concrete cell\u0027. The plosive alliteration in \u0027cramped concrete\u0027 reinforces the harsh physical confinement, underscoring the protagonist\u0027s disillusionment with urban migration.",
+                             "guidanceBn":  "à¦‰à¦¤à§à¦¤à¦° à¦—à¦ à¦¨à§‡à¦° à¦•à§Œà¦¶à¦²: à§§) à¦…à¦²à¦‚à¦•à¦¾à¦° à¦šà¦¿à¦¹à§à¦¨à¦¿à¦¤à¦•à¦°à¦£ (Antithesis à¦“ Alliteration), à§¨) à¦¦à§à¦Ÿà¦¿ à¦¬à¦¿à¦ªà¦°à§€à¦¤ à¦šà¦¿à¦¤à§à¦°à§‡à¦° à¦¤à§à¦²à¦¨à¦¾ (\u0027boundless horizons\u0027 à¦¬à¦¨à¦¾à¦® \u0027cramped concrete cell\u0027), à¦à¦¬à¦‚ à§©) à¦šà¦°à¦¿à¦¤à§à¦°à§‡à¦° à¦¹à¦¤à¦¾à¦¶à¦¾à¦° (disillusionment) à¦¸à¦¾à¦¥à§‡ à¦à¦° à¦¸à¦®à§à¦ªà¦°à§à¦• à¦¬à§à¦¯à¦¾à¦–à§à¦¯à¦¾à¥¤"
+                         },
+        "mockQuestions":  [
+                              {
+                                  "id":  "oa_q1",
+                                  "skill":  "O Level 1123 / Vocabulary in Context",
+                                  "question":  "In the sentence \u0027The veteran mountaineer scrutinized the jagged ridge with seasoned caution,\u0027 which word best replaces \u0027scrutinized\u0027 without changing the meaning?",
+                                  "questionBn":  "à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿à¦¤à§‡ \u0027scrutinized\u0027 à¦¶à¦¬à§à¦¦à§‡à¦° à¦¸à¦¬à¦šà§‡à§Ÿà§‡ à¦‰à¦ªà¦¯à§à¦•à§à¦¤ à¦¸à¦®à¦¾à¦°à§à¦¥à¦• à¦¶à¦¬à§à¦¦ à¦•à§‹à¦¨à¦Ÿà¦¿?",
+                                  "options":  [
+                                                  "ignored",
+                                                  "examined closely",
+                                                  "sketched quickly",
+                                                  "celebrated"
+                                              ],
+                                  "correctIndex":  1,
+                                  "explanationEn":  "\u0027Scrutinized\u0027 means inspected or examined with meticulous care.",
+                                  "explanationBn":  "\u0027Scrutinized\u0027 à¦…à¦°à§à¦¥ à¦…à¦¤à§à¦¯à¦¨à§à¦¤ à¦¸à§‚à¦•à§à¦·à§à¦®à¦­à¦¾à¦¬à§‡ à¦“ à¦®à¦¨à§‹à¦¯à§‹à¦— à¦¦à¦¿à§Ÿà§‡ à¦ªà¦°à§à¦¯à¦¬à§‡à¦•à§à¦·à¦£ à¦¬à¦¾ à¦ªà¦°à§€à¦•à§à¦·à¦¾ à¦•à¦°à¦¾ (\u0027examined closely\u0027)à¥¤"
+                              },
+                              {
+                                  "id":  "oa_q2",
+                                  "skill":  "A Level 9093 / Pragmatics \u0026 Discourse",
+                                  "question":  "When a political speech repeatedly uses the inclusive pronoun \u0027we\u0027 alongside modal verbs of obligation (\u0027we must safeguard our heritage\u0027), which rhetorical strategy is being deployed?",
+                                  "questionBn":  "à¦¯à¦–à¦¨ à¦•à§‹à¦¨à§‹ à¦­à¦¾à¦·à¦£à§‡ à¦¬à¦¾à¦°à¦¬à¦¾à¦° \u0027we\u0027 à¦¸à¦°à§à¦¬à¦¨à¦¾à¦® à¦à¦¬à¦‚ à¦¬à¦¾à¦§à§à¦¯à¦¬à¦¾à¦§à¦•à¦¤à¦¾à¦®à§‚à¦²à¦• à¦®à§‹à¦¡à¦¾à¦² à¦­à¦¾à¦°à§à¦¬ (\u0027we must...\u0027) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à¦¾ à¦¹à§Ÿ, à¦¤à¦–à¦¨ à¦•à§‹à¦¨ à¦­à¦¾à¦·à¦¾à¦—à¦¤ à¦•à§Œà¦¶à¦²à¦Ÿà¦¿ à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿ?",
+                                  "options":  [
+                                                  "Synthetic personalization and deontic modality to build collective solidarity and moral urgency",
+                                                  "Passive nominalization to hide the speaker\u0027s identity",
+                                                  "Phonological onomatopoeia",
+                                                  "Chronological narrative flashback"
+                                              ],
+                                  "correctIndex":  0,
+                                  "explanationEn":  "Inclusive \u0027we\u0027 builds shared solidarity (synthetic personalization) while \u0027must\u0027 expresses deontic obligation.",
+                                  "explanationBn":  "à¦¸à¦®à¦·à§à¦Ÿà¦¿à¦—à¦¤ \u0027we\u0027 à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦°à§‡à¦° à¦®à¦¾à¦§à§à¦¯à¦®à§‡ à¦¶à§à¦°à§‹à¦¤à¦¾à¦¦à§‡à¦° à¦¸à¦¾à¦¥à§‡ à¦à¦•à¦¾à¦¤à§à¦®à¦¤à¦¾ à¦à¦¬à¦‚ \u0027must\u0027 (deontic modality) à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦¨à§ˆà¦¤à¦¿à¦• à¦¦à¦¾à§Ÿà¦¬à¦¦à§à¦§à¦¤à¦¾ à¦¤à§ˆà¦°à¦¿ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤"
+                              }
+                          ]
+    },
+    {
+        "examName":  "Wordly Foundation Assessment",
+        "examNameBn":  "ওয়ার্ডলি Foundation Assessment",
+        "badge":  "A1–B1",
+        "durationMinutes":  20,
+        "overviewEn":  "An original diagnostic-style practice set covering grammar, vocabulary, reading, listening, and short writing reflection.",
+        "overviewBn":  "Grammar, vocabulary, reading, listening এবং short writing নিয়ে Wordly-এর মৌলিক assessment।",
+        "rubric":  [
+
+                   ],
+        "modelWriting":  {
+                             "promptEn":  "Describe one study habit that helps you learn English.",
+                             "promptBn":  "ইংরেজি শেখায় সাহায্য করে এমন একটি পড়ার অভ্যাস বর্ণনা করুন।",
+                             "modelAnswerEn":  "I review new words every evening and use them in short sentences.",
+                             "guidanceBn":  "অভ্যাস, সময় এবং উপকার—এই তিনটি বিষয় লিখুন।"
+                         },
+        "mockQuestions":  [
+                              {
+                                  "id":  "foundation_q1",
+                                  "skill":  "Vocabulary",
+                                  "question":  "Choose the word closest in meaning to ?begin?.",
+                                  "questionBn":  "“begin”-এর কাছাকাছি অর্থের শব্দটি বাছুন।",
+                                  "options":  [
+                                                  "finish",
+                                                  "start",
+                                                  "forget",
+                                                  "close"
+                                              ],
+                                  "correctIndex":  1,
+                                  "explanationEn":  "Start means begin.",
+                                  "explanationBn":  "Start অর্থ begin বা শুরু করা।"
+                              }
+                          ]
+    }
+]

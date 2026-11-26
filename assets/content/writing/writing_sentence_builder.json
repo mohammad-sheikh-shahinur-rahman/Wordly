@@ -1,0 +1,129 @@
+﻿{
+    "sentenceBuilders":  [
+                             {
+                                 "id":  "sb1",
+                                 "level":  "A2",
+                                 "category":  "Present Perfect",
+                                 "promptBn":  "à¦¶à¦¬à§à¦¦à¦—à§à¦²à§‹ à¦¸à¦¾à¦œà¦¿à§Ÿà§‡ à¦¸à¦ à¦¿à¦• à¦‡à¦‚à¦°à§‡à¦œà¦¿ à¦¬à¦¾à¦•à§à¦¯ à¦¤à§ˆà¦°à¦¿ à¦•à¦°à§à¦¨: \u0027à¦¸à§‡ à¦‡à¦¤à¦¿à¦®à¦§à§à¦¯à§‡ à¦¤à¦¾à¦° à¦“-à¦²à§‡à¦­à§‡à¦² à¦…à§à¦¯à¦¾à¦¸à¦¾à¦‡à¦¨à¦®à§‡à¦¨à§à¦Ÿà¦Ÿà¦¿ à¦œà¦®à¦¾ à¦¦à¦¿à§Ÿà§‡à¦›à§‡à¥¤\u0027",
+                                 "targetSentence":  "She has already submitted her O Level assignment.",
+                                 "scrambledWords":  [
+                                                        "submitted",
+                                                        "She",
+                                                        "O Level",
+                                                        "already",
+                                                        "has",
+                                                        "assignment.",
+                                                        "her"
+                                                    ],
+                                 "grammarHintEn":  "Place the adverb \u0027already\u0027 between the auxiliary \u0027has\u0027 and the past participle \u0027submitted\u0027.",
+                                 "grammarHintBn":  "Present Perfect Tense-à¦ \u0027already\u0027 à¦¶à¦¬à§à¦¦à¦Ÿà¦¿ à¦¸à¦¾à¦¹à¦¾à¦¯à§à¦¯à¦•à¦¾à¦°à§€ à¦­à¦¾à¦°à§à¦¬ \u0027has\u0027 à¦à¦¬à¦‚ à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬à§‡à¦° V3 \u0027submitted\u0027-à¦à¦° à¦®à¦¾à¦à¦–à¦¾à¦¨à§‡ à¦¬à¦¸à§‡à¥¤"
+                             },
+                             {
+                                 "id":  "sb2",
+                                 "level":  "B2",
+                                 "category":  "Cohesion \u0026 Concession",
+                                 "promptBn":  "à¦¶à¦¬à§à¦¦à¦—à§à¦²à§‹ à¦¸à¦¾à¦œà¦¿à§Ÿà§‡ à¦¸à¦ à¦¿à¦• à¦œà¦Ÿà¦¿à¦² à¦¬à¦¾à¦•à§à¦¯ à¦¤à§ˆà¦°à¦¿ à¦•à¦°à§à¦¨: \u0027à¦ªà§à¦°à¦šà¦£à§à¦¡ à¦¬à§ƒà¦·à§à¦Ÿà¦¿à¦° à¦¸à¦¤à§à¦¤à§à¦¬à§‡à¦“ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦°à¦¾ à¦¸à¦®à§Ÿà¦®à¦¤à§‹ à¦•à§‡à¦¨à§à¦¦à§à¦°à§‡ à¦ªà§Œà¦à¦›à§‡à¦›à¦¿à¦²à¥¤\u0027",
+                                 "targetSentence":  "Despite the torrential rain, the candidates arrived at the center on time.",
+                                 "scrambledWords":  [
+                                                        "the torrential rain,",
+                                                        "Despite",
+                                                        "arrived",
+                                                        "the candidates",
+                                                        "on time.",
+                                                        "at the center"
+                                                    ],
+                                 "grammarHintEn":  "Start with the concessive preposition \u0027Despite\u0027 + noun phrase (\u0027the torrential rain,\u0027), followed by the main clause.",
+                                 "grammarHintBn":  "\u0027Despite\u0027-à¦à¦° à¦ªà¦°à§‡ Noun Phrase (\u0027the torrential rain,\u0027) à¦¬à¦¸à¦¿à§Ÿà§‡ à¦•à¦®à¦¾ à¦¦à¦¿à¦¨, à¦¤à¦¾à¦°à¦ªà¦° à¦®à§‚à¦² à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿ (\u0027the candidates arrived...\u0027) à¦¸à¦¾à¦œà¦¾à¦¨à¥¤"
+                             },
+                             {
+                                 "id":  "sb3",
+                                 "level":  "C1",
+                                 "category":  "Inverted Third Conditional",
+                                 "promptBn":  "à¦¶à¦¬à§à¦¦à¦—à§à¦²à§‹ à¦¸à¦¾à¦œà¦¿à§Ÿà§‡ à¦«à¦°à¦®à¦¾à¦² Inverted Conditional à¦¬à¦¾à¦•à§à¦¯ à¦¤à§ˆà¦°à¦¿ à¦•à¦°à§à¦¨: \u0027à¦•à¦°à§à¦¤à§ƒà¦ªà¦•à§à¦· à¦†à¦—à§‡ à¦ªà¦¦à¦•à§à¦·à§‡à¦ª à¦¨à¦¿à¦²à§‡ à¦¸à¦‚à¦•à¦Ÿà¦Ÿà¦¿ à¦à§œà¦¾à¦¨à§‹ à¦¯à§‡à¦¤à¥¤\u0027",
+                                 "targetSentence":  "Had the authorities acted earlier, the crisis would have been averted.",
+                                 "scrambledWords":  [
+                                                        "acted earlier,",
+                                                        "Had",
+                                                        "the crisis",
+                                                        "the authorities",
+                                                        "would have been",
+                                                        "averted."
+                                                    ],
+                                 "grammarHintEn":  "Invert \u0027Had\u0027 before the subject \u0027the authorities\u0027, then use passive modal perfect \u0027would have been averted\u0027 in the main clause.",
+                                 "grammarHintBn":  "\u0027If\u0027 à¦¬à¦¾à¦¦ à¦¦à¦¿à§Ÿà§‡ à¦¶à§à¦°à§à¦¤à§‡ \u0027Had + the authorities + acted earlier,\u0027 à¦à¦¬à¦‚ à¦ªà¦°à§‡à¦° à¦…à¦‚à¦¶à§‡ \u0027the crisis would have been averted.\u0027 à¦¬à¦¸à¦¾à¦¨à¥¤"
+                             }
+                         ],
+    "translationPractice":  [
+                                {
+                                    "id":  "tr1",
+                                    "level":  "B1",
+                                    "sourceBn":  "à¦¨à¦¿à§Ÿà¦®à¦¿à¦¤ à¦‡à¦‚à¦°à§‡à¦œà¦¿ à¦¸à¦‚à¦¬à¦¾à¦¦à¦ªà¦¤à§à¦° à¦ªà¦¾à¦  à¦•à¦°à¦²à§‡ à¦•à§‡à¦¬à¦² à¦¶à¦¬à§à¦¦à¦­à¦¾à¦£à§à¦¡à¦¾à¦°à¦‡ à¦¸à¦®à§ƒà¦¦à§à¦§ à¦¹à§Ÿ à¦¨à¦¾, à¦¬à¦°à¦‚ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£à¦§à¦°à§à¦®à§€ à¦²à§‡à¦–à¦¾à¦° à¦¦à¦•à§à¦·à¦¤à¦¾à¦“ à¦¬à§ƒà¦¦à§à¦§à¦¿ à¦ªà¦¾à§Ÿà¥¤",
+                                    "modelEn":  "Reading English newspapers regularly not only enriches one\u0027s vocabulary but also enhances analytical writing skills.",
+                                    "keyStructures":  [
+                                                          "Gerund subject (\u0027Reading...\u0027)",
+                                                          "Correlative conjunction (\u0027not only... but also\u0027)",
+                                                          "Parallel third-person singular verbs (\u0027enriches... enhances\u0027)"
+                                                      ],
+                                    "explanationBn":  "à¦²à¦•à§à¦·à§à¦¯ à¦•à¦°à§à¦¨: \u0027à¦ªà¦¾à¦  à¦•à¦°à¦²à§‡\u0027 à¦¬à§‹à¦à¦¾à¦¤à§‡ à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¶à§à¦°à§à¦¤à§‡ Gerund (\u0027Reading English newspapers regularly\u0027) à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡, à¦¯à¦¾ à¦à¦•à¦¬à¦šà¦¨ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦¹à¦“à§Ÿà¦¾à§Ÿ \u0027not only enriches... but also enhances\u0027 à¦¬à¦¸à§‡à¦›à§‡à¥¤"
+                                },
+                                {
+                                    "id":  "tr2",
+                                    "level":  "C1",
+                                    "sourceBn":  "à¦œà¦²à¦¬à¦¾à§Ÿà§ à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¨à§‡à¦° à¦¬à¦¿à¦°à§‚à¦ª à¦ªà§à¦°à¦­à¦¾à¦¬ à¦ªà§à¦°à¦¶à¦®à¦¿à¦¤ à¦•à¦°à¦¤à§‡ à¦¨à¦¬à¦¾à§Ÿà¦¨à¦¯à§‹à¦—à§à¦¯ à¦œà§à¦¬à¦¾à¦²à¦¾à¦¨à¦¿à¦¤à§‡ à¦¬à¦¿à¦¨à¦¿à§Ÿà§‹à¦—à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¬à¦¿à¦•à¦²à§à¦ª à¦¨à§‡à¦‡à¥¤",
+                                    "modelEn":  "There is no alternative to investing in renewable energy in order to mitigate the adverse impacts of climate change.",
+                                    "keyStructures":  [
+                                                          "\u0027There is no alternative to + Verb-ing\u0027",
+                                                          "\u0027mitigate the adverse impacts of\u0027 (C1 Academic Collocation)"
+                                                      ],
+                                    "explanationBn":  "\u0027à¦¬à¦¿à¦•à¦²à§à¦ª à¦¨à§‡à¦‡\u0027 = \u0027There is no alternative to\u0027 (à¦à¦–à¦¾à¦¨à§‡ \u0027to\u0027 Preposition à¦¹à¦“à§Ÿà¦¾à§Ÿ à¦ªà¦°à§‡ \u0027investing\u0027 à¦¬à¦¸à§‡à¦›à§‡) à¦à¦¬à¦‚ \u0027à¦¬à¦¿à¦°à§‚à¦ª à¦ªà§à¦°à¦­à¦¾à¦¬ à¦ªà§à¦°à¦¶à¦®à¦¿à¦¤ à¦•à¦°à¦¤à§‡\u0027 = \u0027to mitigate the adverse impacts\u0027à¥¤"
+                                }
+                            ],
+    "writingTasks":  [
+                         {
+                             "id":  "wt1",
+                             "title":  "O Level (1123) / IGCSE Directed Writing: Speech on Digital Detox",
+                             "titleBn":  "à¦“-à¦²à§‡à¦­à§‡à¦² (à§§à§§à§¨à§©) à¦¡à¦¿à¦°à§‡à¦•à§à¦Ÿà§‡à¦¡ à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚: à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦¦à§‡à¦° à¦¡à¦¿à¦œà¦¿à¦Ÿà¦¾à¦² à¦†à¦¸à¦•à§à¦¤à¦¿ à¦•à¦®à¦¾à¦¨à§‹ à¦¬à¦¿à¦·à§Ÿà§‡ à¦­à¦¾à¦·à¦£",
+                             "category":  "O Level \u0026 IGCSE",
+                             "wordCountTarget":  "250â€“350 words",
+                             "promptEn":  "Write a speech for your school assembly evaluating whether students should observe a mandatory screen-free Sunday every week. Use formal persuasive register.",
+                             "promptBn":  "à¦ªà§à¦°à¦¤à¦¿ à¦°à¦¬à¦¿à¦¬à¦¾à¦° à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦¦à§‡à¦° à¦œà¦¨à§à¦¯ \u0027à¦¸à§à¦•à§à¦°à¦¿à¦¨-à¦®à§à¦•à§à¦¤ à¦¦à¦¿à¦¨\u0027 à¦ªà¦¾à¦²à¦¨ à¦•à¦°à¦¾ à¦•à¦¤à¦Ÿà¦¾ à¦¯à§Œà¦•à§à¦¤à¦¿à¦• à¦¤à¦¾ à¦®à§‚à¦²à§à¦¯à¦¾à§Ÿà¦¨ à¦•à¦°à§‡ à¦¸à§à¦•à§à¦² à¦…à§à¦¯à¦¾à¦¸à§‡à¦®à§à¦¬à¦²à¦¿à¦¤à§‡ à¦ªà§à¦°à¦¦à¦¾à¦¨à§‡à¦° à¦œà¦¨à§à¦¯ à¦à¦•à¦Ÿà¦¿ à¦¯à§à¦•à§à¦¤à¦¿à¦ªà§‚à¦°à§à¦£ à¦­à¦¾à¦·à¦£ (Speech) à¦²à¦¿à¦–à§à¦¨à¥¤",
+                             "rubricCriteria":  [
+                                                    "R1/R2 (10 Marks): Evaluation of arguments \u0026 synthesis of counterarguments",
+                                                    "W1/W2 (15 Marks): Persuasive rhetorical register, varied sentence structures, and accurate grammar/spelling"
+                                                ],
+                             "modelAnswerEn":  "Respected Principal, teachers, and my fellow students,\n\nHow many of us woke up this morning and checked a glowing notification before even speaking to our families? While smartphones undeniably connect us to vast educational resources, unbridled screen consumption is eroding our attention spans and sleep quality. However, rather than imposing an unrealistic blanket ban on Sundaysâ€”when many senior candidates rely on digital portals for examination revisionâ€”we should adopt structured daily screen boundaries...",
+                             "guidanceBn":  "à¦‰à¦¤à§à¦¤à¦° à¦—à¦ à¦¨à§‡à¦° à¦¨à¦¿à¦°à§à¦¦à§‡à¦¶à¦¿à¦•à¦¾ (Speech Format):\nà§§. à¦¸à¦®à§à¦­à¦¾à¦·à¦£ à¦“ Rhetorical Question (à¦¶à§à¦°à§‹à¦¤à¦¾à¦¦à§‡à¦° à¦®à¦¨à§‹à¦¯à§‹à¦— à¦†à¦•à¦°à§à¦·à¦£ à¦•à¦°à¦¤à§‡ à¦ªà§à¦°à¦¶à§à¦¨ à¦¦à¦¿à§Ÿà§‡ à¦¶à§à¦°à§)à¥¤\nà§¨. à¦à¦•à¦ªà§‡à¦¶à§‡ à¦®à¦¤ à¦¨à¦¾ à¦¦à¦¿à§Ÿà§‡ à¦ªà§à¦°à¦¦à¦¤à§à¦¤ à¦ªà§à¦°à¦¸à§à¦¤à¦¾à¦¬à§‡à¦° à¦¬à¦¾à¦¸à§à¦¤à¦¬à¦¸à¦®à§à¦®à¦¤ à¦¸à¦®à¦¾à¦²à§‹à¦šà¦¨à¦¾ (à¦°à¦¬à¦¿à¦¬à¦¾à¦° à¦ªà§à¦°à§‹à¦ªà§à¦°à¦¿ à¦¬à¦¨à§à¦§ à¦•à¦°à¦²à§‡ à¦…à¦¨à¦²à¦¾à¦‡à¦¨à§‡ à¦ªà§œà¦¾à¦¶à§‹à¦¨à¦¾à¦° à¦¸à¦®à¦¸à§à¦¯à¦¾ à¦¹à¦¤à§‡ à¦ªà¦¾à¦°à§‡â€”à¦à¦‡ à¦¸à§‚à¦•à§à¦·à§à¦® à¦ªà§Ÿà§‡à¦¨à§à¦Ÿà¦Ÿà¦¿ à¦¤à§à¦²à§‡ à¦§à¦°à¦¾)à¥¤"
+                         },
+                         {
+                             "id":  "wt2",
+                             "title":  "A Level (9093) Paper 1: Editorial Commentary \u0026 Text Analysis",
+                             "titleBn":  "à¦-à¦²à§‡à¦­à§‡à¦² (à§¯à§¦à§¯à§©) à¦ªà§‡à¦ªà¦¾à¦° à§§: à¦à¦¡à¦¿à¦Ÿà§‹à¦°à¦¿à§Ÿà¦¾à¦² à¦Ÿà§‡à¦•à§à¦¸à¦Ÿ à¦…à§à¦¯à¦¾à¦¨à¦¾à¦²à¦¾à¦‡à¦¸à¦¿à¦¸ à¦“ à¦•à¦®à§‡à¦¨à§à¦Ÿà¦¾à¦°à¦¿",
+                             "category":  "A Level",
+                             "wordCountTarget":  "400â€“600 words",
+                             "promptEn":  "Write a stylistic commentary analyzing how an environmental editorial uses modality, triadic listing, and semantic fields of crisis to persuade policy makers.",
+                             "promptBn":  "à¦à¦•à¦Ÿà¦¿ à¦ªà¦°à¦¿à¦¬à§‡à¦¶ à¦¬à¦¿à¦·à§Ÿà¦• à¦¸à¦®à§à¦ªà¦¾à¦¦à¦•à§€à§Ÿà¦¤à§‡ à¦•à§€à¦­à¦¾à¦¬à§‡ Modality, Triadic listing à¦à¦¬à¦‚ à¦¸à¦‚à¦•à¦Ÿà§‡à¦° Semantic field à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§‡ à¦¨à§€à¦¤à¦¿à¦¨à¦¿à¦°à§à¦§à¦¾à¦°à¦•à¦¦à§‡à¦° à¦ªà§à¦°à¦­à¦¾à¦¬à¦¿à¦¤ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡ à¦¤à¦¾à¦° à¦¸à§à¦Ÿà¦¾à¦‡à¦²à¦¿à¦¸à§à¦Ÿà¦¿à¦• à¦•à¦®à§‡à¦¨à§à¦Ÿà¦¾à¦°à¦¿ à¦²à¦¿à¦–à§à¦¨à¥¤",
+                             "rubricCriteria":  [
+                                                    "AO1: Precise selection of textual evidence and linguistic terminology",
+                                                    "AO3: Contextual analysis of how form, structure, and language construct meaning"
+                                                ],
+                             "modelAnswerEn":  "From the opening declarative sentence, the editorial establishes an urgent, authoritative tenor aimed at legislative decision-makers. By deploying a semantic field of irreversible catastrophe (\u0027precipice\u0027, \u0027hemorrhaging\u0027, \u0027containment\u0027), the writer frames environmental inaction not merely as a policy delay, but as an existential emergency. This lexical intensity is reinforced syntactically through deontic modal verbs (\u0027governments must enact\u0027, \u0027industries cannot defer\u0027)...",
+                             "guidanceBn":  "à¦‰à¦¤à§à¦¤à¦° à¦—à¦ à¦¨à§‡à¦° à¦¨à¦¿à¦°à§à¦¦à§‡à¦¶à¦¿à¦•à¦¾ (A Level Commentary):\nà§§. à¦ªà§à¦¯à¦¾à¦¸à§‡à¦œà§‡à¦° Genre, Audience à¦à¦¬à¦‚ Purpose (G-A-P) à¦ªà§à¦°à¦¥à¦® à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡à¦‡ à¦¸à§à¦ªà¦·à§à¦Ÿ à¦•à¦°à§à¦¨à¥¤\nà§¨. à¦ªà§à¦°à¦¤à¦¿à¦Ÿà¦¿ à¦ªà§Ÿà§‡à¦¨à§à¦Ÿà§‡ à¦¸à§à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦‰à¦¦à¦¾à¦¹à¦°à¦£ à¦‰à¦¦à§à¦§à§ƒà¦¤ à¦•à¦°à§‡ à¦­à¦¾à¦·à¦¾à¦—à¦¤ à¦ªà¦°à¦¿à¦­à¦¾à¦·à¦¾ (Lexical semantic field, Deontic modality, Syntactic structure) à¦¦à¦¿à§Ÿà§‡ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦•à¦°à§à¦¨à¥¤"
+                         },
+                         {
+                             "id":  "wt3",
+                             "title":  "A2 Email: Requesting Course Information",
+                             "titleBn":  "A2 ইমেইল: কোর্সের তথ্য চাওয়া",
+                             "category":  "Everyday Writing",
+                             "wordCountTarget":  "80?120 words",
+                             "promptEn":  "Write an email asking a language school about class times, fees, and placement testing.",
+                             "promptBn":  "ক্লাসের সময়, ফি এবং level test সম্পর্কে জানতে একটি ইমেইল লিখুন।",
+                             "rubricCriteria":  [
+                                                    "Clear purpose",
+                                                    "Polite questions",
+                                                    "Accurate basic grammar"
+                                                ],
+                             "modelAnswerEn":  "Dear Course Coordinator,\nI am interested in joining your evening English course. Could you please tell me the class times and total fee? I would also like to know whether I need to take a placement test before registering.\nKind regards,\nMina",
+                             "guidanceBn":  "ভদ্র ভাষা ব্যবহার করুন এবং প্রতিটি তথ্যের জন্য আলাদা প্রশ্ন করুন।"
+                         }
+                     ]
+}

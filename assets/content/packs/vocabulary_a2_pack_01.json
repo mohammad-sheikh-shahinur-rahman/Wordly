@@ -1,0 +1,149 @@
+{
+  "packId": "vocabulary_a2_pack_01",
+  "title": "A2 Vocabulary Pack 1",
+  "titleBn": "A2 শব্দভাণ্ডার প্যাক ১",
+  "level": "A2",
+  "version": 1,
+  "category": "vocabulary",
+  "subCategory": "Downloadable Pack",
+  "descriptionEn": "Eight vocabulary-in-context items for pre-intermediate learners: daily verbs, collocations and word choice.",
+  "descriptionBn": "প্রাক-মধ্যম শিক্ষার্থীদের জন্য প্রসঙ্গে শব্দচয়নের আটটি প্রশ্ন: দৈনন্দিন verb, collocation ও word choice।",
+  "questions": [
+    {
+      "id": "pa2v_1",
+      "promptEn": "Choose the best word: 'I need to ___ an appointment with the dentist for Tuesday.'",
+      "promptBn": "সেরা শব্দটি বাছুন: 'I need to ___ an appointment with the dentist for Tuesday.'",
+      "options": [
+        "make",
+        "do",
+        "take",
+        "give"
+      ],
+      "correctAnswer": "make",
+      "explanationEn": "The collocation is 'make an appointment'; 'do/take/give an appointment' are not used.",
+      "explanationBn": "সঠিক collocation হলো 'make an appointment'; অন্য verb-গুলো এ অর্থে চলে না।",
+      "topic": "Collocations",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pa2v_2",
+      "promptEn": "Choose the best word: 'Could you ___ me a favour and post this letter?'",
+      "promptBn": "সেরা শব্দটি বাছুন: 'Could you ___ me a favour and post this letter?'",
+      "options": [
+        "do",
+        "make",
+        "give",
+        "take"
+      ],
+      "correctAnswer": "do",
+      "explanationEn": "'do someone a favour' is the fixed expression.",
+      "explanationBn": "'do someone a favour' নিশ্চিত প্রকাশ; 'make a favour' ভুল।",
+      "topic": "Collocations",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pa2v_3",
+      "promptEn": "Which word means 'to have enough money to buy something'?",
+      "promptBn": "কোন শব্দের অর্থ 'অর্থের সামর্থ্য থাকা কিছু কেনার'?",
+      "options": [
+        "afford",
+        "offer",
+        "attend",
+        "avoid"
+      ],
+      "correctAnswer": "afford",
+      "explanationEn": "'afford' = have enough money: 'I can't afford a new phone.'",
+      "explanationBn": "'afford' = কেনার মতো টাকা থাকা: 'I can't afford a new phone.'",
+      "topic": "Word Meaning",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pa2v_4",
+      "promptEn": "Choose the best word: 'Our train is ___ at Platform 5 in ten minutes.'",
+      "promptBn": "সেরা শব্দটি বাছুন: 'Our train is ___ at Platform 5 in ten minutes.'",
+      "options": [
+        "leaving",
+        "taking",
+        "making",
+        "serving"
+      ],
+      "correctAnswer": "leaving",
+      "explanationEn": "Trains 'leave' from platforms; 'taking/making/serving' do not fit departure.",
+      "explanationBn": "ট্রেন প্ল্যাটফর্ম থেকে 'leave' করে; অন্য verb-গুলো প্রস্থান-অর্থ দেয় না।",
+      "topic": "Travel Vocabulary",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pa2v_5",
+      "promptEn": "Choose the best word: 'The shop assistant ___ me some smaller shirts to try.'",
+      "promptBn": "সেরা শব্দটি বাছুন: 'The shop assistant ___ me some smaller shirts to try.'",
+      "options": [
+        "offered",
+        "denied",
+        "argued",
+        "complained"
+      ],
+      "correctAnswer": "offered",
+      "explanationEn": "'offer something to someone' = present for trying/accepting; fits a helpful assistant.",
+      "explanationBn": "'offer something to someone' = কারো কাছে নেওয়ার জন্য জুটিয়ে দেওয়া; সহায়ক দোকানদারের সঙ্গে মেলে।",
+      "topic": "Shopping Vocabulary",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pa2v_6",
+      "promptEn": "Which option completes it naturally: 'We moved to a flat ___ the school.' (very close to it)",
+      "promptBn": "কোন বিকল্পটি বাক্যটি স্বাচ্ছন্দ্যে পূরণ করে: 'We moved to a flat ___ the school.' (খুব কাছে)",
+      "options": [
+        "near",
+        "against",
+        "except",
+        "toward"
+      ],
+      "correctAnswer": "near",
+      "explanationEn": "'Near + noun' shows short distance; 'toward' means direction, not closeness of living.",
+      "explanationBn": "'near + noun' কম দূরত্ব বোঝায়; 'toward' দিক বোঝায়, থাকার কাছাকাছি নয়।",
+      "topic": "Prepositions of Place",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pa2v_7",
+      "promptEn": "Choose the best word: 'Please ___ the bill before signing it.'",
+      "promptBn": "সেরা শব্দটি বাছুন: 'Please ___ the bill before signing it.'",
+      "options": [
+        "check",
+        "kick",
+        "draw",
+        "wave"
+      ],
+      "correctAnswer": "check",
+      "explanationEn": "'check the bill' = verify the amount before payment.",
+      "explanationBn": "'check the bill' = টাকার হিসাব যাচাই করা; অন্যগুলো অনর্থক।",
+      "topic": "Everyday Verbs",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pa2v_8",
+      "promptEn": "Which word best replaces 'very tired' in a natural sentence?",
+      "promptBn": "'very tired'-এর প্রাকৃতিক প্রতিশব্দ কোনটি?",
+      "options": [
+        "exhausted",
+        "energetic",
+        "curious",
+        "polite"
+      ],
+      "correctAnswer": "exhausted",
+      "explanationEn": "'Exhausted' is the stronger everyday equivalent of 'very tired'.",
+      "explanationBn": "'exhausted' = খুব ক্লান্ত — 'very tired'-এর স্বাভাবিক শক্তিশালী রূপ।",
+      "topic": "Descriptive Adjectives",
+      "difficulty": "intermediate",
+      "marks": 5
+    }
+  ]
+}

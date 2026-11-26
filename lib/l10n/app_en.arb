@@ -1,0 +1,56 @@
+{
+  "appTitle": "Wordly",
+  "appTagline": "Learn Beyond Words.",
+  "subTagline": "Learn English. Speak Confidently.",
+
+  "navHome": "Home",
+  "navLearn": "Learn",
+  "navPractice": "Practice",
+  "navProgress": "Progress",
+  "navProfile": "Profile",
+
+  "greetingUser": "Hello, Learner! 👋",
+  "greetingSubtitle": "Ready to build confidence and expand your vocabulary today?",
+  "continueLearning": "Continue Learning",
+  "wordOfTheDay": "Word of the Day",
+  "quickPractice": "Quick Practice",
+
+  "tabVocabulary": "Vocabulary SM-2",
+  "tabGrammar": "Grammar Academy",
+  "tapCardToFlip": "Tap card to reveal definition & Bengali meaning",
+  "showBengaliTranslation": "Show Bengali Translation",
+  "hideBengaliTranslation": "Hide Bengali Translation",
+
+  "rateAgain": "Again",
+  "rateHard": "Hard",
+  "rateGood": "Good",
+  "rateEasy": "Easy",
+
+  "tabSpeaking": "Speaking",
+  "tabListening": "Listening",
+  "tabReadingWriting": "Reading/Writing",
+
+  "speakingInstruction": "Listen to the sentence, then tap the mic to repeat and check your pronunciation.",
+  "tapToSpeak": "Tap Mic to Speak",
+  "listeningToSpeech": "Tap to Stop Listening",
+
+  "analyticsTitle": "Learning Analytics",
+  "currentStreak": "Current Streak",
+  "wordsLearned": "Words Learned",
+  "bestStreak": "Best Streak",
+  "cefrLevel": "CEFR Level",
+  "recentQuizResults": "Recent Quiz Results",
+
+  "profileTitle": "Profile & Preferences",
+  "appLanguage": "App Language",
+  "selectLanguage": "Select Application Language",
+  "languageEnglish": "English",
+  "languageBengali": "বাংলা",
+  "dailyReminder": "Daily Study Reminders",
+  "aboutWordly": "About Wordly",
+  "privacyPolicy": "Privacy Policy",
+
+  "chooseLanguageTitle": "Choose Your Language",
+  "chooseLanguageSubtitle": "আপনার পছন্দ অনুযায়ী ভাষা নির্বাচন করুন",
+  "btnContinue": "Continue / চালিয়ে যান"
+}

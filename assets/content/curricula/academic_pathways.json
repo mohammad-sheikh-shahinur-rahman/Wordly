@@ -1,0 +1,642 @@
+{
+  "curriculumMeta": {
+    "systemVersion": "Wordly Academic Curriculum v2026.4",
+    "applicableSessions": [
+      "May/June 2026",
+      "Oct/Nov 2026",
+      "Jan/June 2027",
+      "May/June 2027"
+    ],
+    "disclaimerEn": "Wordly is an independent English education platform. All lessons, revision notes, and past-paper-style practice tasks are original educational materials created for learner preparation. Wordly does not claim official accreditation, affiliation, or endorsement by Cambridge Assessment International Education, Pearson Edexcel, OxfordAQA, IELTS partners, ETS, or any examination board.",
+    "disclaimerBn": "Wordly একটি স্বতন্ত্র ইংরেজি শিক্ষা প্ল্যাটফর্ম। এখানে প্রদত্ত সকল লেসন, রিভিশন নোট এবং অনুশীলনমূলক প্রশ্নগুলো শিক্ষার্থীদের প্রস্তুতির জন্য তৈরি মৌলিক (Original) ও এআই-সহায়ক শিক্ষা উপকরণ। কেমব্রিজ, পিয়ারসন এডেক্সেল, অক্সফোর্ড বা অন্য কোনো পরীক্ষা বোর্ডের সাথে এর প্রাতিষ্ঠানিক অনুমোদনের দাবি করা হয় না এবং কোনো কপিরাইটযুক্ত অফিসিয়াল প্রশ্নপত্র হুবহু নকল করা হয়নি।"
+  },
+  "learningLevels": [
+    {
+      "id": "lvl_beginner",
+      "name": "Beginner",
+      "nameBn": "প্রাথমিক স্তর (Beginner)",
+      "cefr": "A1",
+      "track": "CEFR Foundation",
+      "xpRequired": 0,
+      "focus": "Basic phonics, everyday nouns/verbs, Present Simple, survival greetings"
+    },
+    {
+      "id": "lvl_elementary",
+      "name": "Elementary",
+      "nameBn": "প্রারম্ভিক স্তর (Elementary)",
+      "cefr": "A2",
+      "track": "CEFR Foundation",
+      "xpRequired": 200,
+      "focus": "Core tenses, articles, prepositions, short paragraphs, daily dialogues"
+    },
+    {
+      "id": "lvl_pre_int",
+      "name": "Pre-Intermediate",
+      "nameBn": "প্রাক-মাধ্যমিক স্তর (Pre-Intermediate)",
+      "cefr": "A2+",
+      "track": "CEFR Progression",
+      "xpRequired": 450,
+      "focus": "Connected sentences, Present Perfect, modal verbs, guided reading comprehension"
+    },
+    {
+      "id": "lvl_intermediate",
+      "name": "Intermediate",
+      "nameBn": "মাধ্যমিক স্তর (Intermediate)",
+      "cefr": "B1",
+      "track": "CEFR Progression",
+      "xpRequired": 800,
+      "focus": "All 12 tenses, conditionals, active/passive voice, structured essay writing"
+    },
+    {
+      "id": "lvl_upper_int",
+      "name": "Upper-Intermediate",
+      "nameBn": "উচ্চ-মাধ্যমিক স্তর (Upper-Intermediate)",
+      "cefr": "B2",
+      "track": "CEFR Progression",
+      "xpRequired": 1200,
+      "focus": "Complex clauses, discourse markers, summary synthesis, critical reading"
+    },
+    {
+      "id": "lvl_advanced",
+      "name": "Advanced",
+      "nameBn": "উন্নত স্তর (Advanced)",
+      "cefr": "C1",
+      "track": "CEFR Mastery",
+      "xpRequired": 1800,
+      "focus": "Rhetorical analysis, nominalization, inverted conditionals, academic research prose"
+    },
+    {
+      "id": "lvl_proficient",
+      "name": "Proficient",
+      "nameBn": "দক্ষ ও পারদর্শী স্তর (Proficient)",
+      "cefr": "C2",
+      "track": "CEFR Mastery",
+      "xpRequired": 2500,
+      "focus": "Nuanced stylistic mastery, literary criticism, publication-grade argumentation"
+    },
+    {
+      "id": "lvl_academic",
+      "name": "Academic English",
+      "nameBn": "একাডেমিক ইংলিশ",
+      "cefr": "B2–C1",
+      "track": "Academic & Board Track",
+      "xpRequired": 600,
+      "focus": "Academic register, citation, hedging, synthesis, seminar & thesis writing"
+    },
+    {
+      "id": "lvl_olevel",
+      "name": "O Level / IGCSE",
+      "nameBn": "ও-লেভেল ও আইজিসিএসই ট্র্যাক",
+      "cefr": "Syllabus-Specific",
+      "track": "Examination Board Syllabus",
+      "xpRequired": 500,
+      "focus": "Comprehension, Writer's Effect, Summary Writing, Directed Writing & Composition"
+    },
+    {
+      "id": "lvl_alevel",
+      "name": "AS & A Level",
+      "nameBn": "এএস এবং এ-লেভেল ট্র্যাক",
+      "cefr": "Syllabus-Specific",
+      "track": "Examination Board Syllabus",
+      "xpRequired": 1000,
+      "focus": "Text & Discourse Analysis, Stylistic Commentary, Editorial Writing, Literary Criticism"
+    },
+    {
+      "id": "lvl_university",
+      "name": "University English",
+      "nameBn": "বিশ্ববিদ্যালয় ও ভর্তি ইংলিশ",
+      "cefr": "C1",
+      "track": "Higher Education Track",
+      "xpRequired": 900,
+      "focus": "Critical reading, research paper structure, IBA/University admission analytical grammar"
+    },
+    {
+      "id": "lvl_professional",
+      "name": "Professional English",
+      "nameBn": "পেশাগত ও কর্পোরেট ইংলিশ",
+      "cefr": "B2–C1",
+      "track": "Career Track",
+      "xpRequired": 700,
+      "focus": "Executive reports, cross-cultural negotiation, formal emails, presentation rhetoric"
+    }
+  ],
+  "pathways": [
+    {
+      "id": "school_english",
+      "category": "A. School-Level English",
+      "title": "School-Level English Pathway (Primary to Secondary)",
+      "titleBn": "স্কুল পর্যায়ের পূর্ণাঙ্গ ইংরেজি কারিকুলাম (প্রাইমারি থেকে সেকেন্ডারি)",
+      "boards": [
+        "National & International School Standard"
+      ],
+      "subprograms": [
+        {
+          "id": "sch_primary",
+          "name": "Primary English (Classes 1–3)",
+          "nameBn": "প্রাইমারি ইংলিশ (১ম–৩য় শ্রেণি)",
+          "skills": [
+            "Phonics & Pronunciation",
+            "Basic Naming & Action Words",
+            "Simple Sentence Construction",
+            "Picture-Based Story Reading"
+          ],
+          "lessonSummaryEn": "Builds foundational literacy through high-frequency sight words, simple subject-verb-object sentences, and interactive spoken greetings.",
+          "lessonSummaryBn": "সঠিক উচ্চারণ (Phonics), প্রতিদিনের চেনা শব্দ এবং ছোট ছোট বাক্য গঠনের মাধ্যমে শিশুদের ইংরেজির মজবুত ভিত্তি তৈরি করে।"
+        },
+        {
+          "id": "sch_elementary",
+          "name": "Elementary English (Classes 4–5)",
+          "nameBn": "এলিমেন্টারি ইংলিশ (৪র্থ–৫ম শ্রেণি)",
+          "skills": [
+            "Parts of Speech",
+            "Core Tenses",
+            "Short Paragraph Writing",
+            "Unseen Passage Comprehension"
+          ],
+          "lessonSummaryEn": "Introduces structured grammar, paragraph unity (Topic Sentence + Supporting Details), and guided reading comprehension.",
+          "lessonSummaryBn": "পদ প্রকরণ (Parts of Speech), মৌলিক Tense এবং অনুচ্ছেদ লেখার নিয়ম (Topic Sentence ও বিস্তারিত বাক্য) শেখানো হয়।"
+        },
+        {
+          "id": "sch_lower_sec",
+          "name": "Lower Secondary English (Classes 6–8)",
+          "nameBn": "লোয়ার সেকেন্ডারি ইংলিশ (৬ষ্ঠ–৮ম শ্রেণি)",
+          "skills": [
+            "Voice & Narration",
+            "Formal & Informal Letters/Emails",
+            "Dialogue & Summary Writing",
+            "Spoken Fluency"
+          ],
+          "lessonSummaryEn": "Develops sentence transformation (Active/Passive, Direct/Indirect), formal correspondence, and cohesive multi-paragraph compositions.",
+          "lessonSummaryBn": "বাক্য রূপান্তর (Voice, Narration), ফরমাল ইমেইল/চিঠি লেখা এবং সাবলীলভাবে কথোপকথনের দক্ষতা তৈরি করে।"
+        },
+        {
+          "id": "sch_secondary",
+          "name": "Secondary English (Classes 9–10 / SSC Standard)",
+          "nameBn": "সেকেন্ডারি ইংলিশ (৯ম–১০ম শ্রেণি)",
+          "skills": [
+            "English Grammar & Composition",
+            "Reading Comprehension",
+            "Creative Writing",
+            "Vocabulary Development",
+            "Spoken English"
+          ],
+          "lessonSummaryEn": "Comprehensive mastery of modifiers, connectors, right form of verbs, analytical reading comprehension, creative story/essay writing, and public speaking.",
+          "lessonSummaryBn": "পূর্ণাঙ্গ গ্রামার ও কমপোজিশন, ক্রিটিক্যাল রিডিং, সৃজনশীল রচনা (Creative Writing), শব্দভাণ্ডার সমৃদ্ধকরণ এবং স্পোকেন ইংলিশের সমন্বিত প্রস্তুতি।"
+        }
+      ]
+    },
+    {
+      "id": "cambridge_pathway",
+      "category": "B. Cambridge International Curriculum",
+      "title": "Cambridge International English Pathway",
+      "titleBn": "কেমব্রিজ ইন্টারন্যাশনাল ইংলিশ কারিকুলাম",
+      "boards": [
+        "Cambridge Pathway (Independent Study Support)"
+      ],
+      "subprograms": [
+        {
+          "id": "cam_primary_lower",
+          "name": "Cambridge Primary (0058) & Lower Secondary (0861)",
+          "nameBn": "কেমব্রিজ প্রাইমারি এবং লোয়ার সেকেন্ডারি ইংলিশ",
+          "skills": [
+            "Fiction & Non-Fiction Text Types",
+            "Explicit & Implicit Meaning",
+            "Descriptive & Persuasive Writing"
+          ],
+          "lessonSummaryEn": "Focuses on analyzing how writers use structural and linguistic choices across fiction, poetry, and non-fiction texts.",
+          "lessonSummaryBn": "গল্প, কবিতা এবং নন-ফিকশন লেখায় লেখক কীভাবে ভাষা ও কাঠামোর ব্যবহার করেন তা বিশ্লেষণ করা এবং সৃজনশীল লেখা শেখানো হয়।"
+        },
+        {
+          "id": "cam_igcse",
+          "name": "Cambridge IGCSE English (First Language 0500 / Second Language 0510)",
+          "nameBn": "কেমব্রিজ IGCSE ইংলিশ (ফার্স্ট ও সেকেন্ড ল্যাঙ্গুয়েজ)",
+          "skills": [
+            "Summary Writing",
+            "Writer's Effect Analysis",
+            "Extended Response to Reading",
+            "Directed Writing & Composition"
+          ],
+          "lessonSummaryEn": "Develops high-level reading inference, stylistic analysis of imagery, register adaptation (speech, letter, report, article), and narrative/descriptive writing.",
+          "lessonSummaryBn": "পাঠ্য বিশ্লেষণ, লেখকের শব্দচয়নের প্রভাব (Writer's Effect), সামারি রাইটিং এবং বিভিন্ন ফরম্যাটে (ভাষণ, রিপোর্ট, আর্টিকেল) লেখার পূর্ণাঙ্গ প্রস্তুতি।"
+        },
+        {
+          "id": "cam_olevel",
+          "name": "Cambridge O Level English Language (1123)",
+          "nameBn": "কেমব্রিজ ও-লেভেল ইংলিশ ল্যাঙ্গুয়েজ (১১২৩)",
+          "skills": [
+            "Paper 1: Comprehension & Summary",
+            "Vocabulary in Context & Writer's Craft",
+            "Paper 2: Directed Writing",
+            "Descriptive & Narrative Composition"
+          ],
+          "lessonSummaryEn": "Aligned with the 2024–2027 syllabus structure: Paper 1 (Reading: comprehension questions, vocabulary/language analysis, and 150-word summary synthesis) and Paper 2 (Writing: 250–350 word Directed Writing with evaluation + 350–450 word Descriptive or Narrative Composition).",
+          "lessonSummaryBn": "নতুন সিলেবাস (২০২৪–২০২৭) অনুযায়ী সাজানো: পেপার ১ (রিডিং কমপ্রিহেনশন, লেখকের ভাষাগত কৌশল এবং ১৫০ শব্দের সামারি) এবং পেপার ২ (ডিরেক্টেড রাইটিং ও বর্ণনামূলক/গল্পমূলক রচনা)।"
+        },
+        {
+          "id": "cam_as_alevel",
+          "name": "Cambridge International AS & A Level English (Language 9093 & Literature 9695)",
+          "nameBn": "কেমব্রিজ ইন্টারন্যাশনাল এএস এবং এ-লেভেল ইংলিশ (৯০৯৩ ও ৯৬৯৫)",
+          "skills": [
+            "Text & Discourse Analysis",
+            "Stylistic Commentary",
+            "Directed Writing Transformation",
+            "Language Change & Child Language Acquisition",
+            "Critical Literary Interpretation"
+          ],
+          "lessonSummaryEn": "Rigorous linguistic and literary scholarship: analyzing form, structure, register, lexis, syntax, and pragmatics in unseen texts (9093), alongside close critical reading of drama, poetry, and prose (9695).",
+          "lessonSummaryBn": "উচ্চতর ভাষাগত ও সাহিত্যিক বিশ্লেষণ: অদেখা টেক্সটের ফর্ম, স্ট্রাকচার, রেজিস্টার, শব্দচয়ন ও বাক্যতত্ত্ব বিশ্লেষণ (Commentary Writing) এবং নাটক, কবিতা ও গদ্যের সমালোচনামূলক মূল্যায়ন।"
+        }
+      ]
+    },
+    {
+      "id": "other_international",
+      "category": "C. Other International Curricula",
+      "title": "Pearson Edexcel & Oxford International English",
+      "titleBn": "পিয়ারসন এডেক্সেল এবং অক্সফোর্ড ইন্টারন্যাশনাল কারিকুলাম",
+      "boards": [
+        "Pearson Edexcel (Independent Prep)",
+        "Oxford International / OxfordAQA (Independent Prep)"
+      ],
+      "subprograms": [
+        {
+          "id": "edexcel_igcse",
+          "name": "Pearson Edexcel International GCSE English Language (4EA1 / 4EB1)",
+          "nameBn": "পিয়ারসন এডেক্সেল ইন্টারন্যাশনাল জিসিএসই ইংলিশ (4EA1 / 4EB1)",
+          "skills": [
+            "Non-Fiction & Transactional Writing",
+            "Poetry & Prose Analysis",
+            "Comparative Text Analysis",
+            "Imaginative Writing"
+          ],
+          "lessonSummaryEn": "Covers unseen non-fiction comprehension, comparative analysis of two texts, transactional writing (speeches, articles, letters), and imaginative composition.",
+          "lessonSummaryBn": "নন-ফিকশন অনুচ্ছেদ বিশ্লেষণ, দুটি টেক্সটের তুলনামূলক আলোচনা (Comparative Analysis) এবং ট্রানজেকশনাল ও ইমাজিনেটিভ রাইটিং প্রস্তুতি।"
+        },
+        {
+          "id": "edexcel_ial",
+          "name": "Pearson Edexcel International A Level (IAL) English (WEN01 / WET01)",
+          "nameBn": "পিয়ারসন এডেক্সেল ইন্টারন্যাশনাল এ-লেভেল ইংলিশ (WEN01 / WET01)",
+          "skills": [
+            "Context & Identity in Language",
+            "Language in Transition",
+            "Crafting Creative & Analytical Texts",
+            "Independent Linguistic Investigation"
+          ],
+          "lessonSummaryEn": "Modular international A Level preparation focusing on sociolinguistic variation, mode/field/tenor analysis, and genre recreation.",
+          "lessonSummaryBn": "মডিউলার পদ্ধতিতে ভাষার সামাজিক বৈচিত্র্য, প্রেক্ষাপট ও পরিচিতি এবং সৃজনশীল ও বিশ্লেষণধর্মী টেক্সট রচনার প্রস্তুতি।"
+        },
+        {
+          "id": "oxford_intl",
+          "name": "Oxford International Curriculum & OxfordAQA English (9270 / 9670)",
+          "nameBn": "অক্সফোর্ড ইন্টারন্যাশনাল কারিকুলাম ও OxfordAQA ইংলিশ",
+          "skills": [
+            "Global Literacy & Wellbeing Themes",
+            "Literary & Non-Literary Enquiry",
+            "Academic Research & Source Evaluation"
+          ],
+          "lessonSummaryEn": "Integrates global citizenship themes with structured reading comprehension, rhetorical writing, and spoken presentation skills.",
+          "lessonSummaryBn": "বৈশ্বিক সাক্ষরতা, কাঠামোগত পঠন-অনুধাবন, যুক্তিনির্ভর রাইটিং এবং মৌখিক উপস্থাপনা দক্ষতার সমন্বিত কারিকুলাম।"
+        }
+      ]
+    }
+  ],
+  "oaLevelDashboards": {
+    "oLevel": {
+      "levelTitle": "O Level & IGCSE Dedicated Academic Dashboard",
+      "levelTitleBn": "ও-লেভেল এবং আইজিসিএসই ডেডিকেটেড একাডেমিক ড্যাশবোর্ড",
+      "boards": [
+        {
+          "boardId": "cambridge_o",
+          "boardName": "Cambridge International (O Level / IGCSE)",
+          "syllabuses": [
+            {
+              "syllabusCode": "1123",
+              "subjectName": "English Language (O Level 1123)",
+              "syllabusVersion": "2024–2027 Specification",
+              "sessions": [
+                "May/June 2026",
+                "Oct/Nov 2026",
+                "May/June 2027"
+              ],
+              "chapters": [
+                {
+                  "id": "ol_1123_ch1",
+                  "title": "Paper 1 Task 1: Reading Comprehension & Implicit Inference",
+                  "titleBn": "পেপার ১ টাস্ক ১: রিডিং কমপ্রিহেনশন ও অন্তর্নিহিত অর্থ উদ্ধার",
+                  "weight": "25 Marks (Paper 1)",
+                  "checklistItems": [
+                    "Distinguish explicit retrieval questions from 'in your own words' inference questions",
+                    "Paraphrase key phrases without copying 4+ consecutive words from the text",
+                    "Analyze how specific word choices and literary imagery create atmosphere"
+                  ],
+                  "revisionNoteEn": "When a question asks 'Explain in your own words what the writer means by...', identify the two distinct ideas in the quoted phrase and substitute each with a contextually accurate synonym.",
+                  "revisionNoteBn": "প্রশ্নে যখন 'Explain in your own words' লেখা থাকে, তখন উদ্ৃব্দত অংশের মূল শব্দগুলো হুবহু কপি না করে প্রেক্ষাপট অনুযায়ী সমার্থক শব্দ বা নিজস্ব বাক্য গঠন ব্যবহার করতে হবে।",
+                  "modelAnswerEn": "Question: Explain why the narrator describes the marketplace as a 'labyrinth of deafening urgency' (2 marks).\nModel Answer: The narrator means that the market was a confusing, maze-like network of narrow stalls ('labyrinth') and was filled with overwhelmingly loud noise and frantic, hurried activity ('deafening urgency').",
+                  "modelAnswerGuidanceBn": "উত্তর তৈরির নির্দেশিকা: ২ নম্বরের প্রশ্নের জন্য ফ্রেজটির দুটি অংশকে ('labyrinth' = গোলকধাঁধার মতো জটিল পথ, এবং 'deafening urgency' = প্রচণ্ড কোলাহল ও তাড়াহুড়ো) আলাদাভাবে নিজের ভাষায় ব্যাখ্যা করা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "In Paper 1 Comprehension, what is the golden rule for 'Own Words' questions?",
+                    "qBn": "পেপার ১ কমপ্রিহেনশনের 'Own Words' প্রশ্নের ক্ষেত্রে প্রধান নিয়ম কোনটি?",
+                    "options": [
+                      "Copy the full sentence from the passage inside quotation marks",
+                      "Substitute the key words of the target phrase with accurate synonyms in context",
+                      "Write a 150-word summary of the whole paragraph",
+                      "Only write one single word"
+                    ],
+                    "correctIndex": 1,
+                    "explanationEn": "Examiners award marks for demonstrating comprehension by recasting the key lexical items into your own words.",
+                    "explanationBn": "মূল শব্দগুলোর অর্থ বুঝে নিজের ভাষায় সমার্থক শব্দ দিয়ে প্রকাশ করলেই পূর্ণ নম্বর পাওয়া যায়।"
+                  }
+                },
+                {
+                  "id": "ol_1123_ch2",
+                  "title": "Paper 1 Task 2: Summary Writing & Synthesis (150 Words)",
+                  "titleBn": "পেপার ১ টাস্ক ২: সামারি রাইটিং ও তথ্য সমন্বয় (১৫০ শব্দ)",
+                  "weight": "25 Marks (15 Reading + 10 Writing)",
+                  "checklistItems": [
+                    "Identify 10–12 distinct content points directly answering the summary prompt",
+                    "Group related points logically rather than following paragraph-by-paragraph order blindly",
+                    "Use complex sentences and discourse markers to stay strictly within 150 words"
+                  ],
+                  "revisionNoteEn": "Exclude examples, repetitions, direct quotations, and figurative language. Combine two or three related content points into a single sentence using participial phrases or nominalization.",
+                  "revisionNoteBn": "সামারিতে কোনো উদাহরণ, উদ্ধৃতি বা পুনরাবৃত্তি রাখা যাবে না। প্যাসেজ থেকে ১০-১২টি মূল পয়েন্ট খুঁজে বের করে সেগুলোকে যৌক্তিকভাবে যুক্ত করে একটিমাত্র অনুচ্ছেদে ১৫০ শব্দের মধ্যে লিখতে হবে।",
+                  "modelAnswerEn": "Model Summary Excerpt: Urban vertical farming maximizes agricultural yield in limited city spaces while drastically reducing water consumption through closed-loop hydroponic recycling. Furthermore, growing produce near consumers eliminates long-distance freight emissions and guarantees year-round harvests regardless of seasonal weather fluctuations.",
+                  "modelAnswerGuidanceBn": "উত্তর তৈরির নির্দেশিকা: মাত্র দুটি সুসংহত বাক্যে ৫টি ভিন্ন কনটেন্ট পয়েন্ট (স্থানের সর্বোত্তম ব্যবহার, পানির সাশ্রয়, পরিবহন দূষণ হ্রাস, সতেজ পণ্য এবং সারা বছর উৎপাদন) নিজের ভাষায় যুক্ত করা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "Which of the following MUST be excluded from an O Level 1123 Summary?",
+                    "qBn": "ও-লেভেল ১১২৩ সামারি রাইটিংয়ে নিচের কোনটি অবশ্যই বাদ দিতে হবে?",
+                    "options": [
+                      "Key factual points relevant to the question focus",
+                      "Connective words like 'furthermore' and 'consequently'",
+                      "Personal opinions, lengthy examples, and direct quotations",
+                      "Paraphrased vocabulary"
+                    ],
+                    "correctIndex": 2,
+                    "explanationEn": "Summaries must only synthesize ideas from the passage without personal commentary, examples, or direct quotes.",
+                    "explanationBn": "সামারিতে নিজস্ব মতামত, উদাহরণ বা হুবহু উদ্ধৃতি দেওয়া সম্পূর্ণ নিষিদ্ধ।"
+                  }
+                },
+                {
+                  "id": "ol_1123_ch3",
+                  "title": "Paper 2 Section 1: Directed Writing & Critical Evaluation",
+                  "titleBn": "পেপার ২ সেকশন ১: ডিরেক্টেড রাইটিং ও মূল্যায়নধর্মী লিখন",
+                  "weight": "25 Marks (15 Writing + 10 Reading/Evaluation)",
+                  "checklistItems": [
+                    "Adopt the required VARP (Voice, Audience, Register, Purpose) for Speech, Letter, Article, or Report",
+                    "Synthesize arguments from both stimulus texts",
+                    "Evaluate implicit claims and develop a clear, persuasive stance (250–350 words)"
+                  ],
+                  "revisionNoteEn": "In the updated 1123 syllabus, Directed Writing requires evaluating ideas from one or two short texts and producing an argumentative/discursive letter, speech, article, or report.",
+                  "revisionNoteBn": "নতুন ১১২৩ সিলেবাস অনুযায়ী ডিরেক্টেড রাইটিংয়ে প্রদত্ত অনুচ্ছেদগুলোর যুক্তি মূল্যায়ন (Evaluate) করে নির্দিষ্ট ফরম্যাটে (চিঠি, ভাষণ, আর্টিকেল বা রিপোর্ট) ২৫০–৩৫০ শব্দের একটি যুক্তিপূর্ণ লেখা তৈরি করতে হয়।",
+                  "modelAnswerEn": "Model Opening (School Magazine Article): While proponents of four-day school weeks claim that longer weekends boost student wellbeing, packing the same rigorous curriculum into ten-hour school days risks causing severe cognitive fatigue.",
+                  "modelAnswerGuidanceBn": "উত্তর তৈরির নির্দেশিকা: প্রথম বাক্যেই প্রদত্ত টেক্সটের দাবিটি উল্লেখ করে সেটির বাস্তবসম্মত সমালোচনা (Evaluation) উপস্থাপন করা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "What does 'Register' refer to in Directed Writing?",
+                    "qBn": "ডিরেক্টেড রাইটিংয়ে 'Register' বলতে কী বোঝায়?",
+                    "options": [
+                      "The attendance sheet of the examination hall",
+                      "The appropriate level of formality, tone, and vocabulary suited to the audience and purpose",
+                      "Counting the total number of paragraphs",
+                      "Writing only in the passive voice"
+                    ],
+                    "correctIndex": 1,
+                    "explanationEn": "Register is the stylistic tone and formality level matched to your target reader (e.g., Principal vs. fellow students).",
+                    "explanationBn": "পাঠক ও উদ্দেশ্য অনুযায়ী ভাষার প্রমিত মান, ভঙ্গি (Tone) ও ফরমালিটির স্তরকে Register বলে।"
+                  }
+                },
+                {
+                  "id": "ol_1123_ch4",
+                  "title": "Paper 2 Section 2: Descriptive & Narrative Composition",
+                  "titleBn": "পেপার ২ সেকশন ২: বর্ণনামূলক এবং গল্পমূলক রচনা (Composition)",
+                  "weight": "25 Marks (350–450 Words)",
+                  "checklistItems": [
+                    "Descriptive: Use multi-sensory imagery (sight, sound, smell, tactile) without turning it into a plot-driven story",
+                    "Narrative: Build a tight narrative arc (Exposition, Rising Tension, Climax, Resolution) with authentic dialogue",
+                    "Vary sentence length (short punchy sentences for tension; complex sentences for atmosphere)"
+                  ],
+                  "revisionNoteEn": "Avoid clichés and overly melodramatic endings ('and then I woke up, it was all a dream'). Focus on precise verbs and evocative sensory details.",
+                  "revisionNoteBn": "গল্পের শেষে 'হঠাৎ ঘুম ভেঙে দেখলাম সবই স্বপ্ন ছিল'—এমন গতানুগতিক সমাপ্তি এড়িয়ে চলুন। বর্ণনামূলক রচনায় পঞ্চইন্দ্রিয়ের অনুভূতি (দৃশ্য, শব্দ, ঘ্রাণ, স্পর্শ) ফুটিয়ে তুলুন।",
+                  "modelAnswerEn": "Model Descriptive Paragraph: Amber streetlights flickered across the rain-slicked cobblestones, casting elongated shadows that trembled with every gust of monsoon wind.",
+                  "modelAnswerGuidanceBn": "উত্তর তৈরির নির্দেশিকা: সাধারণ 'The street was wet and dark' না লিখে 'flickered', 'rain-slicked cobblestones', 'elongated shadows' ব্যবহার করে দৃশ্যমান চিত্রকল্প তৈরি করা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "What is the key difference between a Descriptive and a Narrative composition?",
+                    "qBn": "Descriptive এবং Narrative রচনার মূল পার্থক্য কী?",
+                    "options": [
+                      "Descriptive focuses on sensory atmosphere and imagery of a scene/person, whereas Narrative develops a plot with conflict and resolution",
+                      "Descriptive must be written in bullet points",
+                      "Narrative cannot include any characters",
+                      "There is no difference between them"
+                    ],
+                    "correctIndex": 0,
+                    "explanationEn": "Descriptive writing paints a vivid sensory picture; Narrative writing tells a structured story with a plot arc.",
+                    "explanationBn": "Descriptive রচনায় দৃশ্য বা পরিবেশের নিখুঁত বর্ণনা প্রাধান্য পায়, আর Narrative রচনায় কাহিনী, চরিত্র ও ঘটনার ক্রমবিকাশ থাকে।"
+                  }
+                }
+              ]
+            },
+            {
+              "syllabusCode": "0500",
+              "subjectName": "IGCSE First Language English (0500)",
+              "syllabusVersion": "2024–2027 Specification",
+              "sessions": [
+                "May/June 2026",
+                "Oct/Nov 2026"
+              ],
+              "chapters": [
+                {
+                  "id": "ig_0500_ch1",
+                  "title": "Paper 1 Question 2(d): Writer's Effect & Imagery Analysis",
+                  "titleBn": "পেপার ১ প্রশ্ন ২(ডি): লেখকের ভাষাগত প্রভাব ও চিত্রকল্প বিশ্লেষণ",
+                  "weight": "15 Marks",
+                  "checklistItems": [
+                    "Select 3 powerful image-bearing phrases from each designated paragraph",
+                    "Explain the literal meaning, the literary device/connotation, and the emotional effect on the reader"
+                  ],
+                  "revisionNoteEn": "Follow the 4-step analytical formula: (1) Overall effect of paragraph, (2) Quote precise phrase, (3) Literal meaning, (4) Connotations & sensory impact.",
+                  "revisionNoteBn": "Writer's Effect লেখার ৪-ধাপের নিয়ম: ১) অনুচ্ছেদের সামগ্রিক ভাব, ২) সঠিক শব্দগুচ্ছ উদ্ধৃত করা, ৩) আক্ষরিক অর্থ, ৪) রূপক অর্থ ও পাঠকের মনে এর প্রভাব।",
+                  "modelAnswerEn": "The phrase 'iron grip of winter' personifies the season as a ruthless captor, evoking a sense of inescapable harshness and physical paralysis.",
+                  "modelAnswerGuidanceBn": "এখানে 'iron grip of winter' ফ্রেজটির Personification চিহ্নিত করে এর মাধ্যমে কীভাবে কঠোরতা ও অসহায়ত্ব ফুটে উঠেছে তা ব্যাখ্যা করা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "In IGCSE 0500 Question 2(d), how many powerful choices should you analyze per paragraph?",
+                    "qBn": "IGCSE 0500 প্রশ্ন ২(ডি)-তে প্রতিটি অনুচ্ছেদ থেকে কয়টি শক্তিশালী ফ্রেজ বিশ্লেষণ করা উচিত?",
+                    "options": [
+                      "1 choice",
+                      "3 choices per paragraph (6 total)",
+                      "15 choices",
+                      "No quotes are needed"
+                    ],
+                    "correctIndex": 1,
+                    "explanationEn": "Analyzing 3 strong choices from each of the two paragraphs (6 in total) with literal and implicit meanings is the benchmark for top-band marks.",
+                    "explanationBn": "দুটি অনুচ্ছেদের প্রতিটি থেকে ৩টি করে মোট ৬টি ফ্রেজের আক্ষরিক ও অন্তর্নিহিত প্রভাব বিশ্লেষণ করাই সর্বোচ্চ নম্বরের মানদণ্ড।"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "boardId": "edexcel_o",
+          "boardName": "Pearson Edexcel International GCSE",
+          "syllabuses": [
+            {
+              "syllabusCode": "4EA1",
+              "subjectName": "English Language A (4EA1)",
+              "syllabusVersion": "Current Specification",
+              "sessions": [
+                "Jan 2026",
+                "May/June 2026",
+                "Nov 2026"
+              ],
+              "chapters": [
+                {
+                  "id": "ed_4ea1_ch1",
+                  "title": "Paper 1: Non-Fiction Comparison & Transactional Writing",
+                  "titleBn": "পেপার ১: নন-ফিকশন তুলনামূলক বিশ্লেষণ ও ট্রানজেকশনাল রাইটিং",
+                  "weight": "60% of Total Qualification",
+                  "checklistItems": [
+                    "Compare writers' perspectives and linguistic perspectives across Text 1 and Text 2",
+                    "Write persuasive transactional texts (speeches, articles, formal letters)"
+                  ],
+                  "revisionNoteEn": "Use comparative signposts ('Similarly, both writers employ...', 'In stark contrast, Text 2 shifts to...') throughout your comparison essay.",
+                  "revisionNoteBn": "দুটি টেক্সটের তুলনা করার সময় প্রতিটি অনুচ্ছেদে তুলনামূলক সংযোজক শব্দ (Similarly, Conversely, Whereas) ব্যবহার করে উভয় লেখকের দৃষ্টিভঙ্গি ও ভাষার তুলনা করুন।",
+                  "modelAnswerEn": "Both writers convey awe toward the Arctic landscape; however, whereas Text 1 employs scientific lexis to remain detached, Text 2 uses intimate first-person sensory metaphors.",
+                  "modelAnswerGuidanceBn": "একই বাক্যে উভয় লেখকের সাদৃশ্য এবং ভাষাগত বৈসাদৃশ্য (Scientific lexis বনাম Sensory metaphors) তুলে ধরা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "Which comparative structure is strongest for Edexcel 4EA1 Question 5?",
+                    "qBn": "Edexcel 4EA1-এর তুলনামূলক প্রশ্নের জন্য কোন পদ্ধতিটি সবচেয়ে কার্যকর?",
+                    "options": [
+                      "Write everything about Text 1 first, and only mention Text 2 in the last line",
+                      "Integrated point-by-point comparison analyzing perspectives, language, and structure of both texts together",
+                      "Summarize the plot without quoting",
+                      "Copy paragraphs from both texts"
+                    ],
+                    "correctIndex": 1,
+                    "explanationEn": "Integrated point-by-point comparison earns the highest assessment level.",
+                    "explanationBn": "পয়েন্ট ধরে উভয় টেক্সটের ভাষা ও দৃষ্টিভঙ্গির সমন্বিত তুলনা (Integrated Comparison) করলে সর্বোচ্চ নম্বর পাওয়া যায়।"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "aLevel": {
+      "levelTitle": "AS & A Level Dedicated Academic Dashboard",
+      "levelTitleBn": "এএস এবং এ-লেভেল ডেডিকেটেড একাডেমিক ড্যাশবোর্ড",
+      "boards": [
+        {
+          "boardId": "cambridge_a",
+          "boardName": "Cambridge International AS & A Level",
+          "syllabuses": [
+            {
+              "syllabusCode": "9093",
+              "subjectName": "English Language (AS & A Level 9093)",
+              "syllabusVersion": "2024–2027 Specification",
+              "sessions": [
+                "May/June 2026",
+                "Oct/Nov 2026",
+                "May/June 2027"
+              ],
+              "chapters": [
+                {
+                  "id": "al_9093_ch1",
+                  "title": "Paper 1: Reading & Directed Writing + Stylistic Commentary",
+                  "titleBn": "পেপার ১: ডিরেক্টেড রাইটিং এবং স্টাইলিস্টিক কমেন্টারি (ভাষাগত বিশ্লেষণ)",
+                  "weight": "50 Marks (AS Level Paper 1)",
+                  "checklistItems": [
+                    "Analyze Form, Structure, Register, Tone, Lexis, Grammar/Syntax, and Figurative Language",
+                    "Write a 150–200 word Directed Writing piece adapting style/genre, followed by a comparative commentary",
+                    "Use precise linguistic metalanguage (asyndetic listing, triadic structure, modality, semantic field)"
+                  ],
+                  "revisionNoteEn": "Follow the P-E-E-L + Metalanguage framework: Point (form/context), Evidence (short embedded quote), Explanation (linguistic terminology), Link to Audience/Purpose.",
+                  "revisionNoteBn": "এ-লেভেল কমেন্টারিতে অবশ্যই ভাষাগত পরিভাষা (Linguistic Metalanguage—যেমন: Semantic field, Deontic/Epistemic modality, Syntactic parallelism) ব্যবহার করে লেখকের উদ্দেশ্য বিশ্লেষণ করতে হবে।",
+                  "modelAnswerEn": "Model Commentary Excerpt: The speaker establishes authoritative ethos through high-certainty epistemic modality ('will undoubtedly transform') and a triadic structure ('faster, cleaner, fairer'), creating rhythmic momentum that persuades skeptical stakeholders.",
+                  "modelAnswerGuidanceBn": "উত্তর তৈরির নির্দেশিকা: এখানে কেবল 'the writer uses good words' না বলে সুনির্দিষ্ট পরিভাষা ('epistemic modality' ও 'triadic structure') উল্লেখ করে শ্রোতার ওপর তার মনস্তাত্ত্বিক প্রভাব ব্যাখ্যা করা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "In A Level 9093 Commentary Writing, what is a 'Semantic Field'?",
+                    "qBn": "এ-লেভেল ৯০৯৩ কমেন্টারি রাইটিংয়ে 'Semantic Field' বলতে কী বোঝায়?",
+                    "options": [
+                      "A group of words within a text that relate to the same topic or conceptual domain (e.g., warfare, medicine, nature)",
+                      "The page margin of an exam booklet",
+                      "A spelling mistake in a rough draft",
+                      "The biographical birth date of the author"
+                    ],
+                    "correctIndex": 0,
+                    "explanationEn": "A semantic field is a cluster of lexis sharing a common thematic domain used to reinforce tone or theme.",
+                    "explanationBn": "একই বিষয়বস্তু বা ক্ষেত্রের (যেমন: যুদ্ধ, চিকিৎসা বা প্রকৃতি) সাথে সম্পর্কিত শব্দগুচ্ছকে Semantic Field বলে।"
+                  }
+                },
+                {
+                  "id": "al_9093_ch2",
+                  "title": "Paper 3 & 4: Text Analysis, Language Change & Child Language Acquisition",
+                  "titleBn": "পেপার ৩ ও ৪: টেক্সট অ্যানালাইসিস, ভাষার বিবর্তন ও শিশুর ভাষা অর্জন",
+                  "weight": "A Level Advanced Papers",
+                  "checklistItems": [
+                    "Interpret Early Modern to Contemporary English diachronic change (broadening, narrowing, amelioration, pejoration)",
+                    "Analyze spoken transcripts using prosodic/paralinguistic features and Grice's Maxims",
+                    "Apply linguistic theories (Chomsky's LAD, Skinner, Piaget, Vygotsky, Bruner's LASS) to child transcripts"
+                  ],
+                  "revisionNoteEn": "When analyzing spoken transcripts or Child Language Acquisition data, link concrete transcript evidence (e.g., virtuous errors like 'runned', caretaker scaffolding) to established linguistic theorists.",
+                  "revisionNoteBn": "শিশুর ভাষা অর্জনের ট্রান্সক্রিপ্ট বিশ্লেষণে সুনির্দিষ্ট উদাহরণ (যেমন: 'virtuous error' বা নিয়মের অতি-প্রয়োগ) উদ্ধৃত করে চমস্কি (Chomsky), ব্রুনার (Bruner) বা ভাইগটস্কির (Vygotsky) তত্ত্বের সাথে সংযোগ ঘটাতে হবে।",
+                  "modelAnswerEn": "The child's utterance 'I holded the rabbit' exemplifies a virtuous morphological overgeneralization of the regular past-tense '-ed' inflection, supporting Chomsky's nativist view of an innate grammar-building faculty.",
+                  "modelAnswerGuidanceBn": "উত্তর তৈরির নির্দেশিকা: শিশুর 'holded' বলাকে সাধারণ ভুল হিসেবে না দেখে 'morphological overgeneralization' হিসেবে চিহ্নিত করে চমস্কির তত্ত্বের সাথে যুক্ত করা হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "What does a child's 'virtuous error' (such as saying 'foots' or 'goed') demonstrate in Child Language Acquisition?",
+                    "qBn": "শিশুর ভাষা অর্জনে 'virtuous error' (যেমন 'foots' বা 'goed' বলা) কী প্রমাণ করে?",
+                    "options": [
+                      "The child is actively applying internal grammatical rules rather than merely imitating adults",
+                      "The child has forgotten how to speak",
+                      "Adults taught the child incorrect words",
+                      "The child only speaks in passive voice"
+                    ],
+                    "correctIndex": 0,
+                    "explanationEn": "Overgeneralizing '-s' or '-ed' to irregular words proves the child is constructing grammatical rules independently.",
+                    "explanationBn": "এটি প্রমাণ করে যে শিশু কেবল বড়দের অনুকরণ করছে না, বরং নিজে থেকেই ব্যাকরণের নিয়ম প্রয়োগ করছে।"
+                  }
+                }
+              ]
+            },
+            {
+              "syllabusCode": "9695",
+              "subjectName": "Literature in English (AS & A Level 9695)",
+              "syllabusVersion": "2024–2027 Specification",
+              "sessions": [
+                "May/June 2026",
+                "Oct/Nov 2026"
+              ],
+              "chapters": [
+                {
+                  "id": "al_9695_ch1",
+                  "title": "Critical Reading & Interpretation of Poetry, Prose & Drama",
+                  "titleBn": "কবিতা, গদ্য ও নাটকের সমালোচনামূলক পঠন ও সাহিত্যিক ব্যাখ্যা",
+                  "weight": "AS & A Level Core Assessment",
+                  "checklistItems": [
+                    "Analyze meter, prosody, enjambment, caesura, and stanzaic form in unseen and set poetry",
+                    "Evaluate dramatic irony, soliloquy, stagecraft, and tragic structure in drama",
+                    "Integrate alternative critical interpretations (AO5) in A Level essays"
+                  ],
+                  "revisionNoteEn": "Always tie technical form (e.g., iambic pentameter breaking into trochaic inversion, or jarring caesura) directly to thematic meaning and psychological state.",
+                  "revisionNoteBn": "সাহিত্য সমালোচনায় ছন্দ, অলংকার বা নাটকীয় কৌশল (যেমন: Soliloquy, Enjambment, Caesura) উল্লেখ করার পাশাপাশি তা চরিত্রের মনস্তত্ত্ব বা মূল থিমকে কীভাবে ফুটিয়ে তোলে তা ব্যাখ্যা করুন।",
+                  "modelAnswerEn": "The abrupt medial caesura fractures the speaker's verse mid-line, mirroring the psychological rupture caused by grief.",
+                  "modelAnswerGuidanceBn": "এখানে কবিতার লাইনের মাঝখানের বিরতি (medial caesura) কীভাবে বক্তার মানসিক ভাঙনকে প্রতিফলিত করছে তা দেখানো হয়েছে।",
+                  "practiceQuestion": {
+                    "q": "In poetic analysis, what is 'Enjambment'?",
+                    "qBn": "কবিতা বিশ্লেষণে 'Enjambment' বলতে কী বোঝায়?",
+                    "options": [
+                      "The continuation of a sentence or clause across a line break without terminal punctuation",
+                      "A fourteen-line sonnet title",
+                      "The rhyming of the first and last word on the same line",
+                      "A stage direction in a play"
+                    ],
+                    "correctIndex": 0,
+                    "explanationEn": "Enjambment carries syntactic momentum over the end of a poetic line into the next line.",
+                    "explanationBn": "যখন কবিতার একটি লাইনের শেষে কোনো বিরামচিহ্ন ছাড়াই বাক্যের ভাব পরের লাইনে প্রবাহিত হয়, তাকে Enjambment বলে।"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

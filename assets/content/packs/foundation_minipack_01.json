@@ -1,0 +1,183 @@
+{
+  "packId": "foundation_minipack_01",
+  "title": "Foundation Mini Pack 1",
+  "titleBn": "ফাউন্ডেশন অনুশীলন প্যাক ১",
+  "level": "A1–B2",
+  "version": 1,
+  "category": "general_academic",
+  "subCategory": "Downloadable Pack",
+  "descriptionEn": "A ten-question mixed set spanning A1 to B2: tense, connectives, reported speech and academic vocabulary.",
+  "descriptionBn": "A1 থেকে B2 জুড়ে দশটি মিশ্র প্রশ্ন: tense, connectives, reported speech ও academic শব্দভাণ্ডার।",
+  "questions": [
+    {
+      "id": "pfnd_1",
+      "promptEn": "A1: Choose the correct option: 'The sky ___ cloudy this morning.'",
+      "promptBn": "A1: সঠিক বিকল্প: 'The sky ___ cloudy this morning.'",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "am"
+      ],
+      "correctAnswer": "is",
+      "explanationEn": "'The sky' is singular, so the be-verb 'is' fits.",
+      "explanationBn": "'The sky' একবচন, তাই be-verb 'is' বসে।",
+      "topic": "Be-Verbs",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_2",
+      "promptEn": "A2: Choose the correct preposition: 'My exam is ___ Saturday morning.'",
+      "promptBn": "A2: সঠিক preposition: 'My exam is ___ Saturday morning.'",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "correctAnswer": "on",
+      "explanationEn": "Days and day-parts take 'on': on Saturday, on Saturday morning.",
+      "explanationBn": "বার ও দিনের অংশে 'on' বসে: on Saturday, on Saturday morning।",
+      "topic": "Time Prepositions",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_3",
+      "promptEn": "B1: Choose the correct tense: 'By the time we arrived, the training ___.'",
+      "promptBn": "B1: সঠিক tense: 'By the time we arrived, the training ___.'",
+      "options": [
+        "had ended",
+        "ended already",
+        "has ended",
+        "ends"
+      ],
+      "correctAnswer": "had ended",
+      "explanationEn": "One past action before another past moment takes the past perfect: 'had ended'.",
+      "explanationBn": "অতীতের এক ঘটনার আগে ঘটা অন্য কাজে past perfect হয়: 'had ended'।",
+      "topic": "Past Perfect",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_4",
+      "promptEn": "B1: Choose the correct option: 'The lecture was long; ___, everyone stayed attentive.'",
+      "promptBn": "B1: সঠিক বিকল্প: 'The lecture was long; ___, everyone stayed attentive.'",
+      "options": [
+        "nevertheless",
+        "therefore",
+        "instead",
+        "similarly"
+      ],
+      "correctAnswer": "nevertheless",
+      "explanationEn": "'Nevertheless' signals contrast: long lecture vs sustained attention.",
+      "explanationBn": "'Nevertheless' বিপরীত্য বোঝায়: লম্বা লেকচার বনাম মনোযোগ।",
+      "topic": "Connectives",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_5",
+      "promptEn": "B2: Choose the correct reported form: 'I will call you,' he said.",
+      "promptBn": "B2: সঠিক reported রূপ: 'I will call you,' he said.",
+      "options": [
+        "He said he would call me.",
+        "He said he will call me.",
+        "He said he calls me.",
+        "He said he had called me."
+      ],
+      "correctAnswer": "He said he would call me.",
+      "explanationEn": "'will' shifts back to 'would' in standard reported speech.",
+      "explanationBn": "Reported speech-এ 'will' এক ধাপ পিছিয়ে 'would' হয়।",
+      "topic": "Reported Speech",
+      "difficulty": "advanced",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_6",
+      "promptEn": "B2: Choose the correct passive: 'They are repairing the road near our college.'",
+      "promptBn": "B2: সঠিক passive: 'They are repairing the road near our college.'",
+      "options": [
+        "The road near our college is being repaired.",
+        "The road near our college is repair.",
+        "The road near our college has repairing.",
+        "The road near our college repaired being."
+      ],
+      "correctAnswer": "The road near our college is being repaired.",
+      "explanationEn": "Present continuous passive = 'am/is/are + being + past participle'.",
+      "explanationBn": "Present continuous passive = 'am/is/are + being + past participle'।",
+      "topic": "Passive Voice",
+      "difficulty": "advanced",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_7",
+      "promptEn": "Academic vocabulary: Which word fits: 'The report ___ several causes of the slowdown.'",
+      "promptBn": "Academic শব্দ: কোনটি মেলে: 'The report ___ several causes of the slowdown.'",
+      "options": [
+        "highlights",
+        "high-glasses",
+        "undersleeps",
+        "overorders"
+      ],
+      "correctAnswer": "highlights",
+      "explanationEn": "'Highlight' = draw attention to key points - the report marks the causes.",
+      "explanationBn": "'Highlight' = মূল বিষয় চিহ্নিত করা - রিপোর্ট কারণগুলো তুলে ধরে।",
+      "topic": "Academic Verbs",
+      "difficulty": "advanced",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_8",
+      "promptEn": "Phrasal verbs: 'I cannot ___ this word - let me check the dictionary.'",
+      "promptBn": "Phrasal verb: 'I cannot ___ this word - let me check the dictionary.'",
+      "options": [
+        "figure out",
+        "figure off",
+        "figure of",
+        "figure up to"
+      ],
+      "correctAnswer": "figure out",
+      "explanationEn": "'Figure out' = understand or solve something.",
+      "explanationBn": "'figure out' = বুঝে ফেলা বা সমাধান করা।",
+      "topic": "Phrasal Verbs",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_9",
+      "promptEn": "Reading signpost: A paragraph begins 'Critics of remote work raise three concerns...' What will the paragraph do?",
+      "promptBn": "Reading সংকেত: প্যারাগ্রাফ শুরু 'Critics of remote work raise three concerns...' প্যারাগ্রাফটি কী করবে?",
+      "options": [
+        "List and explain three criticisms of remote work",
+        "Praise remote work with three examples",
+        "Define what remote work means",
+        "Compare office rents in three cities"
+      ],
+      "correctAnswer": "List and explain three criticisms of remote work",
+      "explanationEn": "Signpost sentences preview the paragraph's structure: three concerns = three critic points.",
+      "explanationBn": "সংকেত-বাক্য প্যারাগ্রাফের কাঠামো আগাম দেখায়: তিনটি উদ্বেগ = তিনটি সমালোচনা-বিন্দু।",
+      "topic": "Reading Structure",
+      "difficulty": "intermediate",
+      "marks": 5
+    },
+    {
+      "id": "pfnd_10",
+      "promptEn": "B1: Choose the correct option: 'If you exercise daily, you ___ feel healthier.'",
+      "promptBn": "B1: সঠিক বিকল্প: 'If you exercise daily, you ___ feel healthier.'",
+      "options": [
+        "will",
+        "would",
+        "are",
+        "had"
+      ],
+      "correctAnswer": "will",
+      "explanationEn": "A real general condition pairs the simple present with 'will' in the result.",
+      "explanationBn": "বাস্তব সাধারণ শর্তে if-অংশ present, ফলাফলে 'will' বসে।",
+      "topic": "First Conditional",
+      "difficulty": "intermediate",
+      "marks": 5
+    }
+  ]
+}

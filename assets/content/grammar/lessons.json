@@ -1,0 +1,1283 @@
+﻿[
+    {
+        "id":  "g1",
+        "title":  "Present Simple Tense",
+        "titleBn":  "Present Simple Tense (à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "A1",
+        "academicTrack":  "Beginner",
+        "objectives":  [
+                           "Express habits, routines, permanent situations, and universal truths.",
+                           "Form affirmative, negative, and interrogative sentences accurately."
+                       ],
+        "explanation":  "Present Simple is used for habitual actions, permanent states, scientific facts, and scheduled future events.",
+        "explanationBn":  "à¦¨à¦¿à§Ÿà¦®à¦¿à¦¤ à¦…à¦­à§à¦¯à¦¾à¦¸, à¦¦à§ˆà¦¨à¦¨à§à¦¦à¦¿à¦¨ à¦•à¦¾à¦œ, à¦šà¦¿à¦°à¦¨à§à¦¤à¦¨ à¦¸à¦¤à§à¦¯ à¦à¦¬à¦‚ à¦¬à§ˆà¦œà§à¦žà¦¾à¦¨à¦¿à¦• à¦¤à¦¥à§à¦¯ à¦ªà§à¦°à¦•à¦¾à¦¶à§‡ Present Simple Tense à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤ à¦à¦›à¦¾à§œà¦¾ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚à§Ÿà§‡ à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦¸à¦¤à§à¦¯ à¦¬à¦¾ à¦—à¦¬à§‡à¦·à¦£à¦¾à¦° à¦«à¦²à¦¾à¦«à¦² à¦¬à¦°à§à¦£à¦¨à¦¾à§Ÿ à¦à¦Ÿà¦¿ à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Third-Person Singular",
+                                "definitionEn":  "He, She, It, or any singular noun subject requiring -s/-es on the base verb.",
+                                "definitionBn":  "à¦¤à§ƒà¦¤à§€à§Ÿ à¦ªà§à¦°à§à¦· à¦à¦•à¦¬à¦šà¦¨ à¦•à¦°à§à¦¤à¦¾ (He, She, It à¦¬à¦¾ à¦¯à§‡à¦•à§‹à¦¨à§‹ à¦à¦•à¦¬à¦šà¦¨ à¦¨à¦¾à¦®), à¦¯à¦¾à¦° à¦ªà¦°à§‡ à¦®à§‚à¦² à¦•à§à¦°à¦¿à§Ÿà¦¾à¦° à¦¸à¦¾à¦¥à§‡ s à¦¬à¦¾ es à¦¯à§à¦•à§à¦¤ à¦¹à§Ÿà¥¤"
+                            },
+                            {
+                                "term":  "Base Verb (V1)",
+                                "definitionEn":  "The root form of a verb without any inflection.",
+                                "definitionBn":  "à¦•à§à¦°à¦¿à§Ÿà¦¾à¦° à¦®à§‚à¦² à¦°à§‚à¦ª (à¦¯à§‡à¦®à¦¨: go, study, write)à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Affirmative: Subject + Base Verb (V1) [+ s/es for 3rd person singular]",
+                      "Negative: Subject + do/does not + Base Verb (V1)",
+                      "Interrogative: Do/Does + Subject + Base Verb (V1)?"
+                  ],
+        "rulesBn":  [
+                        "à¦¹à§à¦¯à¦¾à¦-à¦¬à§‹à¦§à¦•: Subject + à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬ (V1) [He/She/It à¦¬à¦¾ à¦à¦•à¦¬à¦šà¦¨ à¦¨à¦¾à¦®à§‡à¦° à¦¸à¦¾à¦¥à§‡ s/es à¦¯à§à¦•à§à¦¤ à¦¹à§Ÿ]",
+                        "à¦¨à¦¾-à¦¬à§‹à¦§à¦•: Subject + do not / does not + à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬ (V1) [à¦à¦–à¦¾à¦¨à§‡ à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ s/es à¦¥à¦¾à¦•à§‡ à¦¨à¦¾]",
+                        "à¦ªà§à¦°à¦¶à§à¦¨à¦¬à§‹à¦§à¦•: Do / Does + Subject + à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬ (V1)?"
+                    ],
+        "examples":  [
+                         "I study English grammar and vocabulary every morning.",
+                         "Water boils at 100 degrees Celsius at standard atmospheric pressure.",
+                         "She does not rely on memorization alone; she practices writing daily."
+                     ],
+        "examplesBn":  [
+                           "à¦†à¦®à¦¿ à¦ªà§à¦°à¦¤à¦¿à¦¦à¦¿à¦¨ à¦¸à¦•à¦¾à¦²à§‡ à¦‡à¦‚à¦°à§‡à¦œà¦¿ à¦—à§à¦°à¦¾à¦®à¦¾à¦° à¦à¦¬à¦‚ à¦­à§‹à¦•à¦¾à¦¬à§à¦²à¦¾à¦°à¦¿ à¦ªà§œà¦¾à¦¶à§‹à¦¨à¦¾ à¦•à¦°à¦¿à¥¤",
+                           "à¦¸à§à¦¬à¦¾à¦­à¦¾à¦¬à¦¿à¦• à¦¬à¦¾à§Ÿà§à¦®à¦£à§à¦¡à¦²à§€à§Ÿ à¦šà¦¾à¦ªà§‡ à¦ªà¦¾à¦¨à¦¿ à§§à§¦à§¦ à¦¡à¦¿à¦—à§à¦°à¦¿ à¦¸à§‡à¦²à¦¸à¦¿à§Ÿà¦¾à¦¸ à¦¤à¦¾à¦ªà¦®à¦¾à¦¤à§à¦°à¦¾à§Ÿ à¦«à§‹à¦Ÿà§‡à¥¤",
+                           "à¦¸à§‡ à¦•à§‡à¦¬à¦² à¦®à§à¦–à¦¸à§à¦¥ à¦•à¦°à¦¾à¦° à¦“à¦ªà¦° à¦¨à¦¿à¦°à§à¦­à¦° à¦•à¦°à§‡ à¦¨à¦¾; à¦¸à§‡ à¦ªà§à¦°à¦¤à¦¿à¦¦à¦¿à¦¨ à¦²à§‡à¦–à¦¾à¦° à¦…à¦¨à§à¦¶à§€à¦²à¦¨ à¦•à¦°à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027He play cricket every Friday.\u0027 -\u003e Correct: \u0027He plays cricket every Friday.\u0027",
+                               "Incorrect: \u0027She does not knows the answer.\u0027 -\u003e Correct: \u0027She does not know the answer.\u0027"
+                           ],
+        "examInstructionEn":  "In Academic Summary Writing and IELTS Task 1 (Process Diagrams), use the Present Simple tense to state timeless facts and recurring processes.",
+        "examInstructionBn":  "à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦¸à¦¾à¦®à¦¾à¦°à¦¿ à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚ à¦à¦¬à¦‚ IELTS Task 1 (à¦ªà§à¦°à¦•à§à¦°à¦¿à§Ÿà¦¾ à¦¬à¦°à§à¦£à¦¨à¦¾)-à¦ à¦šà¦¿à¦°à¦¨à§à¦¤à¦¨ à¦¤à¦¥à§à¦¯ à¦¬à¦¾ à¦§à¦¾à¦°à¦¾à¦¬à¦¾à¦¹à¦¿à¦• à¦ªà§à¦°à¦•à§à¦°à¦¿à§Ÿà¦¾ à¦¬à¦°à§à¦£à¦¨à¦¾ à¦•à¦°à¦¤à§‡ Present Simple Tense à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Solar panels absorb sunlight and convert photovoltaic energy into direct current electricity.",
+        "modelAnswerGuidanceBn":  "à¦²à¦•à§à¦·à§à¦¯ à¦•à¦°à§à¦¨: à¦à¦–à¦¾à¦¨à§‡ \u0027Solar panels\u0027 à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦¹à¦“à§Ÿà¦¾à§Ÿ à¦®à§‚à¦² à¦•à§à¦°à¦¿à§Ÿà¦¾ \u0027absorb\u0027 à¦à¦¬à¦‚ \u0027convert\u0027 à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡, à¦¯à¦¾ à¦à¦•à¦Ÿà¦¿ à¦¬à§ˆà¦œà§à¦žà¦¾à¦¨à¦¿à¦• à¦ªà§à¦°à¦•à§à¦°à¦¿à§Ÿà¦¾à¦•à§‡ à¦¸à§à¦ªà¦·à§à¦Ÿà¦­à¦¾à¦¬à§‡ à¦¤à§à¦²à§‡ à¦§à¦°à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Which sentence correctly states a scientific fact in Present Simple?",
+                              "questionBn":  "à¦•à§‹à¦¨ à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿ Present Simple-à¦ à¦¸à¦ à¦¿à¦• à¦¬à§ˆà¦œà§à¦žà¦¾à¦¨à¦¿à¦• à¦¸à¦¤à§à¦¯ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦›à§‡?",
+                              "options":  [
+                                              "The Earth revolves around the Sun.",
+                                              "The Earth is revolving around the Sun.",
+                                              "The Earth revolved around the Sun.",
+                                              "The Earth revolve around the Sun."
+                                          ],
+                              "correctIndex":  0,
+                              "explanation":  "\u0027The Earth\u0027 is third-person singular and universal truths take Present Simple (\u0027revolves\u0027).",
+                              "explanationBn":  "\u0027The Earth\u0027 à¦à¦•à¦¬à¦šà¦¨ à¦•à¦°à§à¦¤à¦¾ à¦à¦¬à¦‚ à¦šà¦¿à¦°à¦¨à§à¦¤à¦¨ à¦¸à¦¤à§à¦¯ à¦ªà§à¦°à¦•à¦¾à¦¶à§‡ à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ \u0027s\u0027 à¦¯à§à¦•à§à¦¤ à¦¹à§Ÿà§‡ \u0027revolves\u0027 à¦¹à§Ÿà§‡à¦›à§‡à¥¤"
+                          },
+                          {
+                              "question":  "Why ___ the author use a metaphor in the opening paragraph?",
+                              "questionBn":  "à¦ªà§à¦°à¦¥à¦® à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡ à¦²à§‡à¦–à¦• à¦•à§‡à¦¨ à¦à¦•à¦Ÿà¦¿ à¦°à§‚à¦ªà¦• (metaphor) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§‡à¦›à§‡à¦¨?",
+                              "options":  [
+                                              "do",
+                                              "does",
+                                              "is",
+                                              "has"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "With singular subject \u0027the author\u0027 and base verb \u0027use\u0027, the auxiliary verb in Present Simple questions is \u0027does\u0027.",
+                              "explanationBn":  "à¦à¦•à¦¬à¦šà¦¨ à¦•à¦°à§à¦¤à¦¾ \u0027the author\u0027 à¦à¦¬à¦‚ à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬ \u0027use\u0027 à¦¥à¦¾à¦•à¦¾à§Ÿ à¦ªà§à¦°à¦¶à§à¦¨à¦¬à§‹à¦§à¦• à¦¬à¦¾à¦•à§à¦¯à§‡ à¦¸à¦¾à¦¹à¦¾à¦¯à§à¦¯à¦•à¦¾à¦°à§€ à¦­à¦¾à¦°à§à¦¬ à¦¹à¦¿à¦¸à§‡à¦¬à§‡ \u0027does\u0027 à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g2",
+        "title":  "Present Continuous Tense",
+        "titleBn":  "Present Continuous Tense (à¦˜à¦Ÿà¦®à¦¾à¦¨ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "A2",
+        "academicTrack":  "Elementary",
+        "objectives":  [
+                           "Describe actions happening right now and temporary trends.",
+                           "Distinguish dynamic verbs from stative verbs that cannot take -ing."
+                       ],
+        "explanation":  "Present Continuous describes actions occurring at the moment of speaking, temporary situations, and developing trends.",
+        "explanationBn":  "à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦¸à¦®à§Ÿà§‡ à¦¸à¦°à¦¾à¦¸à¦°à¦¿ à¦˜à¦Ÿà¦›à§‡ à¦à¦®à¦¨ à¦šà¦²à¦®à¦¾à¦¨ à¦•à¦¾à¦œ, à¦¸à¦¾à¦®à§Ÿà¦¿à¦• à¦ªà¦°à¦¿à¦¸à§à¦¥à¦¿à¦¤à¦¿ à¦¬à¦¾ à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¨à¦¶à§€à¦² à¦ªà§à¦°à¦¬à¦£à¦¤à¦¾ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦¤à§‡ Present Continuous à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Stative Verb",
+                                "definitionEn":  "Verbs of mental state, emotion, or possession (know, believe, own) that rarely use continuous forms.",
+                                "definitionBn":  "à¦…à¦¨à§à¦­à§‚à¦¤à¦¿, à¦®à¦¾à¦¨à¦¸à¦¿à¦• à¦…à¦¬à¦¸à§à¦¥à¦¾ à¦¬à¦¾ à¦®à¦¾à¦²à¦¿à¦•à¦¾à¦¨à¦¾ à¦¬à§‹à¦à¦¾à¦¨à§‹ à¦•à§à¦°à¦¿à§Ÿà¦¾ (à¦¯à§‡à¦®à¦¨: know, believe, understand), à¦¯à§‡à¦—à§à¦²à§‹à¦° à¦¸à¦¾à¦¥à§‡ à¦¸à¦¾à¦§à¦¾à¦°à¦£à¦¤ -ing à¦¯à§à¦•à§à¦¤ à¦¹à§Ÿ à¦¨à¦¾à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Affirmative: Subject + am/is/are + Verb-ing",
+                      "Negative: Subject + am/is/are + not + Verb-ing",
+                      "Question: Am/Is/Are + Subject + Verb-ing?"
+                  ],
+        "rulesBn":  [
+                        "à¦¹à§à¦¯à¦¾à¦-à¦¬à§‹à¦§à¦•: Subject + am/is/are + à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing",
+                        "à¦¨à¦¾-à¦¬à§‹à¦§à¦•: Subject + am/is/are + not + à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing",
+                        "à¦ªà§à¦°à¦¶à§à¦¨à¦¬à§‹à¦§à¦•: Am/Is/Are + Subject + à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing?"
+                    ],
+        "examples":  [
+                         "The students are analyzing a Cambridge O Level comprehension passage right now.",
+                         "Global temperatures are rising due to industrial emissions.",
+                         "Are you preparing for the upcoming IELTS Academic module?"
+                     ],
+        "examplesBn":  [
+                           "à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦°à¦¾ à¦à¦‡ à¦®à§à¦¹à§‚à¦°à§à¦¤à§‡ à¦à¦•à¦Ÿà¦¿ à¦•à§‡à¦®à¦¬à§à¦°à¦¿à¦œ à¦“-à¦²à§‡à¦­à§‡à¦² à¦•à¦®à¦ªà§à¦°à¦¿à¦¹à§‡à¦¨à¦¶à¦¨ à¦ªà§à¦¯à¦¾à¦¸à§‡à¦œ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦•à¦°à¦›à§‡à¥¤",
+                           "à¦¶à¦¿à¦²à§à¦ª à¦•à¦¾à¦°à¦–à¦¾à¦¨à¦¾à¦° à¦¨à¦¿à¦ƒà¦¸à¦°à¦£à§‡à¦° à¦«à¦²à§‡ à¦¬à§ˆà¦¶à§à¦¬à¦¿à¦• à¦¤à¦¾à¦ªà¦®à¦¾à¦¤à§à¦°à¦¾ à¦¬à§ƒà¦¦à§à¦§à¦¿ à¦ªà¦¾à¦šà§à¦›à§‡à¥¤",
+                           "à¦†à¦ªà¦¨à¦¿ à¦•à¦¿ à¦†à¦¸à¦¨à§à¦¨ à¦†à¦‡à¦‡à¦à¦²à¦Ÿà¦¿à¦à¦¸ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦®à¦¡à¦¿à¦‰à¦²à§‡à¦° à¦œà¦¨à§à¦¯ à¦ªà§à¦°à¦¸à§à¦¤à§à¦¤à¦¿ à¦¨à¦¿à¦šà§à¦›à§‡à¦¨?"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027I am understanding this grammar rule now.\u0027 -\u003e Correct: \u0027I understand this grammar rule now.\u0027"
+                           ],
+        "examInstructionEn":  "Use Present Continuous in essays to highlight current global trends (e.g., \u0027Urban populations are expanding rapidly\u0027).",
+        "examInstructionBn":  "à¦°à¦šà¦¨à¦¾ à¦¬à¦¾ à¦à¦¸à§‡à¦¤à§‡ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦¸à¦®à§Ÿà§‡à¦° à¦šà¦²à¦®à¦¾à¦¨ à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¨ à¦¬à¦¾ à¦Ÿà§à¦°à§‡à¦¨à§à¦¡ à¦¬à§‹à¦à¦¾à¦¤à§‡ Present Continuous à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Modern educators are increasingly integrating interactive digital tools into classroom instruction.",
+        "modelAnswerGuidanceBn":  "\u0027are increasingly integrating\u0027 à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦¸à¦®à§Ÿà§‡à¦° à¦à¦•à¦Ÿà¦¿ à¦•à§à¦°à¦®à¦¬à¦°à§à¦§à¦®à¦¾à¦¨ à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¨à¦¶à§€à¦² à¦§à¦¾à¦°à¦¾à¦•à§‡ à¦ªà§à¦°à¦®à¦¿à¦¤ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦­à¦¾à¦·à¦¾à§Ÿ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Look! The candidates ___ the examination hall quietly.",
+                              "questionBn":  "à¦¦à§‡à¦–à§‹! à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦°à¦¾ à¦¨à§€à¦°à¦¬à§‡ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦° à¦¹à¦²à§‡ ___à¥¤",
+                              "options":  [
+                                              "enter",
+                                              "are entering",
+                                              "entered",
+                                              "have entered"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "\u0027Look!\u0027 signals an action in progress at the moment of speaking.",
+                              "explanationBn":  "\u0027Look!\u0027 à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦à¦‡ à¦®à§à¦¹à§‚à¦°à§à¦¤à§‡ à¦˜à¦Ÿà¦®à¦¾à¦¨ à¦•à¦¾à¦œ à¦¬à§‹à¦à¦¾à¦¨à§‹à§Ÿ \u0027are entering\u0027 à¦¸à¦ à¦¿à¦•à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g3",
+        "title":  "Present Perfect Tense",
+        "titleBn":  "Present Perfect Tense (à¦ªà§à¦°à¦¾à¦˜à¦Ÿà¦¿à¦¤ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "B1",
+        "academicTrack":  "Intermediate",
+        "objectives":  [
+                           "Connect past actions or research findings to present relevance.",
+                           "Use \u0027since\u0027, \u0027for\u0027, \u0027already\u0027, \u0027yet\u0027, and \u0027recently\u0027 accurately."
+                       ],
+        "explanation":  "Present Perfect expresses actions completed at an unspecified past time with a direct result in the present, or states continuing up to now.",
+        "explanationBn":  "à¦•à§‹à¦¨à§‹ à¦•à¦¾à¦œ à¦…à¦¤à§€à¦¤à§‡ à¦¶à§‡à¦· à¦¹à§Ÿà§‡à¦›à§‡ à¦•à¦¿à¦¨à§à¦¤à§ à¦¤à¦¾à¦° à¦«à¦²à¦¾à¦«à¦² à¦¬à¦¾ à¦ªà§à¦°à¦¾à¦¸à¦™à§à¦—à¦¿à¦•à¦¤à¦¾ à¦à¦–à¦¨à§‹ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦†à¦›à§‡â€”à¦à¦®à¦¨ à¦¬à§‹à¦à¦¾à¦¤à§‡ Present Perfect à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Past Participle (V3)",
+                                "definitionEn":  "The third form of a verb used after have/has/had.",
+                                "definitionBn":  "à¦•à§à¦°à¦¿à§Ÿà¦¾à¦° à¦¤à§ƒà¦¤à§€à§Ÿ à¦°à§‚à¦ª (à¦¯à§‡à¦®à¦¨: written, gone, analyzed), à¦¯à¦¾ have/has/had-à¦à¦° à¦ªà¦°à§‡ à¦¬à¦¸à§‡à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Affirmative: Subject + have/has + Past Participle (V3)",
+                      "Negative: Subject + have/has not + Past Participle (V3)",
+                      "Question: Have/Has + Subject + Past Participle (V3)?"
+                  ],
+        "rulesBn":  [
+                        "à¦¹à§à¦¯à¦¾à¦-à¦¬à§‹à¦§à¦•: Subject + have/has + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à§©à§Ÿ à¦°à§‚à¦ª (V3)",
+                        "à¦¨à¦¾-à¦¬à§‹à¦§à¦•: Subject + have/has not + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à§©à§Ÿ à¦°à§‚à¦ª (V3)",
+                        "à¦ªà§à¦°à¦¶à§à¦¨à¦¬à§‹à¦§à¦•: Have/Has + Subject + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à§©à§Ÿ à¦°à§‚à¦ª (V3)?"
+                    ],
+        "examples":  [
+                         "Recent linguistic studies have demonstrated the cognitive benefits of bilingualism.",
+                         "She has completed all twelve modules of the O Level syllabus.",
+                         "Have you revised the directed writing rubric yet?"
+                     ],
+        "examplesBn":  [
+                           "à¦¸à¦¾à¦®à§à¦ªà§à¦°à¦¤à¦¿à¦• à¦­à¦¾à¦·à¦¾à¦—à¦¤ à¦—à¦¬à§‡à¦·à¦£à¦¾à¦—à§à¦²à§‹ à¦¦à§à¦¬à¦¿à¦­à¦¾à¦·à¦¿à¦•à¦¤à¦¾à¦° à¦®à¦¾à¦¨à¦¸à¦¿à¦• à¦‰à¦ªà¦•à¦¾à¦°à¦¿à¦¤à¦¾ à¦ªà§à¦°à¦®à¦¾à¦£ à¦•à¦°à§‡à¦›à§‡à¥¤",
+                           "à¦¸à§‡ à¦“-à¦²à§‡à¦­à§‡à¦² à¦¸à¦¿à¦²à§‡à¦¬à¦¾à¦¸à§‡à¦° à¦¬à¦¾à¦°à§‹à¦Ÿà¦¿ à¦®à¦¡à¦¿à¦‰à¦²à¦‡ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦•à¦°à§‡à¦›à§‡à¥¤",
+                           "à¦¤à§à¦®à¦¿ à¦•à¦¿ à¦¡à¦¿à¦°à§‡à¦•à§à¦Ÿà§‡à¦¡ à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚ à¦°à§à¦¬à§à¦°à¦¿à¦•à¦Ÿà¦¿ à¦à¦–à¦¨à§‹ à¦°à¦¿à¦­à¦¿à¦¶à¦¨ à¦¦à¦¿à§Ÿà§‡à¦›?"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027I have submitted the assignment yesterday.\u0027 -\u003e Correct: \u0027I submitted the assignment yesterday.\u0027 (Never use specific past time markers like \u0027yesterday\u0027 with Present Perfect)."
+                           ],
+        "examInstructionEn":  "In Academic Introductions and Literature Reviews, use Present Perfect to introduce recent scholarship (\u0027Researchers have argued that...\u0027).",
+        "examInstructionBn":  "à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦à¦¸à§‡ à¦à¦¬à¦‚ à¦²à¦¿à¦Ÿà¦¾à¦°à§‡à¦šà¦¾à¦° à¦°à¦¿à¦­à¦¿à¦‰à¦° à¦¸à§‚à¦šà¦¨à¦¾à§Ÿ à¦¸à¦¾à¦®à§à¦ªà§à¦°à¦¤à¦¿à¦• à¦—à¦¬à§‡à¦·à¦£à¦¾à¦° à¦•à¦¥à¦¾ à¦‰à¦²à§à¦²à§‡à¦– à¦•à¦°à¦¤à§‡ Present Perfect (\u0027Researchers have found...\u0027) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Over the past decade, digital literacy has transformed how students access scholarly resources.",
+        "modelAnswerGuidanceBn":  "\u0027Over the past decade\u0027 (à¦—à¦¤ à¦à¦• à¦¦à¦¶à¦• à¦§à¦°à§‡ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦ªà¦°à§à¦¯à¦¨à§à¦¤) à¦¸à¦®à§Ÿà¦•à¦¾à¦² à¦¥à¦¾à¦•à¦¾à§Ÿ \u0027has transformed\u0027 à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Scientists ___ significant progress in renewable energy storage over the last five years.",
+                              "questionBn":  "à¦—à¦¤ à¦ªà¦¾à¦à¦š à¦¬à¦›à¦°à§‡ à¦¬à¦¿à¦œà§à¦žà¦¾à¦¨à§€à¦°à¦¾ à¦¨à¦¬à¦¾à§Ÿà¦¨à¦¯à§‹à¦—à§à¦¯ à¦¶à¦•à§à¦¤à¦¿ à¦¸à¦‚à¦°à¦•à§à¦·à¦£à§‡ à¦‰à¦²à§à¦²à§‡à¦–à¦¯à§‹à¦—à§à¦¯ à¦…à¦—à§à¦°à¦—à¦¤à¦¿ ___à¥¤",
+                              "options":  [
+                                              "made",
+                                              "have made",
+                                              "are making",
+                                              "had made"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "\u0027Over the last five years\u0027 connects the past period up to the present, requiring \u0027have made\u0027.",
+                              "explanationBn":  "\u0027Over the last five years\u0027 à¦…à¦¤à§€à¦¤ à¦¥à§‡à¦•à§‡ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦ªà¦°à§à¦¯à¦¨à§à¦¤ à¦¸à¦‚à¦¯à§‹à¦— à¦¬à§‹à¦à¦¾à§Ÿ, à¦¤à¦¾à¦‡ \u0027have made\u0027 à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g4",
+        "title":  "Present Perfect Continuous Tense",
+        "titleBn":  "Present Perfect Continuous Tense (à¦ªà§à¦°à¦¾à¦˜à¦Ÿà¦¿à¦¤ à¦˜à¦Ÿà¦®à¦¾à¦¨ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "B1",
+        "academicTrack":  "Intermediate",
+        "objectives":  [
+                           "Describe actions that started in the past and are still continuing in the present.",
+                           "Differentiate between \u0027since\u0027 (point in time) and \u0027for\u0027 (duration of time)."
+                       ],
+        "explanation":  "Emphasizes the continuous duration of an activity that began in the past and continues into the present.",
+        "explanationBn":  "à¦…à¦¤à§€à¦¤à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¸à¦®à§Ÿ à¦¶à§à¦°à§ à¦¹à§Ÿà§‡ à¦à¦–à¦¨à§‹ à¦…à¦¬à¦¿à¦°à¦¤ à¦šà¦²à¦›à§‡ à¦à¦®à¦¨ à¦•à¦¾à¦œà§‡à¦° à¦¸à¦®à§Ÿà¦•à¦¾à¦²à§‡à¦° à¦“à¦ªà¦° à¦œà§‹à¦° à¦¦à¦¿à¦¤à§‡ Present Perfect Continuous à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Since vs. For",
+                                "definitionEn":  "\u0027Since\u0027 marks the starting point (since 2022); \u0027For\u0027 marks total duration (for four years).",
+                                "definitionBn":  "\u0027Since\u0027 à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦¶à§à¦°à§à¦° à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¸à¦®à§Ÿ (à¦¯à§‡à¦®à¦¨: since morning / 2020) à¦à¦¬à¦‚ \u0027For\u0027 à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦®à§‹à¦Ÿ à¦¸à¦®à§Ÿà¦•à¦¾à¦² (à¦¯à§‡à¦®à¦¨: for two hours) à¦¬à§‹à¦à¦¾à§Ÿà¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Subject + have/has been + Verb-ing (+ since / for + time)"
+                  ],
+        "rulesBn":  [
+                        "Subject + have/has been + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing (+ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¶à§à¦°à§à¦° à¦¸à¦®à§Ÿà§‡ since / à¦®à§‹à¦Ÿ à¦¸à¦®à§Ÿà¦•à¦¾à¦²à§‡ for)"
+                    ],
+        "examples":  [
+                         "He has been preparing for his Cambridge A Level examinations since January.",
+                         "The committee has been debating the curriculum reform for three hours."
+                     ],
+        "examplesBn":  [
+                           "à¦¸à§‡ à¦œà¦¾à¦¨à§à§Ÿà¦¾à¦°à¦¿ à¦®à¦¾à¦¸ à¦¥à§‡à¦•à§‡ à¦¤à¦¾à¦° à¦•à§‡à¦®à¦¬à§à¦°à¦¿à¦œ à¦-à¦²à§‡à¦­à§‡à¦² à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦° à¦ªà§à¦°à¦¸à§à¦¤à§à¦¤à¦¿ à¦¨à¦¿à¦šà§à¦›à§‡à¥¤",
+                           "à¦•à¦®à¦¿à¦Ÿà¦¿ à¦¤à¦¿à¦¨ à¦˜à¦£à§à¦Ÿà¦¾ à¦§à¦°à§‡ à¦•à¦¾à¦°à¦¿à¦•à§à¦²à¦¾à¦® à¦¸à¦‚à¦¸à§à¦•à¦¾à¦° à¦¨à¦¿à§Ÿà§‡ à¦¬à¦¿à¦¤à¦°à§à¦• à¦•à¦°à¦›à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027She is teaching at this college for ten years.\u0027 -\u003e Correct: \u0027She has been teaching at this college for ten years.\u0027"
+                           ],
+        "examInstructionEn":  "Use this tense in speaking and biographical writing to highlight sustained effort over time.",
+        "examInstructionBn":  "à¦¸à§à¦ªà¦¿à¦•à¦¿à¦‚ à¦à¦¬à¦‚ à¦œà§€à¦¬à¦¨à¦¬à§ƒà¦¤à§à¦¤à¦¾à¦¨à§à¦¤à¦®à§‚à¦²à¦• à¦²à§‡à¦–à¦¾à§Ÿ à¦¦à§€à¦°à§à¦˜à¦¦à¦¿à¦¨ à¦§à¦°à§‡ à¦šà¦²à§‡ à¦†à¦¸à¦¾ à¦•à§‹à¦¨à§‹ à¦•à¦¾à¦œà§‡à¦° à¦§à¦¾à¦°à¦¾à¦¬à¦¾à¦¹à¦¿à¦•à¦¤à¦¾ à¦¬à§‹à¦à¦¾à¦¤à§‡ à¦à¦Ÿà¦¿ à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Environmentalists have been warning governments about coastal erosion since the late twentieth century.",
+        "modelAnswerGuidanceBn":  "à¦¬à¦¿à¦‚à¦¶ à¦¶à¦¤à¦¾à¦¬à§à¦¦à§€à¦° à¦¶à§‡à¦·à¦­à¦¾à¦— à¦¥à§‡à¦•à§‡ à¦¶à§à¦°à§ à¦¹à§Ÿà§‡ à¦à¦–à¦¨à§‹ à¦¸à¦¤à¦°à§à¦•à¦¬à¦¾à¦°à§à¦¤à¦¾ à¦šà¦²à¦®à¦¾à¦¨ à¦¥à¦¾à¦•à¦¾à§Ÿ \u0027have been warning\u0027 à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "How long ___ you ___ English at the academic level?",
+                              "questionBn":  "à¦¤à§à¦®à¦¿ à¦•à¦¤à¦¦à¦¿à¦¨ à¦§à¦°à§‡ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦ªà¦°à§à¦¯à¦¾à§Ÿà§‡ à¦‡à¦‚à¦°à§‡à¦œà¦¿ ___?",
+                              "options":  [
+                                              "are / studying",
+                                              "have / been studying",
+                                              "did / study",
+                                              "had / studied"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "\u0027How long\u0027 asking about an ongoing activity from past to present takes \u0027have been studying\u0027.",
+                              "explanationBn":  "\u0027How long\u0027 à¦¦à¦¿à§Ÿà§‡ à¦…à¦¤à§€à¦¤ à¦¥à§‡à¦•à§‡ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦ªà¦°à§à¦¯à¦¨à§à¦¤ à¦šà¦²à¦®à¦¾à¦¨ à¦•à¦¾à¦œà§‡à¦° à¦ªà§à¦°à¦¶à§à¦¨ à¦•à¦°à¦¾à§Ÿ \u0027have been studying\u0027 à¦¹à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g5",
+        "title":  "Past Simple Tense",
+        "titleBn":  "Past Simple Tense (à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦…à¦¤à§€à¦¤ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "A2",
+        "academicTrack":  "Elementary",
+        "objectives":  [
+                           "Narrate completed events at a definite time in the past.",
+                           "Avoid double past markers after \u0027did not\u0027 or \u0027did\u0027."
+                       ],
+        "explanation":  "Past Simple denotes actions completed at a specific time in the past (yesterday, in 1971, last week).",
+        "explanationBn":  "à¦…à¦¤à§€à¦¤à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¸à¦®à§Ÿà§‡ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦¹à§Ÿà§‡ à¦¯à¦¾à¦“à§Ÿà¦¾ à¦˜à¦Ÿà¦¨à¦¾ à¦¬à¦¾ à¦à¦¤à¦¿à¦¹à¦¾à¦¸à¦¿à¦• à¦¤à¦¥à§à¦¯ à¦ªà§à¦°à¦•à¦¾à¦¶à§‡à¦° à¦œà¦¨à§à¦¯ Past Simple à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Irregular Verb",
+                                "definitionEn":  "A verb that forms its past tense without adding -ed (wrote, went, spoke).",
+                                "definitionBn":  "à¦¯à§‡ à¦•à§à¦°à¦¿à§Ÿà¦¾à¦° à¦…à¦¤à§€à¦¤ à¦°à§‚à¦ª -ed à¦¯à§‹à¦—à§‡ à¦—à¦ à¦¿à¦¤ à¦¨à¦¾ à¦¹à§Ÿà§‡ à¦­à¦¿à¦¨à§à¦¨à¦­à¦¾à¦¬à§‡ à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¿à¦¤ à¦¹à§Ÿ (à¦¯à§‡à¦®à¦¨: write -\u003e wrote)à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Affirmative: Subject + Past Verb (V2)",
+                      "Negative: Subject + did not + Base Verb (V1)",
+                      "Question: Did + Subject + Base Verb (V1)?"
+                  ],
+        "rulesBn":  [
+                        "à¦¹à§à¦¯à¦¾à¦-à¦¬à§‹à¦§à¦•: Subject + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦…à¦¤à§€à¦¤ à¦°à§‚à¦ª (V2)",
+                        "à¦¨à¦¾-à¦¬à§‹à¦§à¦•: Subject + did not + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦®à§‚à¦² à¦°à§‚à¦ª (V1)",
+                        "à¦ªà§à¦°à¦¶à§à¦¨à¦¬à§‹à¦§à¦•: Did + Subject + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦®à§‚à¦² à¦°à§‚à¦ª (V1)?"
+                    ],
+        "examples":  [
+                         "Rabindranath Tagore won the Nobel Prize in Literature in 1913.",
+                         "The witness did not notice the discrepancy in the document."
+                     ],
+        "examplesBn":  [
+                           "à¦°à¦¬à§€à¦¨à§à¦¦à§à¦°à¦¨à¦¾à¦¥ à¦ à¦¾à¦•à§à¦° à§§à§¯à§§à§© à¦¸à¦¾à¦²à§‡ à¦¸à¦¾à¦¹à¦¿à¦¤à§à¦¯à§‡ à¦¨à§‹à¦¬à§‡à¦² à¦ªà§à¦°à¦¸à§à¦•à¦¾à¦° à¦²à¦¾à¦­ à¦•à¦°à§‡à¦›à¦¿à¦²à§‡à¦¨à¥¤",
+                           "à¦¸à¦¾à¦•à§à¦·à§€ à¦¦à¦²à¦¿à¦²à§‡à¦° à¦…à¦¸à¦‚à¦—à¦¤à¦¿à¦Ÿà¦¿ à¦²à¦•à§à¦·à§à¦¯ à¦•à¦°à§‡à¦¨à¦¨à¦¿à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027They did not attended the seminar.\u0027 -\u003e Correct: \u0027They did not attend the seminar.\u0027"
+                           ],
+        "examInstructionEn":  "Use Past Simple for historical accounts, narrative compositions, and reporting specific past experiments.",
+        "examInstructionBn":  "à¦à¦¤à¦¿à¦¹à¦¾à¦¸à¦¿à¦• à¦˜à¦Ÿà¦¨à¦¾, à¦—à¦²à§à¦ª à¦¬à¦¾ à¦¨à§à¦¯à¦¾à¦°à§‡à¦Ÿà¦¿à¦­ à¦°à¦šà¦¨à¦¾ à¦à¦¬à¦‚ à¦…à¦¤à§€à¦¤à§‡à¦° à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦—à¦¬à§‡à¦·à¦£à¦¾à¦° à¦«à¦²à¦¾à¦«à¦² à¦¬à¦°à§à¦£à¦¨à¦¾à§Ÿ Past Simple à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "In 1928, Alexander Fleming discovered penicillin, which revolutionized modern medicine.",
+        "modelAnswerGuidanceBn":  "à§§à§¯à§¨à§® à¦¸à¦¾à¦²à§‡à¦° à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦à¦¤à¦¿à¦¹à¦¾à¦¸à¦¿à¦• à¦˜à¦Ÿà¦¨à¦¾ à¦¹à¦“à§Ÿà¦¾à§Ÿ \u0027discovered\u0027 à¦à¦¬à¦‚ \u0027revolutionized\u0027 (V2) à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Why ___ the expedition fail to reach the summit in 1924?",
+                              "questionBn":  "à§§à§¯à§¨à§ª à¦¸à¦¾à¦²à§‡ à¦…à¦­à¦¿à¦¯à¦¾à¦¨à¦Ÿà¦¿ à¦•à§‡à¦¨ à¦šà§‚à§œà¦¾à§Ÿ à¦ªà§Œà¦à¦›à¦¾à¦¤à§‡ à¦¬à§à¦¯à¦°à§à¦¥ à¦¹à§Ÿà§‡à¦›à¦¿à¦²?",
+                              "options":  [
+                                              "was",
+                                              "did",
+                                              "had",
+                                              "has"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "Past Simple question with base verb \u0027fail\u0027 requires \u0027did\u0027.",
+                              "explanationBn":  "à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦…à¦¤à§€à¦¤ à¦¸à¦¾à¦² (1924) à¦à¦¬à¦‚ à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬ \u0027fail\u0027 à¦¥à¦¾à¦•à¦¾à§Ÿ à¦ªà§à¦°à¦¶à§à¦¨à¦¬à§‹à¦§à¦• à¦¬à¦¾à¦•à§à¦¯à§‡ \u0027did\u0027 à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g6",
+        "title":  "Past Continuous Tense",
+        "titleBn":  "Past Continuous Tense (à¦˜à¦Ÿà¦®à¦¾à¦¨ à¦…à¦¤à§€à¦¤ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "B1",
+        "academicTrack":  "Intermediate",
+        "objectives":  [
+                           "Set the background scene in narrative writing.",
+                           "Combine an ongoing past action (\u0027was/were + V-ing\u0027) with an interrupting event (\u0027when + V2\u0027)."
+                       ],
+        "explanation":  "Past Continuous describes an action that was in progress at a particular moment in the past or when another shorter action interrupted it.",
+        "explanationBn":  "à¦…à¦¤à§€à¦¤à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦®à§à¦¹à§‚à¦°à§à¦¤à§‡ à¦à¦•à¦Ÿà¦¿ à¦•à¦¾à¦œ à¦šà¦²à¦›à¦¿à¦² à¦…à¦¥à¦¬à¦¾ à¦à¦•à¦Ÿà¦¿ à¦šà¦²à¦®à¦¾à¦¨ à¦•à¦¾à¦œà§‡à¦° à¦®à¦¾à¦à§‡ à¦†à¦°à§‡à¦•à¦Ÿà¦¿ à¦˜à¦Ÿà¦¨à¦¾ à¦˜à¦Ÿà§‡à¦›à¦¿à¦² à¦¬à§‹à¦à¦¾à¦¤à§‡ Past Continuous à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "rules":  [
+                      "Subject + was/were + Verb-ing"
+                  ],
+        "rulesBn":  [
+                        "Subject + was/were + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing (I/He/She/It à¦¬à¦¾ à¦à¦•à¦¬à¦šà¦¨à§‡ was; We/You/They à¦¬à¦¾ à¦¬à¦¹à§à¦¬à¦šà¦¨à§‡ were)"
+                    ],
+        "examples":  [
+                         "While the laboratory team was calibrating the instrument, the power supply failed.",
+                         "The sun was setting behind the hills as the travelers reached the valley."
+                     ],
+        "examplesBn":  [
+                           "à¦²à§à¦¯à¦¾à¦¬à¦°à§‡à¦Ÿà¦°à¦¿ à¦¦à¦²à¦Ÿà¦¿ à¦¯à¦–à¦¨ à¦¯à¦¨à§à¦¤à§à¦°à¦Ÿà¦¿ à¦•à§à¦¯à¦¾à¦²à¦¿à¦¬à§à¦°à§‡à¦Ÿ à¦•à¦°à¦›à¦¿à¦², à¦¤à¦–à¦¨ à¦¬à¦¿à¦¦à§à¦¯à§à§Ž à¦¸à¦‚à¦¯à§‹à¦— à¦¬à¦¿à¦šà§à¦›à¦¿à¦¨à§à¦¨ à¦¹à§Ÿà§‡ à¦—à§‡à¦²à¥¤",
+                           "à¦­à§à¦°à¦®à¦£à¦•à¦¾à¦°à§€à¦°à¦¾ à¦¯à¦–à¦¨ à¦‰à¦ªà¦¤à§à¦¯à¦•à¦¾à§Ÿ à¦ªà§Œà¦à¦›à¦¾à¦², à¦¤à¦–à¦¨ à¦ªà¦¾à¦¹à¦¾à§œà§‡à¦° à¦ªà§‡à¦›à¦¨à§‡ à¦¸à§‚à¦°à§à¦¯ à¦¡à§à¦¬à¦›à¦¿à¦²à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027We was discussing the poem.\u0027 -\u003e Correct: \u0027We were discussing the poem.\u0027"
+                           ],
+        "examInstructionEn":  "In IGCSE/O Level Descriptive and Narrative Composition, use Past Continuous to establish atmospheric background details.",
+        "examInstructionBn":  "IGCSE à¦¬à¦¾ O Level-à¦à¦° à¦¬à¦°à§à¦£à¦¨à¦¾à¦®à§‚à¦²à¦• à¦“ à¦—à¦²à§à¦ªà§‡à¦° à¦°à¦šà¦¨à¦¾à§Ÿ (Narrative Writing) à¦¦à§ƒà¦¶à§à¦¯à§‡à¦° à¦ªà¦Ÿà¦­à§‚à¦®à¦¿ à¦¤à§ˆà¦°à¦¿ à¦•à¦°à¦¤à§‡ Past Continuous à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Heavy rain was drumming against the windowpane when the inspector knocked on the oak door.",
+        "modelAnswerGuidanceBn":  "à¦¬à§ƒà¦·à§à¦Ÿà¦¿à¦° à¦šà¦²à¦®à¦¾à¦¨ à¦ªà¦Ÿà¦­à§‚à¦®à¦¿ à¦¬à§‹à¦à¦¾à¦¤à§‡ \u0027was drumming\u0027 (Past Continuous) à¦à¦¬à¦‚ à¦¹à¦ à¦¾à§Ž à¦˜à¦Ÿà§‡ à¦¯à¦¾à¦“à§Ÿà¦¾ à¦•à¦¾à¦œ à¦¬à§‹à¦à¦¾à¦¤à§‡ \u0027knocked\u0027 (Past Simple) à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "While the delegates ___ the treaty, a sudden protest erupted outside.",
+                              "questionBn":  "à¦ªà§à¦°à¦¤à¦¿à¦¨à¦¿à¦§à¦¿à¦°à¦¾ à¦¯à¦–à¦¨ à¦šà§à¦•à§à¦¤à¦¿à¦Ÿà¦¿ à¦¨à¦¿à§Ÿà§‡ ___ à¦¤à¦–à¦¨ à¦¬à¦¾à¦‡à¦°à§‡ à¦¹à¦ à¦¾à§Ž à¦¬à¦¿à¦•à§à¦·à§‹à¦­ à¦¶à§à¦°à§ à¦¹à¦²à§‹à¥¤",
+                              "options":  [
+                                              "negotiated",
+                                              "were negotiating",
+                                              "was negotiating",
+                                              "have negotiated"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "Plural subject \u0027delegates\u0027 with \u0027While\u0027 takes \u0027were negotiating\u0027.",
+                              "explanationBn":  "à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦•à¦°à§à¦¤à¦¾ \u0027delegates\u0027 à¦à¦¬à¦‚ \u0027While\u0027 à¦¥à¦¾à¦•à¦¾à§Ÿ à¦…à¦¤à§€à¦¤à§‡à¦° à¦šà¦²à¦®à¦¾à¦¨ à¦•à¦¾à¦œ à¦¹à¦¿à¦¸à§‡à¦¬à§‡ \u0027were negotiating\u0027 à¦¹à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g7",
+        "title":  "Past Perfect Tense",
+        "titleBn":  "Past Perfect Tense (à¦ªà§à¦°à¦¾à¦˜à¦Ÿà¦¿à¦¤ à¦…à¦¤à§€à¦¤ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "B2",
+        "academicTrack":  "Upper-Intermediate",
+        "objectives":  [
+                           "Sequence two past events clearly using \u0027had + V3\u0027 for the earlier action.",
+                           "Use \u0027before\u0027, \u0027after\u0027, \u0027by the time\u0027, and \u0027hardly... when\u0027 accurately."
+                       ],
+        "explanation":  "Past Perfect (\u0027the past of the past\u0027) indicates an action completed before another past action or point in time.",
+        "explanationBn":  "à¦…à¦¤à§€à¦¤à§‡à¦° à¦¦à§à¦Ÿà¦¿ à¦•à¦¾à¦œà§‡à¦° à¦®à¦§à§à¦¯à§‡ à¦¯à§‡ à¦•à¦¾à¦œà¦Ÿà¦¿ à¦…à¦ªà§‡à¦•à§à¦·à¦¾à¦•à§ƒà¦¤ à¦†à¦—à§‡ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦¹à§Ÿà§‡à¦›à¦¿à¦² à¦¸à§‡à¦Ÿà¦¿à¦° à¦•à§à¦·à§‡à¦¤à§à¦°à§‡ Past Perfect (had + V3) à¦à¦¬à¦‚ à¦ªà¦°à§‡à¦° à¦•à¦¾à¦œà¦Ÿà¦¿à¦° à¦•à§à¦·à§‡à¦¤à§à¦°à§‡ Past Simple (V2) à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "rules":  [
+                      "Earlier Action: Subject + had + Past Participle (V3) + before + Later Action (Past Simple V2)",
+                      "Later Action (Past Simple V2) + after + Earlier Action (Subject + had + V3)"
+                  ],
+        "rulesBn":  [
+                        "Before-à¦à¦° à¦ªà§‚à¦°à§à¦¬à§‡ Past Perfect (had + V3) à¦à¦¬à¦‚ à¦ªà¦°à§‡ Past Simple (V2) à¦¬à¦¸à§‡à¥¤",
+                        "After-à¦à¦° à¦ªà§‚à¦°à§à¦¬à§‡ Past Simple (V2) à¦à¦¬à¦‚ à¦ªà¦°à§‡ Past Perfect (had + V3) à¦¬à¦¸à§‡à¥¤"
+                    ],
+        "examples":  [
+                         "The manuscript had deteriorated significantly before archivists restored it.",
+                         "She realized that she had overlooked a crucial counterargument."
+                     ],
+        "examplesBn":  [
+                           "à¦¸à¦‚à¦°à¦•à§à¦·à¦•à¦°à¦¾ à¦¸à¦‚à¦¸à§à¦•à¦¾à¦° à¦•à¦°à¦¾à¦° à¦†à¦—à§‡à¦‡ à¦ªà¦¾à¦£à§à¦¡à§à¦²à¦¿à¦ªà¦¿à¦Ÿà¦¿ à¦®à¦¾à¦°à¦¾à¦¤à§à¦®à¦•à¦­à¦¾à¦¬à§‡ à¦•à§à¦·à¦¤à¦¿à¦—à§à¦°à¦¸à§à¦¤ à¦¹à§Ÿà§‡à¦›à¦¿à¦²à¥¤",
+                           "à¦¸à§‡ à¦¬à§à¦à¦¤à§‡ à¦ªà¦¾à¦°à¦² à¦¯à§‡ à¦¸à§‡ à¦à¦•à¦Ÿà¦¿ à¦…à¦¤à§à¦¯à¦¨à§à¦¤ à¦—à§à¦°à§à¦¤à§à¦¬à¦ªà§‚à¦°à§à¦£ à¦ªà¦¾à¦²à§à¦Ÿà¦¾ à¦¯à§à¦•à§à¦¤à¦¿ à¦¬à¦¾à¦¦ à¦¦à¦¿à§Ÿà§‡ à¦«à§‡à¦²à§‡à¦›à¦¿à¦²à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027After the bell had rung, the students had left.\u0027 -\u003e Correct: \u0027After the bell had rung, the students left.\u0027"
+                           ],
+        "examInstructionEn":  "Use Past Perfect in narrative flashbacks and analytical essays to clarify chronological cause and effect.",
+        "examInstructionBn":  "à¦—à¦²à§à¦ªà§‡ à¦«à§à¦²à§à¦¯à¦¾à¦¶à¦¬à§à¦¯à¦¾à¦• (à¦…à¦¤à§€à¦¤ à¦¸à§à¦®à§ƒà¦¤à¦¿à¦šà¦¾à¦°à¦£) à¦à¦¬à¦‚ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£à¦§à¦°à§à¦®à§€ à¦²à§‡à¦–à¦¾à§Ÿ à¦•à§‹à¦¨ à¦˜à¦Ÿà¦¨à¦¾à¦Ÿà¦¿ à¦†à¦—à§‡ à¦˜à¦Ÿà§‡à¦›à§‡ à¦¤à¦¾ à¦¸à§à¦ªà¦·à§à¦Ÿ à¦•à¦°à¦¤à§‡ Past Perfect à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "By the time relief supplies reached the island, local volunteers had already evacuated the coastal villages.",
+        "modelAnswerGuidanceBn":  "à¦¤à§à¦°à¦¾à¦£ à¦ªà§Œà¦à¦›à¦¾à¦¨à§‹à¦° à¦†à¦—à§‡à¦‡ à¦¸à¦°à¦¿à§Ÿà§‡ à¦¨à§‡à¦“à§Ÿà¦¾à¦° à¦•à¦¾à¦œà¦Ÿà¦¿ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦¹à§Ÿà§‡à¦›à¦¿à¦², à¦¤à¦¾à¦‡ à¦†à¦—à§‡à¦° à¦•à¦¾à¦œà¦Ÿà¦¿à¦¤à§‡ \u0027had already evacuated\u0027 à¦¬à¦¸à§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "The patient ___ consciousness before the paramedics arrived at the scene.",
+                              "questionBn":  "à¦ªà§à¦¯à¦¾à¦°à¦¾à¦®à§‡à¦¡à¦¿à¦•à¦°à¦¾ à¦˜à¦Ÿà¦¨à¦¾à¦¸à§à¦¥à¦²à§‡ à¦ªà§Œà¦à¦›à¦¾à¦¨à§‹à¦° à¦†à¦—à§‡à¦‡ à¦°à§‹à¦—à§€ à¦œà§à¦žà¦¾à¦¨ ___à¥¤",
+                              "options":  [
+                                              "regained",
+                                              "had regained",
+                                              "has regained",
+                                              "was regaining"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "The action completed before \u0027arrived\u0027 requires Past Perfect \u0027had regained\u0027.",
+                              "explanationBn":  "\u0027before the paramedics arrived\u0027-à¦à¦° à¦†à¦—à§‡à¦° à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦¹à¦“à§Ÿà¦¾ à¦•à¦¾à¦œ à¦¹à¦“à§Ÿà¦¾à§Ÿ \u0027had regained\u0027 à¦¸à¦ à¦¿à¦•à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g8",
+        "title":  "Past Perfect Continuous Tense",
+        "titleBn":  "Past Perfect Continuous Tense (à¦ªà§à¦°à¦¾à¦˜à¦Ÿà¦¿à¦¤ à¦˜à¦Ÿà¦®à¦¾à¦¨ à¦…à¦¤à§€à¦¤ à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "B2",
+        "academicTrack":  "Upper-Intermediate",
+        "objectives":  [
+                           "Express the duration of an ongoing past action leading up to another past event."
+                       ],
+        "explanation":  "Shows that an action started in the past and continued up until another time or event in the past.",
+        "explanationBn":  "à¦…à¦¤à§€à¦¤à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦˜à¦Ÿà¦¨à¦¾ à¦˜à¦Ÿà¦¾à¦° à¦ªà§‚à¦°à§à¦¬ à¦ªà¦°à§à¦¯à¦¨à§à¦¤ à¦†à¦°à§‡à¦•à¦Ÿà¦¿ à¦•à¦¾à¦œ à¦•à¦¿à¦›à§ à¦¸à¦®à§Ÿ à¦§à¦°à§‡ à¦šà¦²à¦›à¦¿à¦² à¦¬à§‹à¦à¦¾à¦¤à§‡ Past Perfect Continuous à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "rules":  [
+                      "Subject + had been + Verb-ing (+ for/since) + before + Past Simple"
+                  ],
+        "rulesBn":  [
+                        "Subject + had been + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing (+ à¦¸à¦®à§Ÿà¦•à¦¾à¦²) + à¦…à¦¤à§€à¦¤à§‡à¦° à¦…à¦ªà¦° à¦˜à¦Ÿà¦¨à¦¾ (Past Simple)"
+                    ],
+        "examples":  [
+                         "The archaeologists had been excavating the site for six months before they uncovered the bronze tablet."
+                     ],
+        "examplesBn":  [
+                           "à¦¬à§à¦°à§‹à¦žà§à¦œà§‡à¦° à¦«à¦²à¦•à¦Ÿà¦¿ à¦†à¦¬à¦¿à¦·à§à¦•à¦¾à¦° à¦•à¦°à¦¾à¦° à¦†à¦—à§‡ à¦ªà§à¦°à¦¤à§à¦¨à¦¤à¦¤à§à¦¤à§à¦¬à¦¬à¦¿à¦¦à¦°à¦¾ à¦›à§Ÿ à¦®à¦¾à¦¸ à¦§à¦°à§‡ à¦¸à§à¦¥à¦¾à¦¨à¦Ÿà¦¿ à¦–à¦¨à¦¨ à¦•à¦°à¦›à¦¿à¦²à§‡à¦¨à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027He was working there for five years before the firm closed.\u0027 -\u003e Correct: \u0027He had been working there for five years before the firm closed.\u0027"
+                           ],
+        "examInstructionEn":  "Use this structure to emphasize prolonged causation prior to a turning point in historical or narrative texts.",
+        "examInstructionBn":  "à¦à¦¤à¦¿à¦¹à¦¾à¦¸à¦¿à¦• à¦¬à¦¾ à¦¬à¦°à§à¦£à¦¨à¦¾à¦®à§‚à¦²à¦• à¦²à§‡à¦–à¦¾à§Ÿ à¦•à§‹à¦¨à§‹ à¦¬à¦¾à¦à¦• à¦¬à¦¦à¦²à§‡à¦° à¦†à¦—à§‡ à¦¦à§€à¦°à§à¦˜ à¦¸à¦®à§Ÿ à¦§à¦°à§‡ à¦šà¦²à¦¾ à¦ªà§à¦°à¦•à§à¦°à¦¿à§Ÿà¦¾ à¦¬à§‹à¦à¦¾à¦¤à§‡ à¦à¦Ÿà¦¿ à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Diplomatic envoys had been negotiating behind closed doors for weeks before the ceasefire was formally announced.",
+        "modelAnswerGuidanceBn":  "à¦¯à§à¦¦à§à¦§à¦¬à¦¿à¦°à¦¤à¦¿ à¦˜à§‹à¦·à¦£à¦¾à¦° à¦ªà§‚à¦°à§à¦¬ à¦ªà¦°à§à¦¯à¦¨à§à¦¤ à¦•à§Ÿà§‡à¦• à¦¸à¦ªà§à¦¤à¦¾à¦¹ à¦§à¦°à§‡ à¦†à¦²à§‹à¦šà¦¨à¦¾ à¦šà¦²à¦¾à¦° à¦§à¦¾à¦°à¦¾à¦¬à¦¾à¦¹à¦¿à¦•à¦¤à¦¾ à¦¬à§‹à¦à¦¾à¦¤à§‡ \u0027had been negotiating\u0027 à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "She ___ for the scholarship exam for eight months before she finally sat the test.",
+                              "questionBn":  "à¦šà§‚à§œà¦¾à¦¨à§à¦¤ à¦ªà¦°à§€à¦•à§à¦·à¦¾à§Ÿ à¦¬à¦¸à¦¾à¦° à¦†à¦—à§‡ à¦¸à§‡ à¦†à¦Ÿ à¦®à¦¾à¦¸ à¦§à¦°à§‡ à¦¬à§ƒà¦¤à§à¦¤à¦¿ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦° à¦ªà§à¦°à¦¸à§à¦¤à§à¦¤à¦¿ ___à¥¤",
+                              "options":  [
+                                              "prepared",
+                                              "was preparing",
+                                              "had been preparing",
+                                              "has been preparing"
+                                          ],
+                              "correctIndex":  2,
+                              "explanation":  "Continuous duration (\u0027for eight months\u0027) before a past event (\u0027sat\u0027) requires \u0027had been preparing\u0027.",
+                              "explanationBn":  "à¦…à¦¤à§€à¦¤à§‡à¦° à¦˜à¦Ÿà¦¨à¦¾à¦° (\u0027sat\u0027) à¦ªà§‚à¦°à§à¦¬à§‡ à§® à¦®à¦¾à¦¸ à¦§à¦°à§‡ à¦šà¦²à¦®à¦¾à¦¨ à¦•à¦¾à¦œ à¦¬à§‹à¦à¦¾à¦¤à§‡ \u0027had been preparing\u0027 à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g9",
+        "title":  "Future Simple Tense",
+        "titleBn":  "Future Simple Tense (à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "A2",
+        "academicTrack":  "Elementary",
+        "objectives":  [
+                           "Express future predictions, projections, and policy proposals."
+                       ],
+        "explanation":  "Future Simple (\u0027will + base verb\u0027) expresses future predictions, spontaneous decisions, promises, and projections.",
+        "explanationBn":  "à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡ à¦•à§‹à¦¨à§‹ à¦•à¦¾à¦œ à¦˜à¦Ÿà¦¬à§‡, à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦ªà§‚à¦°à§à¦¬à¦¾à¦­à¦¾à¦¸ à¦¬à¦¾ à¦ªà§à¦°à¦¸à§à¦¤à¦¾à¦¬à¦¨à¦¾ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦¤à§‡ Future Simple à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "rules":  [
+                      "Subject + will + Base Verb (V1)"
+                  ],
+        "rulesBn":  [
+                        "Subject + will + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦®à§‚à¦² à¦°à§‚à¦ª (V1)"
+                    ],
+        "examples":  [
+                         "Investments in public transport will reduce carbon emissions significantly.",
+                         "The university will publish the admission results next Monday."
+                     ],
+        "examplesBn":  [
+                           "à¦—à¦£à¦ªà¦°à¦¿à¦¬à¦¹à¦¨à§‡ à¦¬à¦¿à¦¨à¦¿à§Ÿà§‹à¦— à¦•à¦¾à¦°à§à¦¬à¦¨ à¦¨à¦¿à¦ƒà¦¸à¦°à¦£ à¦‰à¦²à§à¦²à§‡à¦–à¦¯à§‹à¦—à§à¦¯à¦­à¦¾à¦¬à§‡ à¦¹à§à¦°à¦¾à¦¸ à¦•à¦°à¦¬à§‡à¥¤",
+                           "à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ à¦†à¦—à¦¾à¦®à§€ à¦¸à§‹à¦®à¦¬à¦¾à¦° à¦­à¦°à§à¦¤à¦¿ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦° à¦«à¦²à¦¾à¦«à¦² à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦¬à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027This policy will improves literacy.\u0027 -\u003e Correct: \u0027This policy will improve literacy.\u0027"
+                           ],
+        "examInstructionEn":  "In IELTS Writing Task 2 conclusions and Directed Writing proposals, use Future Simple to project the positive outcomes of your recommendations.",
+        "examInstructionBn":  "IELTS Task 2-à¦à¦° à¦‰à¦ªà¦¸à¦‚à¦¹à¦¾à¦°à§‡ à¦à¦¬à¦‚ Directed Writing-à¦à¦° à¦ªà§à¦°à¦¸à§à¦¤à¦¾à¦¬à¦¨à¦¾à§Ÿ à¦†à¦ªà¦¨à¦¾à¦° à¦¸à§à¦ªà¦¾à¦°à¦¿à¦¶à§‡à¦° à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à§à¦«à¦² à¦¬à¦°à§à¦£à¦¨à¦¾ à¦•à¦°à¦¤à§‡ Future Simple à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Implementing bilingual scaffolding in rural schools will empower learners to master complex academic concepts.",
+        "modelAnswerGuidanceBn":  "\u0027will empower\u0027 à¦à¦° à¦ªà¦° à¦®à§‚à¦² à¦•à§à¦°à¦¿à§Ÿà¦¾ à¦¬à¦¸à§‡ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦«à¦²à¦¾à¦«à¦²à§‡à¦° à¦¦à§ƒà§ à¦ªà§‚à¦°à§à¦¬à¦¾à¦­à¦¾à¦¸ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Expanding digital libraries ___ students in remote regions.",
+                              "questionBn":  "à¦¡à¦¿à¦œà¦¿à¦Ÿà¦¾à¦² à¦²à¦¾à¦‡à¦¬à§à¦°à§‡à¦°à¦¿ à¦¸à¦®à§à¦ªà§à¦°à¦¸à¦¾à¦°à¦£ à¦ªà§à¦°à¦¤à§à¦¯à¦¨à§à¦¤ à¦…à¦žà§à¦šà¦²à§‡à¦° à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦¦à§‡à¦° à¦‰à¦ªà¦•à§ƒà¦¤ ___à¥¤",
+                              "options":  [
+                                              "will benefit",
+                                              "will benefits",
+                                              "will benefited",
+                                              "benefiting"
+                                          ],
+                              "correctIndex":  0,
+                              "explanation":  "Modal auxiliary \u0027will\u0027 is always followed by the bare infinitive \u0027benefit\u0027.",
+                              "explanationBn":  "\u0027will\u0027-à¦à¦° à¦ªà¦°à§‡ à¦¸à¦°à§à¦¬à¦¦à¦¾ à¦•à§à¦°à¦¿à§Ÿà¦¾à¦° à¦®à§‚à¦² à¦°à§‚à¦ª (\u0027benefit\u0027) à¦¬à¦¸à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g10",
+        "title":  "Future Continuous Tense",
+        "titleBn":  "Future Continuous Tense (à¦˜à¦Ÿà¦®à¦¾à¦¨ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "B1",
+        "academicTrack":  "Intermediate",
+        "objectives":  [
+                           "Describe actions that will be in progress at a specific time in the future."
+                       ],
+        "explanation":  "Future Continuous indicates an activity that will be occurring at a particular point in the future.",
+        "explanationBn":  "à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¸à¦®à§Ÿà§‡ à¦à¦•à¦Ÿà¦¿ à¦•à¦¾à¦œ à¦šà¦²à¦¤à§‡ à¦¥à¦¾à¦•à¦¬à§‡ à¦¬à§‹à¦à¦¾à¦¤à§‡ Future Continuous à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "rules":  [
+                      "Subject + will be + Verb-ing"
+                  ],
+        "rulesBn":  [
+                        "Subject + will be + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing"
+                    ],
+        "examples":  [
+                         "At 9:00 AM tomorrow, candidates will be sitting for Paper 1 Reading.",
+                         "By 2035, millions of commuters will be using autonomous electric transit."
+                     ],
+        "examplesBn":  [
+                           "à¦†à¦—à¦¾à¦®à§€à¦•à¦¾à¦² à¦¸à¦•à¦¾à¦² à§¯à¦Ÿà¦¾à§Ÿ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦°à¦¾ à¦ªà§‡à¦ªà¦¾à¦° à§§ à¦°à¦¿à¦¡à¦¿à¦‚ à¦ªà¦°à§€à¦•à§à¦·à¦¾à§Ÿ à¦…à¦‚à¦¶ à¦¨à¦¿à¦¤à§‡ à¦¥à¦¾à¦•à¦¬à§‡à¥¤",
+                           "à§¨à§¦à§©à§« à¦¸à¦¾à¦² à¦¨à¦¾à¦—à¦¾à¦¦ à¦²à¦•à§à¦· à¦²à¦•à§à¦· à¦¯à¦¾à¦¤à§à¦°à§€ à¦¸à§à¦¬à§Ÿà¦‚à¦•à§à¦°à¦¿à§Ÿ à¦¬à§ˆà¦¦à§à¦¯à§à¦¤à¦¿à¦• à¦ªà¦°à¦¿à¦¬à¦¹à¦¨ à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à¦¤à§‡ à¦¥à¦¾à¦•à¦¬à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027She will be present her paper at noon.\u0027 -\u003e Correct: \u0027She will be presenting her paper at noon.\u0027"
+                           ],
+        "examInstructionEn":  "Use Future Continuous in formal correspondence to state scheduled ongoing activities politely.",
+        "examInstructionBn":  "à¦«à¦°à¦®à¦¾à¦² à¦‡à¦®à§‡à¦‡à¦² à¦¬à¦¾ à¦šà¦¿à¦ à¦¿à¦¤à§‡ à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡à¦° à¦¨à¦¿à¦°à§à¦§à¦¾à¦°à¦¿à¦¤ à¦šà¦²à¦®à¦¾à¦¨ à¦•à¦°à§à¦®à¦¸à§‚à¦šà¦¿ à¦­à¦¦à§à¦°à¦­à¦¾à¦¬à§‡ à¦œà¦¾à¦¨à¦¾à¦¤à§‡ à¦à¦Ÿà¦¿ à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Our delegation will be attending the international education symposium in Dhaka next Thursday.",
+        "modelAnswerGuidanceBn":  "\u0027will be attending\u0027 à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦ªà§‚à¦°à§à¦¬à¦¨à¦¿à¦°à§à¦§à¦¾à¦°à¦¿à¦¤ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦•à¦°à§à¦®à¦¸à§‚à¦šà¦¿ à¦¸à¦¾à¦¬à¦²à§€à¦²à¦­à¦¾à¦¬à§‡ à¦ªà§à¦°à¦•à¦¾à¦¶à¦¿à¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "This time next week, we ___ our research findings at the colloquium.",
+                              "questionBn":  "à¦†à¦—à¦¾à¦®à§€ à¦¸à¦ªà§à¦¤à¦¾à¦¹à§‡ à¦ à¦¿à¦• à¦à¦‡ à¦¸à¦®à§Ÿà§‡ à¦†à¦®à¦°à¦¾ à¦¸à§‡à¦®à¦¿à¦¨à¦¾à¦°à§‡ à¦†à¦®à¦¾à¦¦à§‡à¦° à¦—à¦¬à§‡à¦·à¦£à¦¾à¦° à¦«à¦²à¦¾à¦«à¦² à¦‰à¦ªà¦¸à§à¦¥à¦¾à¦ªà¦¨ ___à¥¤",
+                              "options":  [
+                                              "present",
+                                              "will be presenting",
+                                              "presented",
+                                              "have presented"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "\u0027This time next week\u0027 specifies an ongoing future moment, requiring \u0027will be presenting\u0027.",
+                              "explanationBn":  "\u0027This time next week\u0027 à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡à¦° à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦šà¦²à¦®à¦¾à¦¨ à¦®à§à¦¹à§‚à¦°à§à¦¤ à¦¨à¦¿à¦°à§à¦¦à§‡à¦¶ à¦•à¦°à¦¾à§Ÿ \u0027will be presenting\u0027 à¦¹à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g11",
+        "title":  "Future Perfect Tense",
+        "titleBn":  "Future Perfect Tense (à¦ªà§à¦°à¦¾à¦˜à¦Ÿà¦¿à¦¤ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "B2",
+        "academicTrack":  "Upper-Intermediate",
+        "objectives":  [
+                           "Describe actions that will be completed before a specified future deadline (\u0027by + future time\u0027)."
+                       ],
+        "explanation":  "Future Perfect expresses an action that will be finished prior to a specific point or deadline in the future.",
+        "explanationBn":  "à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¸à¦®à§Ÿ à¦¬à¦¾ à¦¡à§‡à¦¡à¦²à¦¾à¦‡à¦¨à§‡à¦° à¦†à¦—à§‡à¦‡ à¦à¦•à¦Ÿà¦¿ à¦•à¦¾à¦œ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦¹à§Ÿà§‡ à¦¥à¦¾à¦•à¦¬à§‡ à¦¬à§‹à¦à¦¾à¦¤à§‡ Future Perfect à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "rules":  [
+                      "By + Future Time, Subject + will have + Past Participle (V3)"
+                  ],
+        "rulesBn":  [
+                        "By + à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à¦®à§Ÿ à¦‰à¦²à§à¦²à§‡à¦– à¦¥à¦¾à¦•à¦²à§‡: Subject + will have + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à§©à§Ÿ à¦°à§‚à¦ª (V3)"
+                    ],
+        "examples":  [
+                         "By October, the students will have completed twenty full-length mock examinations.",
+                         "By 2030, the initiative will have trained over fifty thousand rural teachers."
+                     ],
+        "examplesBn":  [
+                           "à¦…à¦•à§à¦Ÿà§‹à¦¬à¦° à¦®à¦¾à¦¸à§‡à¦° à¦®à¦§à§à¦¯à§‡ à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦°à¦¾ à¦¬à¦¿à¦¶à¦Ÿà¦¿ à¦ªà§‚à¦°à§à¦£à¦¾à¦™à§à¦— à¦®à¦• à¦ªà¦°à§€à¦•à§à¦·à¦¾ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦•à¦°à§‡ à¦«à§‡à¦²à¦¬à§‡à¥¤",
+                           "à§¨à§¦à§©à§¦ à¦¸à¦¾à¦²à§‡à¦° à¦®à¦§à§à¦¯à§‡ à¦à¦‡ à¦‰à¦¦à§à¦¯à§‹à¦—à¦Ÿà¦¿ à¦ªà¦žà§à¦šà¦¾à¦¶ à¦¹à¦¾à¦œà¦¾à¦°à§‡à¦°à¦“ à¦¬à§‡à¦¶à¦¿ à¦—à§à¦°à¦¾à¦®à§€à¦£ à¦¶à¦¿à¦•à§à¦·à¦•à¦•à§‡ à¦ªà§à¦°à¦¶à¦¿à¦•à§à¦·à¦£ à¦ªà§à¦°à¦¦à¦¾à¦¨ à¦¸à¦®à§à¦ªà¦¨à§à¦¨ à¦•à¦°à¦¬à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027By next month, I will finish the syllabus.\u0027 -\u003e Correct: \u0027By next month, I will have finished the syllabus.\u0027"
+                           ],
+        "examInstructionEn":  "Use Future Perfect in IELTS Writing Task 1 (future graph projections) and formal project reports.",
+        "examInstructionBn":  "IELTS Writing Task 1-à¦ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à¦¾à¦²à§‡à¦° à¦šà¦¾à¦°à§à¦Ÿ/à¦—à§à¦°à¦¾à¦« à¦¬à¦°à§à¦£à¦¨à¦¾à§Ÿ (\u0027By 2040, consumption will have doubled\u0027) à¦à¦‡ à¦Ÿà§‡à¦¨à§à¦¸à¦Ÿà¦¿ à¦‰à¦šà§à¦š à¦¬à§à¦¯à¦¾à¦¨à§à¦¡ à¦¸à§à¦•à§‹à¦° à¦ªà§‡à¦¤à§‡ à¦¸à¦¾à¦¹à¦¾à¦¯à§à¦¯ à¦•à¦°à§‡à¥¤",
+        "modelAnswerEn":  "According to demographic projections, the urban population will have surpassed 65% by 2040.",
+        "modelAnswerGuidanceBn":  "\u0027by 2040\u0027 à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à¦®à§Ÿà¦¸à§€à¦®à¦¾ à¦¥à¦¾à¦•à¦¾à§Ÿ \u0027will have surpassed\u0027 (Future Perfect) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "By the end of this academic year, you ___ over 1,500 academic words.",
+                              "questionBn":  "à¦à¦‡ à¦¶à¦¿à¦•à§à¦·à¦¾à¦¬à¦°à§à¦·à§‡à¦° à¦¶à§‡à¦· à¦¨à¦¾à¦—à¦¾à¦¦ à¦¤à§à¦®à¦¿ à§§,à§«à§¦à§¦-à¦à¦° à¦¬à§‡à¦¶à¦¿ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦¶à¦¬à§à¦¦ à¦†à§Ÿà¦¤à§à¦¤ ___à¥¤",
+                              "options":  [
+                                              "master",
+                                              "will master",
+                                              "will have mastered",
+                                              "mastered"
+                                          ],
+                              "correctIndex":  2,
+                              "explanation":  "\u0027By the end of this academic year\u0027 marks a future deadline requiring \u0027will have mastered\u0027.",
+                              "explanationBn":  "\u0027By the end of...\u0027 à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à¦®à§Ÿà¦¸à§€à¦®à¦¾ à¦¨à¦¿à¦°à§à¦¦à§‡à¦¶ à¦•à¦°à¦¾à§Ÿ \u0027will have mastered\u0027 à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g12",
+        "title":  "Future Perfect Continuous Tense",
+        "titleBn":  "Future Perfect Continuous Tense (à¦ªà§à¦°à¦¾à¦˜à¦Ÿà¦¿à¦¤ à¦˜à¦Ÿà¦®à¦¾à¦¨ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦•à¦¾à¦²)",
+        "category":  "All 12 Tenses",
+        "level":  "C1",
+        "academicTrack":  "Advanced",
+        "objectives":  [
+                           "Express the cumulative duration of an ongoing action up to a future milestone."
+                       ],
+        "explanation":  "Emphasizes how long an activity will have been in progress by a certain future date.",
+        "explanationBn":  "à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡à¦° à¦•à§‹à¦¨à§‹ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¸à¦®à§Ÿ à¦ªà¦°à§à¦¯à¦¨à§à¦¤ à¦à¦•à¦Ÿà¦¿ à¦•à¦¾à¦œ à¦•à¦¤à¦•à§à¦·à¦£ à¦¬à¦¾ à¦•à¦¤à¦¦à¦¿à¦¨ à¦§à¦°à§‡ à¦šà¦²à¦¤à§‡ à¦¥à¦¾à¦•à¦¬à§‡ à¦¤à¦¾ à¦¨à¦¿à¦°à§à¦¦à§‡à¦¶ à¦•à¦°à¦¤à§‡ Future Perfect Continuous à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "rules":  [
+                      "By + Future Time, Subject + will have been + Verb-ing + for + Duration"
+                  ],
+        "rulesBn":  [
+                        "By + à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à¦®à§Ÿ, Subject + will have been + à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ ing + for + à¦¸à¦®à§Ÿà¦•à¦¾à¦²"
+                    ],
+        "examples":  [
+                         "By next June, Professor Rahman will have been leading the linguistics department for fifteen years."
+                     ],
+        "examplesBn":  [
+                           "à¦†à¦—à¦¾à¦®à§€ à¦œà§à¦¨ à¦®à¦¾à¦¸ à¦¨à¦¾à¦—à¦¾à¦¦ à¦ªà§à¦°à¦«à§‡à¦¸à¦° à¦°à¦¹à¦®à¦¾à¦¨ à¦ªà¦¨à§‡à¦°à§‹ à¦¬à¦›à¦° à¦§à¦°à§‡ à¦­à¦¾à¦·à¦¾à¦¬à¦¿à¦œà§à¦žà¦¾à¦¨ à¦¬à¦¿à¦­à¦¾à¦—à§‡à¦° à¦¨à§‡à¦¤à§ƒà¦¤à§à¦¬ à¦¦à¦¿à¦¤à§‡ à¦¥à¦¾à¦•à¦¬à§‡à¦¨à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027By December, I will be studying here for two years.\u0027 -\u003e Correct: \u0027By December, I will have been studying here for two years.\u0027"
+                           ],
+        "examInstructionEn":  "Use this advanced tense selectively when both a future milestone (\u0027by...\u0027) and a continuous duration (\u0027for...\u0027) are present.",
+        "examInstructionBn":  "à¦¯à¦–à¦¨ à¦¬à¦¾à¦•à§à¦¯à§‡ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à¦®à§Ÿà¦¬à¦¿à¦¨à§à¦¦à§ (\u0027by...\u0027) à¦à¦¬à¦‚ à¦•à¦¾à¦œà§‡à¦° à¦¸à§à¦¥à¦¾à§Ÿà¦¿à¦¤à§à¦¬à¦•à¦¾à¦² (\u0027for...\u0027) à¦¦à§à¦Ÿà§‹à¦‡ à¦à¦•à¦¸à¦¾à¦¥à§‡ à¦¥à¦¾à¦•à§‡, à¦¤à¦–à¦¨ à¦à¦‡ à¦Ÿà§‡à¦¨à§à¦¸ à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "By 2028, the satellite observatory will have been collecting atmospheric data for a full decade.",
+        "modelAnswerGuidanceBn":  "à¦à¦–à¦¾à¦¨à§‡ \u0027By 2028\u0027 (à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦®à¦¾à¦‡à¦²à¦«à¦²à¦•) à¦à¦¬à¦‚ \u0027for a full decade\u0027 (à¦¸à¦®à§Ÿà¦•à¦¾à¦²) à¦¥à¦¾à¦•à¦¾à§Ÿ \u0027will have been collecting\u0027 à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "By midnight, the rescue crew ___ continuously for eighteen hours.",
+                              "questionBn":  "à¦®à¦§à§à¦¯à¦°à¦¾à¦¤ à¦¨à¦¾à¦—à¦¾à¦¦ à¦‰à¦¦à§à¦§à¦¾à¦°à¦•à¦¾à¦°à§€ à¦¦à¦²à¦Ÿà¦¿ à¦Ÿà¦¾à¦¨à¦¾ à¦†à¦ à¦¾à¦°à§‹ à¦˜à¦£à§à¦Ÿà¦¾ à¦§à¦°à§‡ à¦•à¦¾à¦œ ___à¥¤",
+                              "options":  [
+                                              "works",
+                                              "will be working",
+                                              "will have been working",
+                                              "worked"
+                                          ],
+                              "correctIndex":  2,
+                              "explanation":  "\u0027By midnight\u0027 + \u0027for eighteen hours\u0027 requires Future Perfect Continuous.",
+                              "explanationBn":  "\u0027By midnight\u0027 à¦à¦¬à¦‚ \u0027for eighteen hours\u0027 à¦à¦•à¦¸à¦¾à¦¥à§‡ à¦¥à¦¾à¦•à¦¾à§Ÿ \u0027will have been working\u0027 à¦¸à¦ à¦¿à¦•à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g13",
+        "title":  "Parts of Speech \u0026 Word Formation (Morphology)",
+        "titleBn":  "Parts of Speech à¦à¦¬à¦‚ à¦¶à¦¬à§à¦¦ à¦—à¦ à¦¨ (à¦ªà¦¦ à¦ªà§à¦°à¦•à¦°à¦£ à¦“ à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦°)",
+        "category":  "Core Grammar",
+        "level":  "A2",
+        "academicTrack":  "School \u0026 O Level",
+        "objectives":  [
+                           "Identify all 8 Parts of Speech in complex sentences.",
+                           "Transform root words across Noun, Verb, Adjective, and Adverb forms for academic writing."
+                       ],
+        "explanation":  "Every word in an English sentence fulfills a syntactic role: Noun, Pronoun, Verb, Adjective, Adverb, Preposition, Conjunction, or Interjection. Mastering word families (e.g., analyze -\u003e analysis -\u003e analytical -\u003e analytically) is essential for paraphrasing in O/A Level and IELTS exams.",
+        "explanationBn":  "à¦‡à¦‚à¦°à§‡à¦œà¦¿ à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦ªà§à¦°à¦¤à¦¿à¦Ÿà¦¿ à¦¶à¦¬à§à¦¦ à¦¤à¦¾à¦° à¦•à¦¾à¦œ à¦…à¦¨à§à¦¯à¦¾à§Ÿà§€ à§®à¦Ÿà¦¿ à¦ªà¦¦à§‡à¦° (Parts of Speech) à¦¯à§‡à¦•à§‹à¦¨à§‹ à¦à¦•à¦Ÿà¦¿à¦¤à§‡ à¦…à¦¨à§à¦¤à¦°à§à¦­à§à¦•à§à¦¤ à¦¹à§Ÿà¥¤ à¦¬à¦¿à¦¶à§‡à¦· à¦•à¦°à§‡ à¦à¦•à¦‡ à¦¶à¦¬à§à¦¦à§‡à¦° Noun, Verb, Adjective à¦“ Adverb à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦° (Interchange of Parts of Speech) à¦œà¦¾à¦¨à¦¾ à¦¥à¦¾à¦•à¦²à§‡ Summary Writing à¦“ IELTS Paraphrasing à¦…à¦¤à§à¦¯à¦¨à§à¦¤ à¦¸à¦¹à¦œ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Nominalization",
+                                "definitionEn":  "Turning verbs or adjectives into nouns (e.g., \u0027decide\u0027 -\u003e \u0027decision\u0027) to create an objective academic tone.",
+                                "definitionBn":  "à¦•à§à¦°à¦¿à§Ÿà¦¾ à¦¬à¦¾ à¦¬à¦¿à¦¶à§‡à¦·à¦£à¦•à§‡ à¦¬à¦¿à¦¶à§‡à¦·à§à¦¯à§‡ à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦° à¦•à¦°à¦¾ (à¦¯à§‡à¦®à¦¨: \u0027investigate\u0027 à¦¥à§‡à¦•à§‡ \u0027investigation\u0027), à¦¯à¦¾ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦²à§‡à¦–à¦¾à¦° à¦—à¦¾à¦®à§à¦­à§€à¦°à§à¦¯ à¦¬à¦¾à§œà¦¾à§Ÿà¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Noun suffixes: -tion, -sion, -ment, -ness, -ity, -ance/-ence (e.g., significance, development)",
+                      "Adjective suffixes: -al, -ive, -ous, -ful, -ic, -able (e.g., significant, analytical)",
+                      "Adverb suffix: Adjective + -ly (e.g., significantly, analytically) â€” modifies verbs, adjectives, or whole clauses"
+                  ],
+        "rulesBn":  [
+                        "Article (a/an/the) à¦à¦¬à¦‚ Adjective-à¦à¦° à¦ªà¦°à§‡ à¦¸à¦¾à¦§à¦¾à¦°à¦£à¦¤ Noun à¦¬à¦¸à§‡ (à¦¯à§‡à¦®à¦¨: a significant improvement)à¥¤",
+                        "Noun-à¦à¦° à¦ªà§‚à¦°à§à¦¬à§‡ à¦¤à¦¾à¦•à§‡ à¦¬à¦¿à¦¶à§‡à¦·à¦¾à§Ÿà¦¿à¦¤ à¦•à¦°à¦¤à§‡ Adjective à¦¬à¦¸à§‡; à¦†à¦° Verb à¦¬à¦¾ Adjective-à¦•à§‡ à¦¬à¦¿à¦¶à§‡à¦·à¦¾à§Ÿà¦¿à¦¤ à¦•à¦°à¦¤à§‡ Adverb (-ly) à¦¬à¦¸à§‡à¥¤"
+                    ],
+        "examples":  [
+                         "Verb: The researchers analyzed the data carefully.",
+                         "Noun (Nominalization): A careful analysis of the data revealed a clear pattern.",
+                         "Adjective \u0026 Adverb: The analytically rigorous study produced statistically significant results."
+                     ],
+        "examplesBn":  [
+                           "Verb: à¦—à¦¬à§‡à¦·à¦•à¦°à¦¾ à¦¸à¦¤à¦°à§à¦•à¦¤à¦¾à¦° à¦¸à¦¾à¦¥à§‡ à¦¡à§‡à¦Ÿà¦¾ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦•à¦°à§‡à¦›à§‡à¦¨à¥¤",
+                           "Noun: à¦¡à§‡à¦Ÿà¦¾à¦° à¦à¦•à¦Ÿà¦¿ à¦¸à¦¤à¦°à§à¦• à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦à¦•à¦Ÿà¦¿ à¦¸à§à¦ªà¦·à§à¦Ÿ à¦ªà§à¦¯à¦¾à¦Ÿà¦¾à¦°à§à¦¨ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à§‡à¦›à§‡à¥¤",
+                           "Adjective \u0026 Adverb: à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£à¦¾à¦¤à§à¦®à¦•à¦­à¦¾à¦¬à§‡ à¦¨à¦¿à¦–à§à¦à¦¤ à¦—à¦¬à§‡à¦·à¦£à¦¾à¦Ÿà¦¿ à¦ªà¦°à¦¿à¦¸à¦‚à¦–à§à¦¯à¦¾à¦¨à¦—à¦¤à¦­à¦¾à¦¬à§‡ à¦¤à¦¾à§Žà¦ªà¦°à§à¦¯à¦ªà§‚à¦°à§à¦£ à¦«à¦²à¦¾à¦«à¦² à¦¦à¦¿à§Ÿà§‡à¦›à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027The economy grew rapid last year.\u0027 -\u003e Correct: \u0027The economy grew rapidly last year.\u0027 (Use an adverb to modify the verb \u0027grew\u0027)."
+                           ],
+        "examInstructionEn":  "Use nominalization in O Level Summary Writing and IELTS Academic Task 1 to condense clauses into concise noun phrases.",
+        "examInstructionBn":  "à¦¬à¦¾à¦•à§à¦¯ à¦¸à¦‚à¦•à§à¦·à§‡à¦ª à¦•à¦°à¦¤à§‡ (Summary Writing) à¦•à§à¦°à¦¿à§Ÿà¦¾à¦ªà¦¦à¦•à§‡ Noun Phrase-à¦ à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦° (Nominalization) à¦•à¦°à¦¾à¦° à¦•à§Œà¦¶à¦² à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "The rapid expansion of urban infrastructure necessitated environmental regulation.",
+        "modelAnswerGuidanceBn":  "\u0027Cities expanded rapidly\u0027 à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿à¦•à§‡ à¦¸à¦‚à¦•à§à¦·à§‡à¦ª à¦•à¦°à§‡ \u0027The rapid expansion of...\u0027 (Adjective + Noun) à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Choose the correct form: \u0027The new syllabus places strong ___ on critical reading.\u0027",
+                              "questionBn":  "à¦¸à¦ à¦¿à¦• à¦¶à¦¬à§à¦¦à¦°à§‚à¦ªà¦Ÿà¦¿ à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨ à¦•à¦°à§à¦¨: \u0027à¦¨à¦¤à§à¦¨ à¦¸à¦¿à¦²à§‡à¦¬à¦¾à¦¸à§‡ à¦•à§à¦°à¦¿à¦Ÿà¦¿à¦•à§à¦¯à¦¾à¦² à¦°à¦¿à¦¡à¦¿à¦‚à§Ÿà§‡à¦° à¦“à¦ªà¦° à¦œà§‹à¦°à¦¾à¦²à§‹ ___ à¦¦à§‡à¦“à§Ÿà¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤\u0027",
+                              "options":  [
+                                              "emphasize",
+                                              "emphatic",
+                                              "emphasis",
+                                              "emphatically"
+                                          ],
+                              "correctIndex":  2,
+                              "explanation":  "After the adjective \u0027strong\u0027, a noun (\u0027emphasis\u0027) is required as the object of \u0027places\u0027.",
+                              "explanationBn":  "Adjective \u0027strong\u0027-à¦à¦° à¦ªà¦°à§‡ à¦à¦¬à¦‚ \u0027places\u0027 à¦•à§à¦°à¦¿à§Ÿà¦¾à¦° Object à¦¹à¦¿à¦¸à§‡à¦¬à§‡ Noun (\u0027emphasis\u0027) à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g14",
+        "title":  "Articles \u0026 Determiners (A, An, The \u0026 Zero Article)",
+        "titleBn":  "Articles à¦“ Determiners (A, An, The à¦à¦¬à¦‚ Zero Article-à¦à¦° à¦¨à¦¿à§Ÿà¦®)",
+        "category":  "Core Grammar",
+        "level":  "A2",
+        "academicTrack":  "School \u0026 O Level",
+        "objectives":  [
+                           "Apply phonetic rules for \u0027a\u0027 vs. \u0027an\u0027 (vowel sound vs. consonant sound).",
+                           "Use \u0027the\u0027 for specific/unique referents and omit articles (Zero Article) for plural/uncountable generalizations."
+                       ],
+        "explanation":  "\u0027A\u0027 precedes consonant sounds (a university /juË/, a European treaty) while \u0027an\u0027 precedes vowel sounds (an hour, an M.A. degree). \u0027The\u0027 marks specific or previously mentioned nouns, superlatives, and unique entities. Abstract and plural nouns used in a general sense take Zero Article.",
+        "explanationBn":  "\u0027A\u0027 à¦¬à¦¾ \u0027An\u0027 à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨ à¦¨à¦¿à¦°à§à¦­à¦° à¦•à¦°à§‡ à¦¶à¦¬à§à¦¦à§‡à¦° à¦ªà§à¦°à¦¥à¦® à¦…à¦•à§à¦·à¦°à§‡à¦° à¦‰à¦šà§à¦šà¦¾à¦°à¦£à§‡à¦° (Sound) à¦“à¦ªà¦°, à¦¬à¦¾à¦¨à¦¾à¦¨à§‡à¦° à¦“à¦ªà¦° à¦¨à§Ÿà¥¤ à¦¯à§‡à¦®à¦¨â€”\u0027University\u0027-à¦à¦° à¦‰à¦šà§à¦šà¦¾à¦°à¦£ \u0027à¦‡à¦‰\u0027 (/juË/) à¦¹à¦“à§Ÿà¦¾à§Ÿ à¦à¦° à¦ªà§‚à¦°à§à¦¬à§‡ \u0027a\u0027 à¦¬à¦¸à§‡, à¦†à¦° \u0027Hour\u0027 à¦¬à¦¾ \u0027Honest\u0027-à¦ \u0027h\u0027 à¦…à¦¨à§à¦šà§à¦šà¦¾à¦°à¦¿à¦¤ à¦¥à§‡à¦•à§‡ à¦¸à§à¦¬à¦°à¦§à§à¦¬à¦¨à¦¿ à¦†à¦¸à¦¾à§Ÿ \u0027an\u0027 à¦¬à¦¸à§‡à¥¤ à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦…à¦°à§à¦¥à§‡ à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦¬à¦¾ Uncountable Noun-à¦à¦° à¦†à¦—à§‡ à¦•à§‹à¦¨à§‹ Article à¦¬à¦¸à§‡ à¦¨à¦¾ (Zero Article)à¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Zero Article (Ã˜)",
+                                "definitionEn":  "The deliberate absence of an article before plural or uncountable nouns when making general statements.",
+                                "definitionBn":  "à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦¬à¦¾ à¦¬à§à¦¯à¦¾à¦ªà¦• à¦…à¦°à§à¦¥à§‡ à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦•à¦¿à¦‚à¦¬à¦¾ à¦…à¦—à¦£à¦¨à¦¯à§‹à¦—à§à¦¯ à¦¬à¦¿à¦¶à§‡à¦·à§à¦¯à§‡à¦° (à¦¯à§‡à¦®à¦¨: Education, Information) à¦ªà§‚à¦°à§à¦¬à§‡ à¦•à§‹à¦¨à§‹ à¦†à¦°à§à¦Ÿà¦¿à¦•à§‡à¦² à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦¨à¦¾ à¦•à¦°à¦¾à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Use \u0027a\u0027 before consonant sounds: a university, a one-taka note, a unique opportunity.",
+                      "Use \u0027an\u0027 before vowel sounds: an honest scholar, an hour, an NGO, an LLB student.",
+                      "Use \u0027the\u0027 when post-modified by \u0027of\u0027 (e.g., \u0027the development of technology\u0027) vs. Zero Article in general (\u0027Technology is evolving\u0027)."
+                  ],
+        "rulesBn":  [
+                        "à¦¶à¦¬à§à¦¦à§‡à¦° à¦¶à§à¦°à§à¦¤à§‡ \u0027à¦‡à¦‰\u0027 (U/Eu) à¦¬à¦¾ \u0027à¦“à§Ÿà¦¾\u0027 (One) à¦‰à¦šà§à¦šà¦¾à¦°à¦¿à¦¤ à¦¹à¦²à§‡ \u0027a\u0027 à¦¬à¦¸à§‡ (à¦¯à§‡à¦®à¦¨: a university, a useful book)à¥¤",
+                        "à¦¸à¦‚à¦•à§à¦·à¦¿à¦ªà§à¦¤ à¦¶à¦¬à§à¦¦à§‡à¦° (Abbreviation) à¦ªà§à¦°à¦¥à¦® à¦…à¦•à§à¦·à¦° à¦‰à¦šà§à¦šà¦¾à¦°à¦£ à¦•à¦°à¦¤à§‡ à¦¸à§à¦¬à¦°à¦§à§à¦¬à¦¨à¦¿ à¦à¦²à§‡ \u0027an\u0027 à¦¬à¦¸à§‡ (à¦¯à§‡à¦®à¦¨: an M.A., an F.R.C.S.)à¥¤",
+                        "Uncountable Noun-à¦à¦° à¦ªà¦°à§‡ \u0027of + Noun\u0027 à¦¥à¦¾à¦•à¦²à§‡ à¦¶à§à¦°à§à¦¤à§‡ \u0027the\u0027 à¦¬à¦¸à§‡ (à¦¯à§‡à¦®à¦¨: The education of children), à¦•à¦¿à¦¨à§à¦¤à§ à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦…à¦°à§à¦¥à§‡ à¦¬à¦¸à§‡ à¦¨à¦¾ (Education is vital)à¥¤"
+                    ],
+        "examples":  [
+                         "She earned an M.A. in English Literature from a prestigious university.",
+                         "Information is essential for decision-making, whereas the information in this report is outdated."
+                     ],
+        "examplesBn":  [
+                           "à¦¤à¦¿à¦¨à¦¿ à¦à¦•à¦Ÿà¦¿ à¦¸à§à¦¬à¦¨à¦¾à¦®à¦§à¦¨à§à¦¯ à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ à¦¥à§‡à¦•à§‡ à¦‡à¦‚à¦°à§‡à¦œà¦¿ à¦¸à¦¾à¦¹à¦¿à¦¤à§à¦¯à§‡ à¦à¦®.à¦. à¦¡à¦¿à¦—à§à¦°à¦¿ à¦…à¦°à§à¦œà¦¨ à¦•à¦°à§‡à¦›à§‡à¦¨à¥¤",
+                           "à¦¸à¦¿à¦¦à§à¦§à¦¾à¦¨à§à¦¤ à¦—à§à¦°à¦¹à¦£à§‡à¦° à¦œà¦¨à§à¦¯ à¦¤à¦¥à§à¦¯ à¦…à¦ªà¦°à¦¿à¦¹à¦¾à¦°à§à¦¯, à¦•à¦¿à¦¨à§à¦¤à§ à¦à¦‡ à¦ªà§à¦°à¦¤à¦¿à¦¬à§‡à¦¦à¦¨à§‡à¦° à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¤à¦¥à§à¦¯à¦—à§à¦²à§‹ à¦¸à§‡à¦•à§‡à¦²à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027The higher education should be accessible to all.\u0027 -\u003e Correct: \u0027Higher education should be accessible to all.\u0027"
+                           ],
+        "examInstructionEn":  "Check article accuracy during proofreadingâ€”unnecessary \u0027the\u0027 before general abstract nouns is one of the most frequent errors in O/A Level and IELTS essays.",
+        "examInstructionBn":  "à¦à¦¸à§‡ à¦²à§‡à¦–à¦¾à¦° à¦ªà¦° à¦ªà§à¦°à§à¦«à¦°à¦¿à¦¡à¦¿à¦‚à§Ÿà§‡à¦° à¦¸à¦®à§Ÿ à¦²à¦•à§à¦·à§à¦¯ à¦°à¦¾à¦–à§à¦¨ à¦¯à§‡à¦¨ à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦¬à¦¿à¦®à§‚à¦°à§à¦¤ à¦¬à¦¿à¦¶à§‡à¦·à§à¦¯à§‡à¦° (à¦¯à§‡à¦®à¦¨: Society, Nature, Education) à¦†à¦—à§‡ à¦…à¦ªà§à¦°à§Ÿà§‹à¦œà¦¨à§€à§Ÿ \u0027the\u0027 à¦¨à¦¾ à¦¬à¦¸à§‡à¥¤",
+        "modelAnswerEn":  "Access to clean water is a fundamental human right across the globe.",
+        "modelAnswerGuidanceBn":  "à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦…à¦°à§à¦¥à§‡ \u0027Access\u0027 à¦à¦¬à¦‚ \u0027clean water\u0027-à¦à¦° à¦†à¦—à§‡ Zero Article, à¦à¦•à¦¬à¦šà¦¨ à¦—à¦£à¦¨à¦¯à§‹à¦—à§à¦¯ à¦«à§à¦°à§‡à¦œ \u0027a fundamental human right\u0027-à¦ \u0027a\u0027, à¦à¦¬à¦‚ à¦…à¦¦à§à¦¬à¦¿à¦¤à§€à§Ÿ \u0027the globe\u0027-à¦ \u0027the\u0027 à¦¬à¦¸à§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Select the correct article pair: \u0027Dr. Sen is ___ honorable professor at ___ European institute.\u0027",
+                              "questionBn":  "à¦¸à¦ à¦¿à¦• à¦†à¦°à§à¦Ÿà¦¿à¦•à§‡à¦² à¦œà§‹à§œà¦¾à¦Ÿà¦¿ à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨ à¦•à¦°à§à¦¨: \u0027à¦¡. à¦¸à§‡à¦¨ à¦à¦•à¦Ÿà¦¿ à¦‡à¦‰à¦°à§‹à¦ªà§€à§Ÿ à¦ªà§à¦°à¦¤à¦¿à¦·à§à¦ à¦¾à¦¨à§‡à¦° à¦à¦•à¦œà¦¨ à¦¸à¦®à§à¦®à¦¾à¦¨à¦¿à¦¤ à¦…à¦§à§à¦¯à¦¾à¦ªà¦•à¥¤\u0027",
+                              "options":  [
+                                              "a / an",
+                                              "an / a",
+                                              "the / an",
+                                              "an / the"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "\u0027Honorable\u0027 begins with a silent \u0027h\u0027 (vowel sound -\u003e \u0027an\u0027), while \u0027European\u0027 begins with a /j/ consonant sound (\u0027a\u0027).",
+                              "explanationBn":  "\u0027Honorable\u0027-à¦ \u0027h\u0027 à¦‰à¦šà§à¦šà¦¾à¦°à¦¿à¦¤ à¦¨à¦¾ à¦¹à§Ÿà§‡ à¦¸à§à¦¬à¦°à¦§à§à¦¬à¦¨à¦¿ à¦†à¦¸à¦¾à§Ÿ \u0027an\u0027 à¦à¦¬à¦‚ \u0027European\u0027-à¦à¦° à¦‰à¦šà§à¦šà¦¾à¦°à¦£ \u0027à¦‡à¦‰\u0027 à¦¹à¦“à§Ÿà¦¾à§Ÿ \u0027a\u0027 à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g15",
+        "title":  "Prepositions \u0026 Academic Collocations",
+        "titleBn":  "Prepositions à¦à¦¬à¦‚ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• Appropriate Prepositions",
+        "category":  "Core Grammar",
+        "level":  "B1",
+        "academicTrack":  "School \u0026 O Level",
+        "objectives":  [
+                           "Use spatial and temporal prepositions (in, on, at, by, since, for) accurately.",
+                           "Master high-frequency dependent prepositions in academic writing."
+                       ],
+        "explanation":  "Prepositions link nouns and gerunds (-ing forms) to other elements in a sentence. Beyond time and place (at 5 PM, on Monday, in November), advanced English relies on fixed dependent prepositions (e.g., \u0027contribute to\u0027, \u0027adept at\u0027, \u0027comply with\u0027, \u0027detrimental to\u0027).",
+        "explanationBn":  "Preposition à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¬à¦¿à¦¶à§‡à¦·à§à¦¯ à¦¬à¦¾ à¦¸à¦°à§à¦¬à¦¨à¦¾à¦®à§‡à¦° à¦¸à¦¾à¦¥à§‡ à¦…à¦¨à§à¦¯à¦¾à¦¨à§à¦¯ à¦¶à¦¬à§à¦¦à§‡à¦° à¦¸à¦®à§à¦ªà¦°à§à¦• à¦¸à§à¦¥à¦¾à¦ªà¦¨ à¦•à¦°à§‡à¥¤ à¦¸à¦®à§Ÿ à¦“ à¦¸à§à¦¥à¦¾à¦¨à§‡à¦° à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦¨à¦¿à§Ÿà¦®à§‡à¦° à¦ªà¦¾à¦¶à¦¾à¦ªà¦¾à¦¶à¦¿ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦“ à¦­à¦°à§à¦¤à¦¿ à¦ªà¦°à§€à¦•à§à¦·à¦¾à§Ÿ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¶à¦¬à§à¦¦à§‡à¦° à¦¸à¦¾à¦¥à§‡ à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ Preposition (Appropriate Prepositions) à¦à¦¬à¦‚ Preposition + Verb-ing à¦à¦° à¦¨à¦¿à§Ÿà¦® à¦…à¦¤à§à¦¯à¦¨à§à¦¤ à¦—à§à¦°à§à¦¤à§à¦¬à¦ªà§‚à¦°à§à¦£à¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Prepositional Object (Gerund)",
+                                "definitionEn":  "Any verb immediately following a preposition (including \u0027to\u0027 in phrases like \u0027look forward to\u0027, \u0027contribute to\u0027) must take the -ing form.",
+                                "definitionBn":  "à¦¯à§‡à¦•à§‹à¦¨à§‹ Preposition-à¦à¦° à¦ªà¦°à§‡ à¦¸à¦°à¦¾à¦¸à¦°à¦¿ Verb à¦†à¦¸à¦²à§‡ à¦¤à¦¾à¦° à¦¸à¦¾à¦¥à§‡ ing à¦¯à§à¦•à§à¦¤ à¦¹à§Ÿ (à¦à¦®à¦¨à¦•à¦¿ \u0027look forward to\u0027, \u0027with a view to\u0027, \u0027contribute to\u0027-à¦à¦° à¦ªà¦°à§‡à¦“ Verb+ing à¦¬à¦¸à§‡)à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Time hierarchy: AT + exact clock time (at noon); ON + specific days/dates (on 5th November); IN + months/years/centuries (in 2026).",
+                      "Key Academic Collocations: detrimental to, conducive to, comply with, abstain from, rely on, consist of, equivalent to.",
+                      "Phrases ending in preposition \u0027to\u0027 + Verb-ing: committed to improving, contribute to reducing, accustomed to reading."
+                  ],
+        "rulesBn":  [
+                        "à¦¸à¦®à§Ÿà§‡à¦° à¦•à§à¦·à§‡à¦¤à§à¦°à§‡: à¦˜à§œà¦¿à¦° à¦¨à¦¿à¦°à§à¦¦à¦¿à¦·à§à¦Ÿ à¦¸à¦®à§Ÿà§‡ AT, à¦¬à¦¾à¦° à¦¬à¦¾ à¦¤à¦¾à¦°à¦¿à¦–à§‡ ON, à¦à¦¬à¦‚ à¦®à¦¾à¦¸/à¦¬à¦›à¦°/à¦¶à¦¤à¦¾à¦¬à§à¦¦à§€à¦¤à§‡ IN à¦¬à¦¸à§‡à¥¤",
+                        "à¦—à§à¦°à§à¦¤à§à¦¬à¦ªà§‚à¦°à§à¦£ Appropriate Prepositions: detrimental to (à¦•à§à¦·à¦¤à¦¿à¦•à¦°), conducive to (à¦…à¦¨à§à¦•à§‚à¦²), abstain from (à¦¬à¦¿à¦°à¦¤ à¦¥à¦¾à¦•à¦¾), comply with (à¦®à§‡à¦¨à§‡ à¦šà¦²à¦¾)à¥¤",
+                        "\u0027committed to\u0027, \u0027dedicated to\u0027, \u0027look forward to\u0027, \u0027with a view to\u0027â€”à¦à¦—à§à¦²à§‹à¦° à¦ªà¦°à§‡ à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¾à¦¥à§‡ à¦¸à¦°à§à¦¬à¦¦à¦¾ ing à¦¯à§à¦•à§à¦¤ à¦¹à§Ÿà¥¤"
+                    ],
+        "examples":  [
+                         "Excessive screen time is detrimental to cognitive concentration.",
+                         "A peaceful classroom environment is conducive to effective learning.",
+                         "The scholarship committee is committed to supporting underprivileged students."
+                     ],
+        "examplesBn":  [
+                           "à¦…à¦¤à¦¿à¦°à¦¿à¦•à§à¦¤ à¦¸à§à¦•à§à¦°à¦¿à¦¨ à¦Ÿà¦¾à¦‡à¦® à¦®à¦¾à¦¨à¦¸à¦¿à¦• à¦®à¦¨à§‹à¦¯à§‹à¦—à§‡à¦° à¦œà¦¨à§à¦¯ à¦•à§à¦·à¦¤à¦¿à¦•à¦° (detrimental to)à¥¤",
+                           "à¦¶à¦¾à¦¨à§à¦¤à¦¿à¦ªà§‚à¦°à§à¦£ à¦¶à§à¦°à§‡à¦£à¦¿à¦•à¦•à§à¦·à§‡à¦° à¦ªà¦°à¦¿à¦¬à§‡à¦¶ à¦•à¦¾à¦°à§à¦¯à¦•à¦° à¦¶à¦¿à¦•à§à¦·à¦¾à¦° à¦…à¦¨à§à¦•à§‚à¦² (conducive to)à¥¤",
+                           "à¦¬à§ƒà¦¤à§à¦¤à¦¿ à¦•à¦®à¦¿à¦Ÿà¦¿ à¦¸à§à¦¬à¦¿à¦§à¦¾à¦¬à¦žà§à¦šà¦¿à¦¤ à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦¦à§‡à¦° à¦¸à¦¹à¦¾à§Ÿà¦¤à¦¾ à¦•à¦°à¦¤à§‡ à¦ªà§à¦°à¦¤à¦¿à¦¶à§à¦°à§à¦¤à¦¿à¦¬à¦¦à§à¦§ (committed to supporting)à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027We look forward to hear from you.\u0027 -\u003e Correct: \u0027We look forward to hearing from you.\u0027",
+                               "Incorrect: \u0027They discussed about the syllabus.\u0027 -\u003e Correct: \u0027They discussed the syllabus.\u0027 (\u0027Discuss\u0027, \u0027emphasize\u0027, \u0027enter\u0027 into a room, \u0027comprise\u0027 in active voice do not take prepositions)."
+                           ],
+        "examInstructionEn":  "Avoid adding redundant prepositions after transitive verbs like \u0027discuss\u0027, \u0027emphasize\u0027, \u0027investigate\u0027, and \u0027accompany\u0027.",
+        "examInstructionBn":  "\u0027discuss\u0027 (à¦†à¦²à§‹à¦šà¦¨à¦¾ à¦•à¦°à¦¾), \u0027emphasize\u0027 (à¦œà§‹à¦° à¦¦à§‡à¦“à§Ÿà¦¾), \u0027investigate\u0027 (à¦¤à¦¦à¦¨à§à¦¤ à¦•à¦°à¦¾)â€”à¦à¦‡ Transitive Verb-à¦—à§à¦²à§‹à¦° à¦ªà¦°à§‡ à¦•à¦–à¦¨à§‹à¦‡ \u0027about\u0027 à¦¬à¦¾ \u0027on\u0027 à¦¬à¦¸à¦¾à¦¬à§‡à¦¨ à¦¨à¦¾à¥¤",
+        "modelAnswerEn":  "Regular reading contributes significantly to expanding a candidate\u0027s lexical repertoire.",
+        "modelAnswerGuidanceBn":  "à¦à¦–à¦¾à¦¨à§‡ \u0027contributes to\u0027-à¦à¦° à¦ªà¦°à§‡ \u0027expanding\u0027 (Gerund / Verb-ing) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "The new municipal regulations are aimed at ___ industrial pollution.",
+                              "questionBn":  "à¦¨à¦¤à§à¦¨ à¦ªà§Œà¦° à¦¬à¦¿à¦§à¦¿à¦®à¦¾à¦²à¦¾ à¦¶à¦¿à¦²à§à¦ª à¦¦à§‚à¦·à¦£ ___ à¦²à¦•à§à¦·à§à¦¯à§‡ à¦ªà§à¦°à¦£à§€à¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+                              "options":  [
+                                              "curb",
+                                              "to curb",
+                                              "curbing",
+                                              "curbed"
+                                          ],
+                              "correctIndex":  2,
+                              "explanation":  "After the preposition \u0027at\u0027, the verb must be in the gerund (-ing) form: \u0027curbing\u0027.",
+                              "explanationBn":  "Preposition \u0027at\u0027-à¦à¦° à¦ªà¦°à§‡ à¦•à§à¦°à¦¿à§Ÿà¦¾à¦° à¦¸à¦¾à¦¥à§‡ ing à¦¯à§à¦•à§à¦¤ à¦¹à§Ÿà§‡ \u0027curbing\u0027 à¦¹à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g16",
+        "title":  "Voice Change (Active \u0026 Passive Voice in Academic Writing)",
+        "titleBn":  "Voice Change (Active à¦¥à§‡à¦•à§‡ Passive à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦° à¦“ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦°)",
+        "category":  "Core Grammar",
+        "level":  "B2",
+        "academicTrack":  "School \u0026 O Level",
+        "objectives":  [
+                           "Convert sentences accurately between Active and Passive voice across tenses and modals.",
+                           "Use the Passive voice strategically in scientific processes and formal reports."
+                       ],
+        "explanation":  "In Active voice, the subject performs the action; in Passive voice, the recipient of the action becomes the grammatical subject (\u0027be + Past Participle V3\u0027). Academic and scientific writing uses the passive when the action or process is more important than the actor.",
+        "explanationBn":  "Active Voice-à¦ à¦•à¦°à§à¦¤à¦¾ à¦¨à¦¿à¦œà§‡ à¦•à¦¾à¦œ à¦•à¦°à§‡, à¦†à¦° Passive Voice-à¦ à¦•à¦°à§à¦®à§‡à¦° (Object) à¦“à¦ªà¦° à¦œà§‹à¦° à¦¦à§‡à¦“à§Ÿà¦¾ à¦¹à§Ÿà¥¤ à¦¬à§ˆà¦œà§à¦žà¦¾à¦¨à¦¿à¦• à¦ªà§à¦°à¦•à§à¦°à¦¿à§Ÿà¦¾ (IELTS Task 1 Process), à¦…à¦«à¦¿à¦¸à¦¿à§Ÿà¦¾à¦² à¦°à¦¿à¦ªà§‹à¦°à§à¦Ÿ à¦à¦¬à¦‚ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦²à§‡à¦–à¦¾à§Ÿ à¦¯à¦–à¦¨ \u0027à¦•à§‡ à¦•à¦°à§‡à¦›à§‡\u0027 à¦¤à¦¾à¦° à¦šà§‡à§Ÿà§‡ \u0027à¦•à§€ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡\u0027 à¦¬à§‡à¦¶à¦¿ à¦—à§à¦°à§à¦¤à§à¦¬à¦ªà§‚à¦°à§à¦£, à¦¤à¦–à¦¨ Passive Voice à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Agentless Passive",
+                                "definitionEn":  "A passive construction that omits \u0027by + agent\u0027 because the performer is unknown, obvious, or irrelevant.",
+                                "definitionBn":  "à¦¯à§‡ Passive à¦¬à¦¾à¦•à§à¦¯à§‡ \u0027by + à¦•à¦°à§à¦¤à¦¾\u0027 à¦‰à¦¹à§à¦¯ à¦¥à¦¾à¦•à§‡ à¦•à¦¾à¦°à¦£ à¦•à¦¾à¦œà¦Ÿà¦¿ à¦•à§‡ à¦•à¦°à§‡à¦›à§‡ à¦¤à¦¾ à¦¸à¦¬à¦¾à¦° à¦œà¦¾à¦¨à¦¾ à¦…à¦¥à¦¬à¦¾ à¦…à¦ªà§à¦°à¦¾à¦¸à¦™à§à¦—à¦¿à¦• (à¦¯à§‡à¦®à¦¨: \u0027Samples were collected at dawn\u0027)à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Present/Past Simple Passive: am/is/are/was/were + V3",
+                      "Continuous Passive: am/is/are/was/were + being + V3",
+                      "Perfect Passive: have/has/had + been + V3",
+                      "Modal Passive: can/must/should/will/may + be + V3"
+                  ],
+        "rulesBn":  [
+                        "à¦®à§‚à¦² à¦¸à§‚à¦¤à§à¦°: Object-à¦Ÿà¦¿ Subject à¦¹à§Ÿ + Tense à¦“ Person à¦…à¦¨à§à¦¯à¦¾à§Ÿà§€ à¦¸à¦¾à¦¹à¦¾à¦¯à§à¦¯à¦•à¦¾à¦°à§€ \u0027be\u0027 à¦­à¦¾à¦°à§à¦¬ + à¦®à§‚à¦² à¦­à¦¾à¦°à§à¦¬à§‡à¦° à§©à§Ÿ à¦°à§‚à¦ª (V3) + (à¦ªà§à¦°à§Ÿà§‹à¦œà¦¨à§‡ by/to/with + Subject-à¦à¦° Objective à¦°à§‚à¦ª)à¥¤",
+                        "\u0027Know\u0027 à¦à¦° à¦ªà¦°à§‡ by à¦¨à¦¾ à¦¬à¦¸à§‡ \u0027to\u0027 à¦¬à¦¸à§‡ (known to me); \u0027Satisfy/Pleased\u0027 à¦à¦° à¦ªà¦°à§‡ \u0027with\u0027 à¦¬à¦¸à§‡à¥¤"
+                    ],
+        "examples":  [
+                         "Active: The examination board assesses candidates on both reading and writing skills.",
+                         "Passive: Candidates are assessed on both reading and writing skills.",
+                         "Modal Passive: Strictly confidential records must be stored in encrypted databases."
+                     ],
+        "examplesBn":  [
+                           "Active: à¦ªà¦°à§€à¦•à§à¦·à¦¾ à¦¬à§‹à¦°à§à¦¡ à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦¦à§‡à¦° à¦°à¦¿à¦¡à¦¿à¦‚ à¦à¦¬à¦‚ à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚ à¦‰à¦­à§Ÿ à¦¦à¦•à§à¦·à¦¤à¦¾à¦° à¦®à§‚à¦²à§à¦¯à¦¾à§Ÿà¦¨ à¦•à¦°à§‡à¥¤",
+                           "Passive: à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦¦à§‡à¦° à¦°à¦¿à¦¡à¦¿à¦‚ à¦à¦¬à¦‚ à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚ à¦‰à¦­à§Ÿ à¦¦à¦•à§à¦·à¦¤à¦¾à¦° à¦®à§‚à¦²à§à¦¯à¦¾à§Ÿà¦¨ à¦•à¦°à¦¾ à¦¹à§Ÿà¥¤",
+                           "Modal Passive: à¦•à¦ à§‹à¦°à¦­à¦¾à¦¬à§‡ à¦—à§‹à¦ªà¦¨à§€à§Ÿ à¦¨à¦¥à¦¿à¦ªà¦¤à§à¦° à¦…à¦¬à¦¶à§à¦¯à¦‡ à¦à¦¨à¦•à§à¦°à¦¿à¦ªà§à¦Ÿà§‡à¦¡ à¦¡à§‡à¦Ÿà¦¾à¦¬à§‡à¦¸à§‡ à¦¸à¦‚à¦°à¦•à§à¦·à¦£ à¦•à¦°à¦¤à§‡ à¦¹à¦¬à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027The experiment was conduct by the team.\u0027 -\u003e Correct: \u0027The experiment was conducted by the team.\u0027"
+                           ],
+        "examInstructionEn":  "Balance Active and Passive voice: use Active voice for strong thesis arguments (\u0027This essay argues that...\u0027) and Passive voice for objective methodology (\u0027Data were analyzed...\u0027).",
+        "examInstructionBn":  "à¦¯à§à¦•à§à¦¤à¦¿à¦®à§‚à¦²à¦• à¦²à§‡à¦–à¦¾à§Ÿ à¦¶à¦•à§à¦¤à¦¿à¦¶à¦¾à¦²à§€ à¦¬à¦•à§à¦¤à¦¬à§à¦¯ à¦¦à¦¿à¦¤à§‡ Active Voice à¦à¦¬à¦‚ à¦¬à§ˆà¦œà§à¦žà¦¾à¦¨à¦¿à¦• à¦ªà¦¦à§à¦§à¦¤à¦¿ à¦¬à¦¾ à¦ªà§à¦°à¦•à§à¦°à¦¿à§Ÿà¦¾ à¦¬à¦°à§à¦£à¦¨à¦¾à§Ÿ Passive Voice à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Once the raw cacao beans have been harvested, they are fermented and dried under direct sunlight.",
+        "modelAnswerGuidanceBn":  "\u0027have been harvested\u0027 (Present Perfect Passive) à¦à¦¬à¦‚ \u0027are fermented and dried\u0027 (Present Simple Passive) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§‡ à¦ªà§à¦°à§‹ à¦ªà§à¦°à¦•à§à¦°à¦¿à§Ÿà¦¾à¦Ÿà¦¿ à¦¨à§ˆà¦°à§à¦¬à§à¦¯à¦•à§à¦¤à¦¿à¦•à¦­à¦¾à¦¬à§‡ à¦¬à¦°à§à¦£à¦¨à¦¾ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Choose the correct passive form: \u0027The panel is reviewing the scholarship applications.\u0027",
+                              "questionBn":  "à¦¸à¦ à¦¿à¦• Passive à¦°à§‚à¦ªà¦Ÿà¦¿ à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨ à¦•à¦°à§à¦¨: \u0027The panel is reviewing the scholarship applications.\u0027",
+                              "options":  [
+                                              "The scholarship applications are reviewed by the panel.",
+                                              "The scholarship applications are being reviewed by the panel.",
+                                              "The scholarship applications have been reviewed by the panel.",
+                                              "The scholarship applications is being reviewed by the panel."
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "Present Continuous Active (\u0027is reviewing\u0027) becomes \u0027are being reviewed\u0027 with plural subject \u0027applications\u0027.",
+                              "explanationBn":  "Present Continuous Tense à¦à¦¬à¦‚ à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ (\u0027applications\u0027) à¦¹à¦“à§Ÿà¦¾à§Ÿ \u0027are being reviewed\u0027 à¦¸à¦ à¦¿à¦•à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g17",
+        "title":  "Narration / Reported Speech \u0026 Academic Citation",
+        "titleBn":  "Narration (Direct à¦¥à§‡à¦•à§‡ Indirect Speech à¦“ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦‰à¦¦à§à¦§à§ƒà¦¤à¦¿)",
+        "category":  "Core Grammar",
+        "level":  "B2",
+        "academicTrack":  "School \u0026 O Level",
+        "objectives":  [
+                           "Apply tense backshifting, pronoun adjustments, and time/place adverbial changes in Indirect Speech.",
+                           "Use academic reporting verbs (contend, assert, acknowledge, question) for text analysis."
+                       ],
+        "explanation":  "Reported speech conveys someone\u0027s words without quoting them verbatim. When the reporting verb is in the past (\u0027said\u0027, \u0027stated\u0027), the reported clause typically shifts one step back in tense, and time markers shift (now -\u003e then, today -\u003e that day, tomorrow -\u003e the following day).",
+        "explanationBn":  "à¦¬à¦•à§à¦¤à¦¾à¦° à¦•à¦¥à¦¾ à¦¹à§à¦¬à¦¹à§ à¦‰à¦¦à§à¦§à§ƒà¦¤ à¦¨à¦¾ à¦•à¦°à§‡ à¦¨à¦¿à¦œà§‡à¦° à¦­à¦¾à¦·à¦¾à§Ÿ à¦ªà¦°à§‹à¦•à§à¦·à¦­à¦¾à¦¬à§‡ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦¾à¦•à§‡ Indirect Narration à¦¬à¦²à§‡à¥¤ Reporting Verb à¦…à¦¤à§€à¦¤ à¦•à¦¾à¦²à§‡ (\u0027said\u0027) à¦¥à¦¾à¦•à¦²à§‡ à¦­à§‡à¦¤à¦°à§‡à¦° à¦¬à¦¾à¦•à§à¦¯à§‡à¦° Tense à¦à¦• à¦§à¦¾à¦ª à¦…à¦¤à§€à¦¤à§‡ à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¿à¦¤ à¦¹à§Ÿ (Backshift) à¦à¦¬à¦‚ à¦¨à§ˆà¦•à¦Ÿà§à¦¯à¦¸à§‚à¦šà¦• à¦¶à¦¬à§à¦¦à¦—à§à¦²à§‹ à¦¦à§‚à¦°à¦¤à§à¦¬à¦¸à§‚à¦šà¦• à¦¶à¦¬à§à¦¦à§‡ à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦°à¦¿à¦¤ à¦¹à§Ÿà¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Tense Backshift",
+                                "definitionEn":  "Shifting Present -\u003e Past, and Past Simple -\u003e Past Perfect when converting direct speech to indirect speech after a past reporting verb.",
+                                "definitionBn":  "Reporting Verb à¦…à¦¤à§€à¦¤ à¦•à¦¾à¦²à§‡ à¦¥à¦¾à¦•à¦²à§‡ Direct à¦¥à§‡à¦•à§‡ Indirect à¦•à¦°à¦¾à¦° à¦¸à¦®à§Ÿ Present à¦¥à§‡à¦•à§‡ Past à¦à¦¬à¦‚ Past Simple à¦¥à§‡à¦•à§‡ Past Perfect-à¦ à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦° à¦¹à¦“à§Ÿà¦¾à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Statements: said/told + that + Subject + backshifted verb.",
+                      "Yes/No Questions: asked/inquired + if/whether + Subject + verb (statement word order, no question mark).",
+                      "Wh- Questions: asked + Wh-word + Subject + verb (e.g., asked where he lived, NOT where did he live).",
+                      "Imperatives: advised/instructed/urged + Object + to / not to + Base Verb."
+                  ],
+        "rulesBn":  [
+                        "à¦ªà§à¦°à¦¶à§à¦¨à¦¬à§‹à¦§à¦• à¦¬à¦¾à¦•à§à¦¯à§‡ Indirect à¦•à¦°à¦¾à¦° à¦¸à¦®à§Ÿ à¦¸à¦¾à¦¹à¦¾à¦¯à§à¦¯à¦•à¦¾à¦°à§€ à¦­à¦¾à¦°à§à¦¬à¦Ÿà¦¿ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿà§‡à¦° à¦ªà¦°à§‡ à¦¬à¦¸à§‡ à¦à¦¬à¦‚ à¦¬à¦¾à¦•à§à¦¯à¦Ÿà¦¿ Assertive à¦¹à§Ÿà§‡ à¦¯à¦¾à§Ÿ (à¦¯à§‡à¦®à¦¨: He asked where I was going)à¥¤",
+                        "à¦†à¦¦à§‡à¦¶/à¦‰à¦ªà¦¦à§‡à¦¶ à¦¬à§‹à¦à¦¾à¦²à§‡ advised/ordered/requested + object + to + V1 (à¦¨à¦¿à¦·à§‡à¦§ à¦¬à§‹à¦à¦¾à¦²à§‡ not to + V1 à¦¬à¦¾ forbade) à¦¬à¦¸à§‡à¥¤"
+                    ],
+        "examples":  [
+                         "Direct: The mentor said to me, \u0027Why did you skip the mock test yesterday?\u0027",
+                         "Indirect: The mentor asked me why I had skipped the mock test the previous day.",
+                         "Academic Reporting: The author contends that technological innovation must be balanced with ethical oversight."
+                     ],
+        "examplesBn":  [
+                           "Direct: à¦®à§‡à¦¨à§à¦Ÿà¦° à¦†à¦®à¦¾à¦•à§‡ à¦¬à¦²à¦²à§‡à¦¨, \u0027à¦¤à§à¦®à¦¿ à¦—à¦¤à¦•à¦¾à¦² à¦®à¦• à¦Ÿà§‡à¦¸à§à¦Ÿà¦Ÿà¦¿ à¦•à§‡à¦¨ à¦¬à¦¾à¦¦ à¦¦à¦¿à§Ÿà§‡à¦›à¦¿à¦²à§‡?\u0027",
+                           "Indirect: à¦®à§‡à¦¨à§à¦Ÿà¦° à¦†à¦®à¦¾à¦•à§‡ à¦œà¦¿à¦œà§à¦žà§‡à¦¸ à¦•à¦°à¦²à§‡à¦¨ à¦•à§‡à¦¨ à¦†à¦®à¦¿ à¦†à¦—à§‡à¦° à¦¦à¦¿à¦¨ à¦®à¦• à¦Ÿà§‡à¦¸à§à¦Ÿà¦Ÿà¦¿ à¦¬à¦¾à¦¦ à¦¦à¦¿à§Ÿà§‡à¦›à¦¿à¦²à¦¾à¦®à¥¤",
+                           "à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦°à¦¿à¦ªà§‹à¦°à§à¦Ÿà¦¿à¦‚: à¦²à§‡à¦–à¦• à¦¯à§à¦•à§à¦¤à¦¿ à¦¦à§‡à¦–à¦¾à¦¨ à¦¯à§‡ à¦ªà§à¦°à¦¯à§à¦•à§à¦¤à¦¿à¦—à¦¤ à¦‰à¦¦à§à¦­à¦¾à¦¬à¦¨à§‡à¦° à¦¸à¦¾à¦¥à§‡ à¦¨à§ˆà¦¤à¦¿à¦• à¦¤à¦¦à¦¾à¦°à¦•à¦¿à¦° à¦­à¦¾à¦°à¦¸à¦¾à¦®à§à¦¯ à¦¬à¦œà¦¾à§Ÿ à¦°à¦¾à¦–à¦¾ à¦†à¦¬à¦¶à§à¦¯à¦•à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027She asked me that where was the library.\u0027 -\u003e Correct: \u0027She asked me where the library was.\u0027 (Never use \u0027that\u0027 before a Wh-word, and keep subject before verb)."
+                           ],
+        "examInstructionEn":  "In O Level Directed Writing and A Level Text Analysis, vary your reporting verbs (\u0027the writer cautions\u0027, \u0027the speaker underscores\u0027, \u0027the critic refutes\u0027) instead of repeating \u0027says\u0027.",
+        "examInstructionBn":  "O/A Level-à¦ à¦²à§‡à¦–à¦•à§‡à¦° à¦¬à¦•à§à¦¤à¦¬à§à¦¯ à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£à§‡à¦° à¦¸à¦®à§Ÿ à¦¬à¦¾à¦°à¦¬à¦¾à¦° \u0027says\u0027 à¦¨à¦¾ à¦²à¦¿à¦–à§‡ à¦¬à§ˆà¦šà¦¿à¦¤à§à¦°à§à¦¯à¦®à§Ÿ Reporting Verb (à¦¯à§‡à¦®à¦¨: argues, highlights, laments, refutes) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "The keynote speaker emphasized that sustainable development required immediate multilateral cooperation.",
+        "modelAnswerGuidanceBn":  "à¦à¦–à¦¾à¦¨à§‡ \u0027emphasized that\u0027 à¦à¦° à¦ªà¦°à§‡ Past Simple (\u0027required\u0027) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§‡ à¦ªà¦°à§‹à¦•à§à¦· à¦‰à¦•à§à¦¤à¦¿à¦¤à§‡ à¦®à§‚à¦² à¦¬à¦•à§à¦¤à¦¬à§à¦¯ à¦¤à§à¦²à§‡ à¦§à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Convert to Indirect Speech: The examiner said to the candidates, \u0027Do not write in the margins.\u0027",
+                              "questionBn":  "Indirect Speech-à¦ à¦°à§‚à¦ªà¦¾à¦¨à§à¦¤à¦° à¦•à¦°à§à¦¨: The examiner said to the candidates, \u0027Do not write in the margins.\u0027",
+                              "options":  [
+                                              "The examiner told the candidates that do not write in the margins.",
+                                              "The examiner instructed the candidates not to write in the margins.",
+                                              "The examiner asked the candidates to not wrote in the margins.",
+                                              "The examiner forbade the candidates not to write in the margins."
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "Negative imperatives use \u0027instructed/told + object + not to + base verb\u0027. (Note: \u0027forbade\u0027 cannot be used with \u0027not\u0027).",
+                              "explanationBn":  "à¦¨à¦¿à¦·à§‡à¦§à¦¾à¦œà§à¦žà¦¾à¦®à§‚à¦²à¦• à¦¬à¦¾à¦•à§à¦¯à§‡ \u0027instructed + object + not to + V1\u0027 à¦¬à¦¸à§‡ (à¦†à¦° \u0027forbade\u0027 à¦²à¦¿à¦–à¦²à§‡ à¦¸à¦¾à¦¥à§‡ \u0027not\u0027 à¦¬à¦¸à§‡ à¦¨à¦¾)à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g18",
+        "title":  "Conditionals (Zero, First, Second, Third \u0026 Mixed Conditionals)",
+        "titleBn":  "Conditionals (à¦¶à¦°à§à¦¤à¦®à§‚à¦²à¦• à¦¬à¦¾à¦•à§à¦¯: Zero, 1st, 2nd, 3rd à¦“ Mixed)",
+        "category":  "Core Grammar",
+        "level":  "B2",
+        "academicTrack":  "O Level \u0026 A Level",
+        "objectives":  [
+                           "Form all four standard conditional structures and formal inverted conditionals (\u0027Had I known...\u0027).",
+                           "Use hypothetical conditionals to evaluate alternative outcomes in argumentative essays."
+                       ],
+        "explanation":  "Conditionals express real or hypothetical cause-and-effect relationships. Zero = universal truths; First = real future possibilities; Second = unreal/hypothetical present or future; Third = unreal past regrets or counterfactual history.",
+        "explanationBn":  "à¦¶à¦°à§à¦¤à¦¸à¦¾à¦ªà§‡à¦•à§à¦· à¦˜à¦Ÿà¦¨à¦¾ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à¦¤à§‡ Conditional à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤ Zero (à¦šà¦¿à¦°à¦¨à§à¦¤à¦¨ à¦¸à¦¤à§à¦¯), First (à¦¬à¦¾à¦¸à§à¦¤à¦¬ à¦­à¦¬à¦¿à¦·à§à¦¯à§Ž à¦¸à¦®à§à¦­à¦¾à¦¬à¦¨à¦¾), Second (à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨ à¦¬à¦¾ à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡à¦° à¦•à¦¾à¦²à§à¦ªà¦¨à¦¿à¦• à¦…à¦¬à¦¸à§à¦¥à¦¾) à¦à¦¬à¦‚ Third (à¦…à¦¤à§€à¦¤à§‡à¦° à¦…à¦¬à¦¾à¦¸à§à¦¤à¦¬ à¦¶à¦°à§à¦¤ à¦¬à¦¾ à¦†à¦•à§à¦·à§‡à¦ªâ€”à¦¯à¦¾ à¦†à¦° à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¨ à¦•à¦°à¦¾ à¦¸à¦®à§à¦­à¦¬ à¦¨à§Ÿ)à¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Inverted Conditional",
+                                "definitionEn":  "Omitting \u0027if\u0027 and inverting the auxiliary in formal academic prose: \u0027Were governments to invest...\u0027, \u0027Had the treaty been signed...\u0027.",
+                                "definitionBn":  "à¦«à¦°à¦®à¦¾à¦² à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦°à¦¾à¦‡à¦Ÿà¦¿à¦‚à§Ÿà§‡ \u0027If\u0027 à¦¬à¦¾à¦¦ à¦¦à¦¿à§Ÿà§‡ à¦¸à¦¾à¦¹à¦¾à¦¯à§à¦¯à¦•à¦¾à¦°à§€ à¦­à¦¾à¦°à§à¦¬à¦•à§‡ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿà§‡à¦° à¦†à¦—à§‡ à¦†à¦¨à¦¾ (à¦¯à§‡à¦®à¦¨: \u0027If he had studied\u0027 à¦à¦° à¦¬à¦¦à¦²à§‡ \u0027Had he studied\u0027)à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Zero: If + Present Simple, Present Simple",
+                      "First: If + Present Simple, Subject + will/may/can + V1",
+                      "Second: If + Past Simple (were for all persons), Subject + would/could + V1",
+                      "Third: If + Past Perfect (had + V3), Subject + would/could/might + have + V3"
+                  ],
+        "rulesBn":  [
+                        "First Conditional: If + Present Simple -\u003e à¦…à¦ªà¦° à¦…à¦‚à¦¶à§‡ will + V1",
+                        "Second Conditional: If + Past Simple (be à¦­à¦¾à¦°à§à¦¬ à¦¹à¦²à§‡ à¦¸à¦°à§à¦¬à¦¦à¦¾ \u0027were\u0027) -\u003e à¦…à¦ªà¦° à¦…à¦‚à¦¶à§‡ would/could + V1",
+                        "Third Conditional: If + had + V3 (à¦…à¦¥à¦¬à¦¾ Had + Subject + V3) -\u003e à¦…à¦ªà¦° à¦…à¦‚à¦¶à§‡ would have + V3"
+                    ],
+        "examples":  [
+                         "First: If municipalities expand green spaces, urban air quality will improve.",
+                         "Second: If every school had a digital laboratory, students would acquire technical fluency faster.",
+                         "Third (Inverted): Had the authorities intervened earlier, the crisis would have been averted."
+                     ],
+        "examplesBn":  [
+                           "First: à¦ªà§Œà¦°à¦¸à¦­à¦¾à¦—à§à¦²à§‹ à¦¯à¦¦à¦¿ à¦¸à¦¬à§à¦œ à¦¸à§à¦¥à¦¾à¦¨ à¦¬à§ƒà¦¦à§à¦§à¦¿ à¦•à¦°à§‡, à¦¤à¦¬à§‡ à¦¶à¦¹à¦°à§‡à¦° à¦¬à¦¾à§Ÿà§à¦° à¦®à¦¾à¦¨ à¦‰à¦¨à§à¦¨à¦¤ à¦¹à¦¬à§‡à¥¤",
+                           "Second: à¦ªà§à¦°à¦¤à¦¿à¦Ÿà¦¿ à¦¸à§à¦•à§à¦²à§‡ à¦¯à¦¦à¦¿ à¦à¦•à¦Ÿà¦¿ à¦¡à¦¿à¦œà¦¿à¦Ÿà¦¾à¦² à¦²à§à¦¯à¦¾à¦¬à¦°à§‡à¦Ÿà¦°à¦¿ à¦¥à¦¾à¦•à¦¤, à¦¤à¦¬à§‡ à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦°à¦¾ à¦¦à§à¦°à§à¦¤ à¦•à¦¾à¦°à¦¿à¦—à¦°à¦¿ à¦¦à¦•à§à¦·à¦¤à¦¾ à¦…à¦°à§à¦œà¦¨ à¦•à¦°à¦¤à¥¤",
+                           "Third (Inverted): à¦•à¦°à§à¦¤à§ƒà¦ªà¦•à§à¦· à¦¯à¦¦à¦¿ à¦†à¦—à§‡à¦‡ à¦¹à¦¸à§à¦¤à¦•à§à¦·à§‡à¦ª à¦•à¦°à¦¤, à¦¤à¦¬à§‡ à¦¸à¦‚à¦•à¦Ÿà¦Ÿà¦¿ à¦à§œà¦¾à¦¨à§‹ à¦¯à§‡à¦¤à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027If I would have known, I would have helped.\u0027 -\u003e Correct: \u0027If I had known, I would have helped.\u0027 (Never put \u0027would have\u0027 inside the \u0027if\u0027 clause)."
+                           ],
+        "examInstructionEn":  "Use inverted conditionals (\u0027Were policymakers to prioritize...\u0027, \u0027Had the author omitted...\u0027) to demonstrate C1/C2 grammatical range in IELTS and A Level writing.",
+        "examInstructionBn":  "IELTS Writing Task 2 à¦à¦¬à¦‚ A Level à¦à¦¸à§‡à¦¤à§‡ à¦‰à¦šà§à¦šà¦¤à¦° à¦—à§à¦°à¦¾à¦®à¦¾à¦° à¦¸à§à¦•à§‹à¦° à¦ªà§‡à¦¤à§‡ Inverted Conditional (\u0027Were governments to...\u0027, \u0027Had we invested...\u0027) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Were educational institutions to integrate critical thinking into primary curricula, learners would be far better equipped for university research.",
+        "modelAnswerGuidanceBn":  "à¦à¦–à¦¾à¦¨à§‡ \u0027If educational institutions integrated...\u0027 à¦à¦° à¦«à¦°à¦®à¦¾à¦² à¦°à§‚à¦ª à¦¹à¦¿à¦¸à§‡à¦¬à§‡ \u0027Were educational institutions to integrate...\u0027 à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "___ the city council invested in flood barriers a decade ago, the economic damage would have been minimal.",
+                              "questionBn":  "à¦¸à¦¿à¦Ÿà¦¿ à¦•à¦¾à¦‰à¦¨à§à¦¸à¦¿à¦² à¦¯à¦¦à¦¿ à¦à¦• à¦¦à¦¶à¦• à¦†à¦—à§‡ à¦¬à¦¨à§à¦¯à¦¾ à¦ªà§à¦°à¦¤à¦¿à¦°à§‹à¦§à¦• à¦¬à¦¾à¦à¦§à§‡ à¦¬à¦¿à¦¨à¦¿à§Ÿà§‹à¦— à¦•à¦°à¦¤, à¦¤à¦¬à§‡ à¦…à¦°à§à¦¥à¦¨à§ˆà¦¤à¦¿à¦• à¦•à§à¦·à¦¤à¦¿ à¦¨à§à¦¯à§‚à¦¨à¦¤à¦® à¦¹à¦¤à§‹à¥¤",
+                              "options":  [
+                                              "If",
+                                              "Were",
+                                              "Had",
+                                              "Should"
+                                          ],
+                              "correctIndex":  2,
+                              "explanation":  "This is an inverted Third Conditional (\u0027Had + subject + V3\u0027 replacing \u0027If the city council had invested\u0027).",
+                              "explanationBn":  "\u0027would have been\u0027 à¦¥à¦¾à¦•à¦¾à§Ÿ à¦à¦Ÿà¦¿ Third Conditional à¦à¦¬à¦‚ à¦¶à§à¦°à§à¦° \u0027If\u0027 à¦‰à¦¹à§à¦¯ à¦¥à§‡à¦•à§‡ \u0027Had\u0027 à¦¸à¦¾à¦®à¦¨à§‡ à¦à¦¸à§‡à¦›à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g19",
+        "title":  "Right Form of Verbs \u0026 Subject-Verb Agreement",
+        "titleBn":  "Right Form of Verbs à¦à¦¬à¦‚ Subject-Verb Agreement-à¦à¦° à¦¨à¦¿à§Ÿà¦®à¦¾à¦¬à¦²à¦¿",
+        "category":  "Core Grammar",
+        "level":  "B2",
+        "academicTrack":  "School \u0026 University Admission",
+        "objectives":  [
+                           "Maintain strict Subject-Verb Agreement across intervening prepositional phrases and collective nouns.",
+                           "Apply subjunctive mood and causative verb structures accurately."
+                       ],
+        "explanation":  "A verb must agree in number and person with its true grammatical subject, ignoring phrases led by \u0027of\u0027, \u0027along with\u0027, or \u0027as well as\u0027. Additionally, structures like \u0027Each/Every\u0027, \u0027Neither... nor\u0027, \u0027One of the + plural noun + singular verb\u0027, and causative verbs (\u0027make/let + object + V1\u0027, \u0027have/get + thing + V3\u0027) follow strict syntactic rules.",
+        "explanationBn":  "à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦ªà§à¦°à¦•à§ƒà¦¤ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦…à¦¨à§à¦¯à¦¾à§Ÿà§€ à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦à¦•à¦¬à¦šà¦¨ à¦¬à¦¾ à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦¨à¦¿à¦°à§à¦§à¦¾à¦°à¦¿à¦¤ à¦¹à§Ÿà¥¤ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿà§‡à¦° à¦ªà¦° \u0027of\u0027, \u0027with\u0027, \u0027along with\u0027, \u0027as well as\u0027 à¦¦à¦¿à§Ÿà§‡ à¦¬à¦¿à¦¶à¦¾à¦² à¦«à§à¦°à§‡à¦œ à¦¥à¦¾à¦•à¦²à§‡à¦“ à¦ªà§à¦°à¦¥à¦® à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦…à¦¨à§à¦¯à¦¾à§Ÿà§€ à¦­à¦¾à¦°à§à¦¬ à¦¬à¦¸à§‡à¥¤ à¦à¦‡ à¦¨à¦¿à§Ÿà¦®à¦—à§à¦²à§‹ à¦®à¦¾à¦§à§à¦¯à¦®à¦¿à¦•, à¦‰à¦šà§à¦šà¦®à¦¾à¦§à§à¦¯à¦®à¦¿à¦•, à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ à¦­à¦°à§à¦¤à¦¿ à¦à¦¬à¦‚ SAT/TOEFL à¦ªà¦°à§€à¦•à§à¦·à¦¾à¦° à¦®à§‚à¦² à¦­à¦¿à¦¤à§à¦¤à¦¿à¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Intervening Phrase",
+                                "definitionEn":  "A phrase standing between the subject and the verb (e.g., \u0027The quality of the essays is high\u0027 â€” \u0027quality\u0027 is singular).",
+                                "definitionBn":  "à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦à¦¬à¦‚ à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦®à¦¾à¦à¦–à¦¾à¦¨à§‡ à¦¥à¦¾à¦•à¦¾ à¦…à¦¤à¦¿à¦°à¦¿à¦•à§à¦¤ à¦¶à¦¬à§à¦¦à¦—à§à¦šà§à¦›, à¦¯à¦¾ à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¬à¦šà¦¨à¦•à§‡ à¦ªà§à¦°à¦­à¦¾à¦¬à¦¿à¦¤ à¦•à¦°à§‡ à¦¨à¦¾à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Subject + as well as / along with / together with + Noun -\u003e Verb agrees with the FIRST Subject.",
+                      "Either... or / Neither... nor + Noun -\u003e Verb agrees with the NEAREST Subject (Proximity Rule).",
+                      "One of the + Plural Noun + SINGULAR Verb (e.g., \u0027One of the key factors is...\u0027).",
+                      "It is high time + Subject + Past Simple (V2) (e.g., \u0027It is high time we reformed the system\u0027)."
+                  ],
+        "rulesBn":  [
+                        "\u0027as well as / along with / accompanied by\u0027 à¦¦à§à¦¬à¦¾à¦°à¦¾ à¦¯à§à¦•à§à¦¤ à¦¹à¦²à§‡ à¦ªà§à¦°à¦¥à¦® à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦…à¦¨à§à¦¯à¦¾à§Ÿà§€ à¦­à¦¾à¦°à§à¦¬ à¦¬à¦¸à§‡à¥¤",
+                        "\u0027Either... or / Neither... nor\u0027 à¦¥à¦¾à¦•à¦²à§‡ à¦­à¦¾à¦°à§à¦¬à§‡à¦° à¦¸à¦¬à¦šà§‡à§Ÿà§‡ à¦•à¦¾à¦›à§‡à¦° à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦…à¦¨à§à¦¯à¦¾à§Ÿà§€ à¦­à¦¾à¦°à§à¦¬ à¦¬à¦¸à§‡à¥¤",
+                        "\u0027One of the / Each of the / Neither of the\u0027-à¦à¦° à¦ªà¦°à§‡ Noun-à¦Ÿà¦¿ à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦¹à¦²à§‡à¦“ Verb à¦¸à¦°à§à¦¬à¦¦à¦¾ à¦à¦•à¦¬à¦šà¦¨ (Singular) à¦¹à§Ÿà¥¤"
+                    ],
+        "examples":  [
+                         "The principal, along with the senior teachers, is attending the board meeting.",
+                         "One of the most compelling arguments in the passage is the ethical dimension.",
+                         "Neither the preliminary reports nor the final audit reveals any discrepancy."
+                     ],
+        "examplesBn":  [
+                           "à¦¸à¦¿à¦¨à¦¿à§Ÿà¦° à¦¶à¦¿à¦•à§à¦·à¦•à¦¦à§‡à¦° à¦¸à¦¾à¦¥à§‡ à¦…à¦§à§à¦¯à¦•à§à¦· à¦®à¦¹à§‹à¦¦à§Ÿ à¦¬à§‹à¦°à§à¦¡ à¦®à¦¿à¦Ÿà¦¿à¦‚à§Ÿà§‡ à¦…à¦‚à¦¶ à¦¨à¦¿à¦šà§à¦›à§‡à¦¨ (à¦à¦–à¦¾à¦¨à§‡ à¦®à§‚à¦² à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ \u0027The principal\u0027 à¦à¦•à¦¬à¦šà¦¨)à¥¤",
+                           "à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦à§‡à¦° à¦¸à¦¬à¦šà§‡à§Ÿà§‡ à¦œà§‹à¦°à¦¾à¦²à§‹ à¦¯à§à¦•à§à¦¤à¦¿à¦—à§à¦²à§‹à¦° à¦®à¦§à§à¦¯à§‡ à¦à¦•à¦Ÿà¦¿ à¦¹à¦²à§‹ à¦à¦° à¦¨à§ˆà¦¤à¦¿à¦• à¦¦à¦¿à¦• (\u0027One\u0027 à¦à¦•à¦¬à¦šà¦¨ à¦¹à¦“à§Ÿà¦¾à§Ÿ \u0027is\u0027 à¦¬à¦¸à§‡à¦›à§‡)à¥¤",
+                           "à¦ªà§à¦°à¦¾à¦¥à¦®à¦¿à¦• à¦ªà§à¦°à¦¤à¦¿à¦¬à§‡à¦¦à¦¨ à¦•à¦¿à¦‚à¦¬à¦¾ à¦šà§‚à§œà¦¾à¦¨à§à¦¤ à¦…à¦¡à¦¿à¦Ÿâ€”à¦•à§‹à¦¨à§‹à¦Ÿà¦¿à¦‡ à¦•à§‹à¦¨à§‹ à¦…à¦¸à¦‚à¦—à¦¤à¦¿ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à§‡ à¦¨à¦¾ (à¦•à¦¾à¦›à§‡à¦° à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ \u0027final audit\u0027 à¦à¦•à¦¬à¦šà¦¨)à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027The number of applicants are increasing.\u0027 -\u003e Correct: \u0027The number of applicants is increasing.\u0027 (Note: \u0027The number of\u0027 takes a singular verb; \u0027A number of\u0027 takes a plural verb)."
+                           ],
+        "examInstructionEn":  "In SAT Reading \u0026 Writing and University Admission tests, always cross out prepositional phrases (\u0027of...\u0027) to locate the true head noun before choosing the verb.",
+        "examInstructionBn":  "à¦ªà¦°à§€à¦•à§à¦·à¦¾à§Ÿ à¦­à¦¾à¦°à§à¦¬ à¦¨à¦¿à¦°à§à¦¬à¦¾à¦šà¦¨à§‡à¦° à¦†à¦—à§‡ à¦®à¦¨à§‡ à¦®à¦¨à§‡ \u0027of...\u0027 à¦¬à¦¾ \u0027along with...\u0027 à¦…à¦‚à¦¶à¦Ÿà§à¦•à§ à¦¬à¦¾à¦¦ à¦¦à¦¿à§Ÿà§‡ à¦®à§‚à¦² à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿà¦Ÿà¦¿ à¦à¦•à¦¬à¦šà¦¨ à¦¨à¦¾à¦•à¦¿ à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦¤à¦¾ à¦¶à¦¨à¦¾à¦•à§à¦¤ à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "A rigorous analysis of socio-economic indicators demonstrates that literacy rates correlate with healthcare access.",
+        "modelAnswerGuidanceBn":  "\u0027indicators\u0027 à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦¹à¦²à§‡à¦“ à¦ªà§à¦°à¦•à§ƒà¦¤ à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦¹à¦²à§‹ \u0027A rigorous analysis\u0027 (à¦à¦•à¦¬à¦šà¦¨), à¦¤à¦¾à¦‡ à¦­à¦¾à¦°à§à¦¬ \u0027demonstrates\u0027 à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "Theeffects of climate change on agricultural productivity ___ been extensively documented.",
+                              "questionBn":  "à¦•à§ƒà¦·à¦¿ à¦‰à§Žà¦ªà¦¾à¦¦à¦¨à¦¶à§€à¦²à¦¤à¦¾à¦° à¦“à¦ªà¦° à¦œà¦²à¦¬à¦¾à§Ÿà§ à¦ªà¦°à¦¿à¦¬à¦°à§à¦¤à¦¨à§‡à¦° à¦ªà§à¦°à¦­à¦¾à¦¬à¦—à§à¦²à§‹ à¦¬à§à¦¯à¦¾à¦ªà¦•à¦­à¦¾à¦¬à§‡ à¦¨à¦¥à¦¿à¦­à§à¦•à§à¦¤ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+                              "options":  [
+                                              "has",
+                                              "have",
+                                              "is",
+                                              "was"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "The head noun of the subject phrase is \u0027The effects\u0027 (plural), so it takes the plural auxiliary \u0027have\u0027.",
+                              "explanationBn":  "à¦à¦–à¦¾à¦¨à§‡ à¦®à§‚à¦² à¦¸à¦¾à¦¬à¦œà§‡à¦•à§à¦Ÿ à¦¹à¦²à§‹ \u0027The effects\u0027 (à¦¬à¦¹à§à¦¬à¦šà¦¨), à¦¤à¦¾à¦‡ à¦®à¦¾à¦à¦–à¦¾à¦¨à§‡à¦° \u0027of climate change on agricultural productivity\u0027 à¦‰à¦ªà§‡à¦•à§à¦·à¦¾ à¦•à¦°à§‡ à¦¬à¦¹à§à¦¬à¦šà¦¨ à¦­à¦¾à¦°à§à¦¬ \u0027have\u0027 à¦¬à¦¸à¦¬à§‡à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g20",
+        "title":  "Sentence Connectors, Discourse Markers \u0026 Cohesion",
+        "titleBn":  "Sentence Connectors à¦“ Discourse Markers (à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¸à¦‚à¦¯à§‹à¦— à¦“ à¦§à¦¾à¦°à¦¾à¦¬à¦¾à¦¹à¦¿à¦•à¦¤à¦¾)",
+        "category":  "Academic Writing \u0026 Cohesion",
+        "level":  "C1",
+        "academicTrack":  "O Level, A Level \u0026 IELTS",
+        "objectives":  [
+                           "Link ideas smoothly across paragraphs using contrast, concession, cause-effect, and addition markers.",
+                           "Distinguish subordinating conjunctions (\u0027although\u0027, \u0027whereas\u0027) from conjunctive adverbs (\u0027however\u0027, \u0027nevertheless\u0027) and prepositions (\u0027despite\u0027, \u0027in spite of\u0027)."
+                       ],
+        "explanation":  "Cohesion is 25% of the IELTS Writing score and a core assessment objective in Cambridge O/A Level. Connectors have strict grammatical patterns: \u0027Although/Even though\u0027 is followed by a full clause (Subject + Verb), \u0027Despite/In spite of\u0027 is followed by a Noun Phrase or Gerund (-ing), and \u0027However/Nevertheless\u0027 starts a new sentence or follows a semicolon with a comma.",
+        "explanationBn":  "à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦²à§‡à¦–à¦¾à§Ÿ à¦à¦•à¦Ÿà¦¿ à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¸à¦¾à¦¥à§‡ à¦…à¦¨à§à¦¯ à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¯à§Œà¦•à§à¦¤à¦¿à¦• à¦ªà§à¦°à¦¬à¦¾à¦¹ (Coherence \u0026 Cohesion) à¦¬à¦œà¦¾à§Ÿ à¦°à¦¾à¦–à¦¤à§‡ Discourse Markers à¦¬à§à¦¯à¦¬à¦¹à§ƒà¦¤ à¦¹à§Ÿà¥¤ à¦®à¦¨à§‡ à¦°à¦¾à¦–à¦¤à§‡ à¦¹à¦¬à§‡: \u0027Although / Though\u0027-à¦à¦° à¦ªà¦°à§‡ à¦ªà§‚à¦°à§à¦£à¦¾à¦™à§à¦— à¦¬à¦¾à¦•à§à¦¯ (Subject + Verb) à¦¬à¦¸à§‡, à¦•à¦¿à¦¨à§à¦¤à§ \u0027Despite / In spite of\u0027-à¦à¦° à¦ªà¦°à§‡ à¦•à¦–à¦¨à§‹à¦‡ à¦¸à¦°à¦¾à¦¸à¦°à¦¿ Subject + Verb à¦¬à¦¸à§‡ à¦¨à¦¾â€”Noun à¦¬à¦¾ Verb-ing à¦¬à¦¸à§‡ (à¦…à¦¥à¦¬à¦¾ \u0027despite the fact that + clause\u0027 à¦¬à¦¸à§‡)à¥¤",
+        "terminology":  [
+                            {
+                                "term":  "Concession Marker",
+                                "definitionEn":  "A linker that acknowledges an opposing point before presenting the main claim (Although, Despite, Admittedly, Nevertheless).",
+                                "definitionBn":  "à¦¬à¦¿à¦ªà¦°à§€à¦¤ à¦ªà¦•à§à¦·à§‡à¦° à¦¯à§à¦•à§à¦¤à¦¿ à¦¸à§à¦¬à§€à¦•à¦¾à¦° à¦•à¦°à§‡ à¦¨à¦¿à§Ÿà§‡ à¦¨à¦¿à¦œà§‡à¦° à¦®à§‚à¦² à¦¯à§à¦•à§à¦¤à¦¿ à¦‰à¦ªà¦¸à§à¦¥à¦¾à¦ªà¦¨à§‡à¦° à¦¸à¦‚à¦¯à§‹à¦œà¦• à¦¶à¦¬à§à¦¦à¥¤"
+                            }
+                        ],
+        "rules":  [
+                      "Contrast with Clause: Although / Even though / Whereas / While + Subject + Verb, Main Clause.",
+                      "Contrast with Noun/Gerund: Despite / In spite of + Noun Phrase / Verb-ing, Main Clause (NEVER \u0027despite of\u0027).",
+                      "Cause \u0026 Effect: Consequently, / Therefore, / As a result, + Clause; Owing to / Due to + Noun Phrase."
+                  ],
+        "rulesBn":  [
+                        "\u0027Despite\u0027-à¦à¦° à¦¸à¦¾à¦¥à§‡ à¦•à¦–à¦¨à§‹à¦‡ \u0027of\u0027 à¦¬à¦¸à§‡ à¦¨à¦¾ (Despite + Noun, à¦…à¦¥à¦¬à¦¾ In spite of + Noun)à¥¤",
+                        "\u0027Because\u0027-à¦à¦° à¦ªà¦°à§‡ Subject + Verb à¦¬à¦¸à§‡, à¦†à¦° \u0027Because of / Due to / Owing to\u0027-à¦à¦° à¦ªà¦°à§‡ Noun Phrase à¦¬à¦¸à§‡à¥¤",
+                        "\u0027However\u0027, \u0027Moreover\u0027, \u0027Furthermore\u0027, \u0027Consequently\u0027 à¦¬à¦¾à¦•à§à¦¯à§‡à¦° à¦¶à§à¦°à§à¦¤à§‡ à¦¬à¦¸à¦²à§‡ à¦à¦° à¦ à¦¿à¦• à¦ªà¦°à§‡à¦‡ à¦à¦•à¦Ÿà¦¿ à¦•à¦®à¦¾ (,) à¦¦à¦¿à¦¤à§‡ à¦¹à§Ÿà¥¤"
+                    ],
+        "examples":  [
+                         "Although digital textbooks are cost-effective, many learners still prefer printed editions.",
+                         "Despite the cost-effectiveness of digital textbooks, many learners still prefer printed editions.",
+                         "Digital textbooks are cost-effective; nevertheless, many learners prefer printed editions."
+                     ],
+        "examplesBn":  [
+                           "à¦¯à¦¦à¦¿à¦“ à¦¡à¦¿à¦œà¦¿à¦Ÿà¦¾à¦² à¦ªà¦¾à¦ à§à¦¯à¦¬à¦‡ à¦¸à¦¾à¦¶à§à¦°à§Ÿà§€, à¦¤à¦¬à§à¦“ à¦…à¦¨à§‡à¦• à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€ à¦à¦–à¦¨à§‹ à¦®à§à¦¦à§à¦°à¦¿à¦¤ à¦¸à¦‚à¦¸à§à¦•à¦°à¦£ à¦ªà¦›à¦¨à§à¦¦ à¦•à¦°à§‡à¥¤",
+                           "à¦¡à¦¿à¦œà¦¿à¦Ÿà¦¾à¦² à¦ªà¦¾à¦ à§à¦¯à¦¬à¦‡à§Ÿà§‡à¦° à¦¸à¦¾à¦¶à§à¦°à§Ÿà§€ à¦®à§‚à¦²à§à¦¯à§‡à¦° à¦¸à¦¤à§à¦¤à§à¦¬à§‡à¦“ à¦…à¦¨à§‡à¦• à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€ à¦à¦–à¦¨à§‹ à¦®à§à¦¦à§à¦°à¦¿à¦¤ à¦¸à¦‚à¦¸à§à¦•à¦°à¦£ à¦ªà¦›à¦¨à§à¦¦ à¦•à¦°à§‡à¥¤",
+                           "à¦¡à¦¿à¦œà¦¿à¦Ÿà¦¾à¦² à¦ªà¦¾à¦ à§à¦¯à¦¬à¦‡ à¦¸à¦¾à¦¶à§à¦°à§Ÿà§€; à¦¤à¦¾ à¦¸à¦¤à§à¦¤à§à¦¬à§‡à¦“ à¦…à¦¨à§‡à¦• à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€ à¦®à§à¦¦à§à¦°à¦¿à¦¤ à¦¸à¦‚à¦¸à§à¦•à¦°à¦£ à¦ªà¦›à¦¨à§à¦¦ à¦•à¦°à§‡à¥¤"
+                       ],
+        "commonMistakes":  [
+                               "Incorrect: \u0027Despite of having high qualifications, he was rejected.\u0027 -\u003e Correct: \u0027Despite having high qualifications, he was rejected.\u0027"
+                           ],
+        "examInstructionEn":  "Use concession structures (\u0027While it is true that..., it must not be overlooked that...\u0027) to build balanced, high-scoring argumentative paragraphs.",
+        "examInstructionBn":  "Argumentative Essay à¦à¦¬à¦‚ IELTS Task 2-à¦¤à§‡ à¦­à¦¾à¦°à¦¸à¦¾à¦®à§à¦¯à¦ªà§‚à¦°à§à¦£ à¦…à¦¨à§à¦šà§à¦›à§‡à¦¦ à¦²à¦¿à¦–à¦¤à§‡ Concession à¦—à¦ à¦¨ (\u0027While critics argue that..., empirical evidence suggests...\u0027) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§à¦¨à¥¤",
+        "modelAnswerEn":  "Notwithstanding the initial infrastructure costs, renewable energy grids yield substantial long-term economic dividends.",
+        "modelAnswerGuidanceBn":  "\u0027Notwithstanding\u0027 (à¦¸à¦¤à§à¦¤à§à¦¬à§‡à¦“â€”\u0027Despite\u0027-à¦à¦° à¦‰à¦¨à§à¦¨à¦¤ à¦à¦•à¦¾à¦¡à§‡à¦®à¦¿à¦• à¦ªà§à¦°à¦¤à¦¿à¦¶à¦¬à§à¦¦) à¦¬à§à¦¯à¦¬à¦¹à¦¾à¦° à¦•à¦°à§‡ à¦‰à¦šà§à¦šà¦®à¦¾à¦¨à§‡à¦° à¦¬à¦¾à¦•à§à¦¯ à¦—à¦ à¦¨ à¦•à¦°à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤",
+        "exercises":  [
+                          {
+                              "question":  "___ the complexity of the Shakespearean text, the students delivered an insightful dramatic interpretation.",
+                              "questionBn":  "à¦¶à§‡à¦•à§à¦¸à¦ªà¦¿à§Ÿà¦¾à¦°à§‡à¦° à¦ªà¦¾à¦ à§à¦¯à¦Ÿà¦¿à¦° à¦œà¦Ÿà¦¿à¦²à¦¤à¦¾ ___ à¦¶à¦¿à¦•à§à¦·à¦¾à¦°à§à¦¥à§€à¦°à¦¾ à¦à¦•à¦Ÿà¦¿ à¦—à¦­à§€à¦° à¦¨à¦¾à¦Ÿà§à¦¯ à¦¬à§à¦¯à¦¾à¦–à§à¦¯à¦¾ à¦‰à¦ªà¦¸à§à¦¥à¦¾à¦ªà¦¨ à¦•à¦°à§‡à¦›à§‡à¥¤",
+                              "options":  [
+                                              "Although",
+                                              "Despite",
+                                              "However",
+                                              "Despite of"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "\u0027the complexity of the Shakespearean text\u0027 is a noun phrase (no finite verb), so the preposition \u0027Despite\u0027 is required.",
+                              "explanationBn":  "\u0027the complexity...\u0027 à¦à¦•à¦Ÿà¦¿ Noun Phrase à¦¹à¦“à§Ÿà¦¾à§Ÿ à¦à¦° à¦ªà§‚à¦°à§à¦¬à§‡ \u0027Despite\u0027 à¦¬à¦¸à¦¬à§‡ (\u0027Although\u0027 à¦à¦° à¦ªà¦°à§‡ à¦ªà§‚à¦°à§à¦£ à¦¬à¦¾à¦•à§à¦¯ à¦²à¦¾à¦—à§‡ à¦à¦¬à¦‚ \u0027Despite of\u0027 à¦­à§à¦²)à¥¤"
+                          }
+                      ]
+    },
+    {
+        "id":  "g21",
+        "title":  "Articles: a, an and the",
+        "titleBn":  "Articles: a, an এবং the",
+        "category":  "Articles",
+        "level":  "A1",
+        "academicTrack":  "Beginner",
+        "objectives":  [
+                           "Choose the correct article for singular countable nouns."
+                       ],
+        "explanation":  "Use a before a consonant sound, an before a vowel sound, and the for a specific or known noun.",
+        "explanationBn":  "ব্যঞ্জনধ্বনির আগে a, স্বরধ্বনির আগে an এবং নির্দিষ্ট বা পরিচিত বস্তুর আগে the ব্যবহার করুন।",
+        "terminology":  [
+
+                        ],
+        "rules":  [
+                      "a + consonant sound",
+                      "an + vowel sound",
+                      "the + specific noun"
+                  ],
+        "rulesBn":  [
+                        "ব্যঞ্জনধ্বনির আগে a",
+                        "স্বরধ্বনির আগে an",
+                        "নির্দিষ্ট বস্তুর আগে the"
+                    ],
+        "examples":  [
+                         "I saw a bird. An owl was sitting in the tree."
+                     ],
+        "examplesBn":  [
+                           "আমি একটি পাখি দেখলাম। একটি পেঁচা গাছে বসে ছিল।"
+                       ],
+        "commonMistakes":  [
+                               "She is an university student. -\u003e She is a university student."
+                           ],
+        "examInstructionEn":  "Check the first sound, not only the first letter.",
+        "examInstructionBn":  "স্থান ও ধ্বনি দেখে সঠিক preposition বা article বেছে নিন।",
+        "modelAnswerEn":  "She bought an umbrella and a notebook.",
+        "modelAnswerGuidanceBn":  "বাক্যের অর্থ এবং শব্দের প্রথম ধ্বনি লক্ষ্য করুন।",
+        "exercises":  [
+                          {
+                              "question":  "I need ___ orange for the recipe.",
+                              "questionBn":  "রেসিপির জন্য আমার একটি কমলা দরকার।",
+                              "options":  [
+                                              "a",
+                                              "an",
+                                              "the",
+                                              "no article"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "Orange begins with a vowel sound, so use an.",
+                              "explanationBn":  "Orange স্বরধ্বনি দিয়ে শুরু, তাই an হবে।"
+                          }
+                      ]
+    },
+    {
+        "id":  "g22",
+        "title":  "Prepositions of Place",
+        "titleBn":  "স্থান নির্দেশক Preposition",
+        "category":  "Prepositions",
+        "level":  "A2",
+        "academicTrack":  "Elementary",
+        "objectives":  [
+                           "Use in, on and at to describe location."
+                       ],
+        "explanation":  "Use in for an enclosed area, on for a surface, and at for a point or exact place.",
+        "explanationBn":  "আবদ্ধ স্থান বোঝাতে in, পৃষ্ঠের ওপর on এবং নির্দিষ্ট স্থান বা বিন্দুর জন্য at ব্যবহার করা হয়।",
+        "terminology":  [
+
+                        ],
+        "rules":  [
+                      "in + enclosed area",
+                      "on + surface",
+                      "at + point or exact place"
+                  ],
+        "rulesBn":  [
+                        "ব্যঞ্জনধ্বনির আগে a",
+                        "স্বরধ্বনির আগে an",
+                        "নির্দিষ্ট বস্তুর আগে the"
+                    ],
+        "examples":  [
+                         "The keys are on the table."
+                     ],
+        "examplesBn":  [
+                           "আমি একটি পাখি দেখলাম। একটি পেঁচা গাছে বসে ছিল।"
+                       ],
+        "commonMistakes":  [
+                               "He is in the bus stop. -\u003e He is at the bus stop."
+                           ],
+        "examInstructionEn":  "Identify whether the noun is an area, surface, or point.",
+        "examInstructionBn":  "স্থান ও ধ্বনি দেখে সঠিক preposition বা article বেছে নিন।",
+        "modelAnswerEn":  "We will meet at the station.",
+        "modelAnswerGuidanceBn":  "বাক্যের অর্থ এবং শব্দের প্রথম ধ্বনি লক্ষ্য করুন।",
+        "exercises":  [
+                          {
+                              "question":  "The books are ___ the shelf.",
+                              "questionBn":  "বইগুলো তাকের ওপর আছে।",
+                              "options":  [
+                                              "in",
+                                              "on",
+                                              "at",
+                                              "to"
+                                          ],
+                              "correctIndex":  1,
+                              "explanation":  "A shelf is treated as a surface here, so use on.",
+                              "explanationBn":  "এখানে shelf একটি পৃষ্ঠ, তাই on হবে।"
+                          }
+                      ]
+    }
+]

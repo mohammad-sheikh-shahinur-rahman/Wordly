@@ -1,0 +1,149 @@
+{
+  "packId": "grammar_a1_pack_01",
+  "title": "A1 Grammar Pack 1",
+  "titleBn": "A1 ব্যাকরণ প্যাক ১",
+  "level": "A1",
+  "version": 1,
+  "category": "grammar",
+  "subCategory": "Downloadable Pack",
+  "descriptionEn": "Eight beginner-friendly grammar items: be-verbs, plurals, prepositions and basic tenses.",
+  "descriptionBn": "শুরুর শিক্ষার্থীদের জন্য আটটি ব্যাকরণ প্রশ্ন: be-verb, বহুবচন, preposition ও মৌলিক tense।",
+  "questions": [
+    {
+      "id": "pa1g_1",
+      "promptEn": "Choose the correct word: 'I ___ a student.'",
+      "promptBn": "সঠিক শব্দটি বাছুন: 'I ___ a student.'",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correctAnswer": "am",
+      "explanationEn": "With 'I' we use 'am'; 'is' goes with he/she/it and 'are' with you/we/they.",
+      "explanationBn": "'I'-এর সঙ্গে 'am' বসে; 'is' হি/সে/ইট-এর জন্য এবং 'are' তুমি/আমরা/তারা-র জন্য।",
+      "topic": "Be-Verbs",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pa1g_2",
+      "promptEn": "Choose the correct form: 'There ___ two mangoes on the plate.'",
+      "promptBn": "সঠিক রূপটি বাছুন: 'There ___ two mangoes on the plate.'",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "was"
+      ],
+      "correctAnswer": "are",
+      "explanationEn": "Plural subject 'two mangoes' takes 'are' with 'there'.",
+      "explanationBn": "বহুবচন 'two mangoes'-এর সঙ্গে 'there are' কাঠামো বসে।",
+      "topic": "There is/are",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pa1g_3",
+      "promptEn": "Choose the correct plural: 'one box → two ___'",
+      "promptBn": "সঠিক বহুবচন: 'one box → two ___'",
+      "options": [
+        "boxes",
+        "boxs",
+        "box",
+        "boxen"
+      ],
+      "correctAnswer": "boxes",
+      "explanationEn": "Nouns ending in -x add -es: box becomes boxes.",
+      "explanationBn": "-x-এ শেষ হওয়া শব্দে -es যোগ হয়: box → boxes।",
+      "topic": "Plurals",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pa1g_4",
+      "promptEn": "Choose the correct preposition: 'The class starts ___ nine o'clock.'",
+      "promptBn": "সঠিক preposition: 'The class starts ___ nine o'clock.'",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "correctAnswer": "at",
+      "explanationEn": "Clock times take 'at': at nine o'clock, at 6:30.",
+      "explanationBn": "ঘড়ির সময়ে 'at' বসে: at nine o'clock, at 6:30।",
+      "topic": "Time Prepositions",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pa1g_5",
+      "promptEn": "Choose the correct option: 'Rahim ___ football every Friday.'",
+      "promptBn": "সঠিক বিকল্প: 'Rahim ___ football every Friday.'",
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "to play"
+      ],
+      "correctAnswer": "plays",
+      "explanationEn": "Third-person singular subjects add -s in the present simple: plays.",
+      "explanationBn": "তৃতীয় পুরুষ একবচন subject-এর সঙ্গে present simple-এ -s যোগ হয়: plays।",
+      "topic": "Present Simple",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pa1g_6",
+      "promptEn": "Choose the correct possessive: 'This is Nila. ___ book is on the desk.'",
+      "promptBn": "সঠিক possessive: 'This is Nila. ___ book is on the desk.'",
+      "options": [
+        "Her",
+        "She",
+        "Herself",
+        "His"
+      ],
+      "correctAnswer": "Her",
+      "explanationEn": "For a girl/woman, the possessive before a noun is 'her': her book.",
+      "explanationBn": "মেয়ে/নারীর জন্য noun-এর আগে possessive হলো 'her': her book।",
+      "topic": "Possessives",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pa1g_7",
+      "promptEn": "Choose the correct option: 'We ___ be able to attend the class tomorrow.' (ability in future)",
+      "promptBn": "সঠিক বিকল্প: 'We ___ be able to attend the class tomorrow.' (ভবিষ্যতে সক্ষমতা)",
+      "options": [
+        "will",
+        "am",
+        "were",
+        "does"
+      ],
+      "correctAnswer": "will",
+      "explanationEn": "'will be able to' expresses future ability.",
+      "explanationBn": "ভবিষ্যতের সক্ষমতা 'will be able to' কাঠামোতে হয়।",
+      "topic": "Ability",
+      "difficulty": "beginner",
+      "marks": 5
+    },
+    {
+      "id": "pa1g_8",
+      "promptEn": "Choose the correct past form: 'Yesterday we ___ to the market.'",
+      "promptBn": "সঠিক past রূপ: 'Yesterday we ___ to the market.'",
+      "options": [
+        "went",
+        "go",
+        "gone",
+        "goes"
+      ],
+      "correctAnswer": "went",
+      "explanationEn": "The past simple of 'go' is 'went' - never 'goed' or bare 'gone' without 'have'.",
+      "explanationBn": "'go'-এর past simple হলো 'went' — 'goed' বা 'have' ছাড়া 'gone' নয়।",
+      "topic": "Irregular Past",
+      "difficulty": "beginner",
+      "marks": 5
+    }
+  ]
+}

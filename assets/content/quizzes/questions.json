@@ -1,0 +1,233 @@
+[
+  {
+    "id": "q_placement",
+    "topic": "CEFR & Academic Placement Assessment (A1–C2)",
+    "topicBn": "সিইএফআর এবং একাডেমিক লেভেল নির্ধারণী পরীক্ষা (A1–C2)",
+    "level": "Mixed (A1–C2)",
+    "questions": [
+      {
+        "id": "qp_1",
+        "question": "[A1 Beginner] She ___ to school by bus every morning.",
+        "questionBn": "[A1] সে প্রতিদিন সকালে বাসে করে স্কুলে যায়।",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "gone"
+        ],
+        "correctIndex": 1,
+        "explanation": "Third-person singular 'She' takes 'goes' in Present Simple."
+      },
+      {
+        "id": "qp_2",
+        "question": "[A2 Elementary] Dr. Karim is ___ honest researcher at ___ university in London.",
+        "questionBn": "[A2] ড. করিম লন্ডনের একটি বিশ্ববিদ্যালয়ের একজন সৎ গবেষক।",
+        "options": [
+          "a / an",
+          "an / a",
+          "the / an",
+          "an / an"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Honest' starts with a vowel sound ('an'), while 'university' starts with a /j/ consonant sound ('a')."
+      },
+      {
+        "id": "qp_3",
+        "question": "[B1 Intermediate] Select the correct sentence with the phrasal verb 'carry out':",
+        "questionBn": "[B1] 'carry out' ফ্রেজাল ভার্বের সঠিক ব্যবহার কোনটি?",
+        "options": [
+          "They decided to carry out the scientific survey next month.",
+          "Please carry out off your coat.",
+          "She carried out to the market.",
+          "He will carry out up his hands."
+        ],
+        "correctIndex": 0,
+        "explanation": "'Carry out' means to conduct or execute a task, survey, or experiment."
+      },
+      {
+        "id": "qp_4",
+        "question": "[B2 Upper-Intermediate] If I ___ harder last semester, I would have earned the merit scholarship.",
+        "questionBn": "[B2] আমি যদি গত সেমিস্টারে আরও পরিশ্রম করতাম, তবে মেধা বৃত্তিটি পেতাম।",
+        "options": [
+          "study",
+          "studied",
+          "had studied",
+          "would study"
+        ],
+        "correctIndex": 2,
+        "explanation": "Third Conditional requires Past Perfect ('had studied') in the 'if' clause."
+      },
+      {
+        "id": "qp_5",
+        "question": "[C1 Advanced / O-A Level] ___ the stark warnings from climatologists, industrial emissions continued to rise.",
+        "questionBn": "[C1] জলবায়ুবিজ্ঞানীদের কঠোর সতর্কবার্তা সত্ত্বেও শিল্প কারখানার নিঃসরণ বাড়তে থাকে।",
+        "options": [
+          "Although",
+          "Notwithstanding",
+          "However",
+          "Because"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Notwithstanding' (or 'Despite') is followed by a noun phrase ('the stark warnings...')."
+      },
+      {
+        "id": "qp_6",
+        "question": "[C2 Proficient / Academic] Which word is closest in meaning to 'Ubiquitous'?",
+        "questionBn": "[C2] 'Ubiquitous' শব্দের সমার্থক শব্দ কোনটি?",
+        "options": [
+          "Scarce",
+          "Omnipresent / Pervasive",
+          "Ambiguous",
+          "Temporary"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Ubiquitous' means present or found everywhere (omnipresent/pervasive)."
+      }
+    ]
+  },
+  {
+    "id": "q_grammar_mastery",
+    "topic": "Complete Grammar Mastery (Voice, Narration, Modifiers & Right Form of Verbs)",
+    "topicBn": "পূর্ণাঙ্গ গ্রামার কুইজ (Voice, Narration, Preposition ও Right Form of Verbs)",
+    "level": "B2–C1",
+    "questions": [
+      {
+        "id": "qg_1",
+        "question": "Passive Voice: 'Who taught you academic writing?'",
+        "questionBn": "'Who taught you academic writing?' বাক্যটির সঠিক Passive রূপ কোনটি?",
+        "options": [
+          "By whom were you taught academic writing?",
+          "By whom you were taught academic writing?",
+          "Who was taught you academic writing?",
+          "By who were you teach academic writing?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Questions with 'Who' in Past Simple become 'By whom + were/was + subject + V3?'"
+      },
+      {
+        "id": "qg_2",
+        "question": "Subject-Verb Agreement: 'Each of the O Level candidates ___ required to submit two compositions.'",
+        "questionBn": "ও-লেভেল পরীক্ষার্থীদের প্রত্যেককে দুটি করে রচনা জমা দিতে হবে।",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "correctIndex": 2,
+        "explanation": "'Each of the + plural noun' always takes a singular verb ('is')."
+      },
+      {
+        "id": "qg_3",
+        "question": "Preposition + Gerund: 'The faculty is dedicated to ___ research standards.'",
+        "questionBn": "অনুষদটি গবেষণার মান উন্নয়নে নিবেদিত।",
+        "options": [
+          "elevate",
+          "elevating",
+          "elevated",
+          "be elevate"
+        ],
+        "correctIndex": 1,
+        "explanation": "'Dedicated to' contains the preposition 'to', requiring the gerund 'elevating'."
+      }
+    ]
+  },
+  {
+    "id": "q_foundation_a1_a2",
+    "topic": "A1–A2 Foundation: Everyday Grammar and Vocabulary",
+    "topicBn": "A1–A2 ভিত্তি: দৈনন্দিন গ্রামার ও শব্দভাণ্ডার",
+    "level": "A1–A2",
+    "questions": [
+      {
+        "id": "qfa_1",
+        "question": "She ___ breakfast at seven every morning.",
+        "questionBn": "সে প্রতিদিন সকালে সাতটায় নাশতা ___.",
+        "options": ["eat", "eats", "eating", "eaten"],
+        "correctIndex": 1,
+        "explanation": "She is third-person singular, so the Present Simple verb takes -s.",
+        "explanationBn": "She তৃতীয় পুরুষ একবচন, তাই Present Simple-এ verb-এর সঙ্গে -s বসে।"
+      },
+      {
+        "id": "qfa_2",
+        "question": "Look! The children ___ in the garden now.",
+        "questionBn": "দেখো! শিশুরা এখন বাগানে ___.",
+        "options": ["play", "plays", "are playing", "played"],
+        "correctIndex": 2,
+        "explanation": "'Now' signals Present Continuous: are + verb-ing.",
+        "explanationBn": "'Now' এখন চলমান কাজ বোঝায়, তাই are + verb-ing ব্যবহৃত হয়েছে।"
+      },
+      {
+        "id": "qfa_3",
+        "question": "I saw ___ elephant at the zoo.",
+        "questionBn": "আমি চিড়িয়াখানায় ___ হাতি দেখেছি।",
+        "options": ["a", "an", "the", "no article"],
+        "correctIndex": 1,
+        "explanation": "Elephant begins with a vowel sound, so we use 'an'.",
+        "explanationBn": "Elephant শব্দটি vowel sound দিয়ে শুরু, তাই 'an' বসে।"
+      },
+      {
+        "id": "qfa_4",
+        "question": "There ___ two books on the table.",
+        "questionBn": "টেবিলের ওপর দুটি বই ___.",
+        "options": ["is", "am", "are", "be"],
+        "correctIndex": 2,
+        "explanation": "The plural noun 'two books' takes 'are'.",
+        "explanationBn": "'Two books' বহুবচন, তাই 'are' ব্যবহৃত হয়।"
+      },
+      {
+        "id": "qfa_5",
+        "question": "Choose the opposite of 'early'.",
+        "questionBn": "'Early'-এর বিপরীত শব্দটি বাছুন।",
+        "options": ["soon", "late", "quick", "first"],
+        "correctIndex": 1,
+        "explanation": "Late means after the expected time; it is the opposite of early.",
+        "explanationBn": "Late অর্থ নির্ধারিত সময়ের পরে, তাই এটি early-এর বিপরীত।"
+      },
+      {
+        "id": "qfa_6",
+        "question": "We ___ to the library yesterday.",
+        "questionBn": "আমরা গতকাল লাইব্রেরিতে ___.",
+        "options": ["go", "goes", "went", "going"],
+        "correctIndex": 2,
+        "explanation": "'Yesterday' requires the Past Simple form 'went'.",
+        "explanationBn": "'Yesterday' অতীত বোঝায়, তাই go-এর Past Simple রূপ 'went' হবে।"
+      },
+      {
+        "id": "qfa_7",
+        "question": "You ___ drink enough water every day.",
+        "questionBn": "তোমার প্রতিদিন যথেষ্ট পানি ___।",
+        "options": ["should", "should to", "shoulds", "are should"],
+        "correctIndex": 0,
+        "explanation": "The modal 'should' is followed by the base verb without 'to'.",
+        "explanationBn": "Modal 'should'-এর পরে 'to' ছাড়া verb-এর মূল রূপ বসে।"
+      },
+      {
+        "id": "qfa_8",
+        "question": "This exercise is ___ than the last one.",
+        "questionBn": "এই অনুশীলনটি আগেরটির চেয়ে ___.",
+        "options": ["easy", "easier", "easiest", "more easy"],
+        "correctIndex": 1,
+        "explanation": "The comparative form of the short adjective 'easy' is 'easier'.",
+        "explanationBn": "ছোট adjective easy-এর comparative form হলো easier।"
+      },
+      {
+        "id": "qfa_9",
+        "question": "Please ___ your name at the top of the page.",
+        "questionBn": "অনুগ্রহ করে পাতার ওপরে তোমার নাম ___.",
+        "options": ["write", "writes", "writing", "wrote"],
+        "correctIndex": 0,
+        "explanation": "An imperative sentence uses the base verb: write.",
+        "explanationBn": "আদেশসূচক বাক্যে verb-এর মূল রূপ ব্যবহৃত হয়: write।"
+      },
+      {
+        "id": "qfa_10",
+        "question": "I have lived here ___ 2022.",
+        "questionBn": "আমি ২০২২ ___ এখানে বসবাস করছি।",
+        "options": ["for", "since", "during", "at"],
+        "correctIndex": 1,
+        "explanation": "Since is used before a starting point in time, such as 2022.",
+        "explanationBn": "২০২২ একটি starting point, তাই এর আগে since বসে।"
+      }
+    ]
+  }
+]

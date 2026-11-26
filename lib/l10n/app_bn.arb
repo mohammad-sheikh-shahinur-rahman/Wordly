@@ -1,0 +1,56 @@
+{
+  "appTitle": "Wordly",
+  "appTagline": "শব্দের বাইরে শিখুন।",
+  "subTagline": "ইংরেজি শিখুন। আত্মবিশ্বাসের সাথে বলুন।",
+
+  "navHome": "হোম",
+  "navLearn": "শিখুন",
+  "navPractice": "অনুশীলন",
+  "navProgress": "অগ্রগতি",
+  "navProfile": "প্রোফাইল",
+
+  "greetingUser": "হ্যালো, শিক্ষার্থী! 👋",
+  "greetingSubtitle": "আজকে আপনার ভোকাবুলারি এবং আত্মবিশ্বাস বাড়াতে প্রস্তুত?",
+  "continueLearning": "পড়া চালিয়ে যান",
+  "wordOfTheDay": "আজকের গুরুত্বপূর্ণ শব্দ",
+  "quickPractice": "দ্রুত অনুশীলন",
+
+  "tabVocabulary": "ভোকাবুলারি SM-2",
+  "tabGrammar": "গ্রামার একাডেমি",
+  "tapCardToFlip": "অর্থ ও বাংলা ব্যাখ্যা দেখতে কার্ডে ট্যাপ করুন",
+  "showBengaliTranslation": "বাংলা অর্থ দেখান",
+  "hideBengaliTranslation": "বাংলা অর্থ লুকান",
+
+  "rateAgain": "আবার",
+  "rateHard": "কঠিন",
+  "rateGood": "ভালো",
+  "rateEasy": "সহজ",
+
+  "tabSpeaking": "স্পিকিং",
+  "tabListening": "লিসেনিং",
+  "tabReadingWriting": "রিডিং ও রাইটিং",
+
+  "speakingInstruction": "বাক্যটি শুনুন, তারপর মাইকে চাপ দিয়ে উচ্চারণ অনুশীলন করুন।",
+  "tapToSpeak": "কথা বলতে মাইকে চাপ দিন",
+  "listeningToSpeech": "শোনা বন্ধ করতে চাপ দিন",
+
+  "analyticsTitle": "শিক্ষা বিশ্লেষণ",
+  "currentStreak": "বর্তমান স্ট্রাইক",
+  "wordsLearned": "শেখা শব্দ সংখ্যা",
+  "bestStreak": "সর্বোচ্চ স্ট্রাইক",
+  "cefrLevel": "CEFR লেভেল",
+  "recentQuizResults": "সাম্প্রতিক কুইজ ফলাফল",
+
+  "profileTitle": "প্রোফাইল ও পছন্দসমূহ",
+  "appLanguage": "অ্যাপের ভাষা",
+  "selectLanguage": "অ্যাপ্লিকেশন ভাষা নির্বাচন করুন",
+  "languageEnglish": "English",
+  "languageBengali": "বাংলা",
+  "dailyReminder": "দৈনিক অনুস্মারক",
+  "aboutWordly": "Wordly সম্পর্কে",
+  "privacyPolicy": "গোপনীয়তা নীতি",
+
+  "chooseLanguageTitle": "আপনার ভাষা নির্বাচন করুন",
+  "chooseLanguageSubtitle": "আপনার পছন্দের ভাষায় ইংরেজি শিক্ষা সহজ করুন",
+  "btnContinue": "চালিয়ে যান"
+}

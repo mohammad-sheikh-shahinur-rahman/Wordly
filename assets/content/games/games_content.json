@@ -1,0 +1,562 @@
+{
+  "wordSearch": [
+    {
+      "id": "ws1",
+      "targetWords": ["ELOQUENT", "RESILIENT", "PRAGMATIC", "METICULOUS"],
+      "grid": [
+        ["E", "L", "O", "Q", "U", "E", "N", "T"],
+        ["R", "E", "S", "I", "L", "I", "E", "N"],
+        ["P", "R", "A", "G", "M", "A", "T", "I"],
+        ["M", "E", "T", "I", "C", "U", "L", "O"],
+        ["U", "S", "X", "Y", "Z", "A", "B", "C"],
+        ["V", "W", "K", "L", "M", "N", "O", "P"],
+        ["Q", "R", "S", "T", "U", "V", "W", "X"],
+        ["Y", "Z", "A", "B", "C", "D", "E", "F"]
+      ]
+    },
+    {
+      "id": "ws2",
+      "targetWords": ["ACADEMIC", "SCHOLAR", "FLUENCY", "GRAMMAR"],
+      "grid": [
+        ["A", "C", "A", "D", "E", "M", "I", "C"],
+        ["S", "C", "H", "O", "L", "A", "R", "X"],
+        ["F", "L", "U", "E", "N", "C", "Y", "Y"],
+        ["G", "R", "A", "M", "M", "A", "R", "Z"],
+        ["B", "O", "O", "K", "L", "E", "T", "A"],
+        ["R", "E", "A", "D", "I", "N", "G", "B"],
+        ["P", "E", "N", "C", "I", "L", "S", "C"],
+        ["S", "T", "U", "D", "E", "N", "T", "D"]
+      ]
+    }
+  ],
+  "crossword": [
+    {
+      "id": "cw1",
+      "cluesAcross": [
+        {"num": 1, "clue": "Fluent and persuasive in speech", "clueBn": "কথা বলায় বা লেখায় অত্যন্ত সাবলীল", "answer": "ELOQUENT"}
+      ],
+      "cluesDown": [
+        {"num": 2, "clue": "Dealing with things realistically", "clueBn": "বাস্তবসম্মত ও ব্যবহারিক", "answer": "PRAGMATIC"}
+      ]
+    },
+    {
+      "id": "cw2",
+      "cluesAcross": [
+        {"num": 1, "clue": "Able to withstand difficulties and recover quickly", "clueBn": "কঠিন পরিস্থিতি থেকে দ্রুত ঘুরে দাঁড়াতে সক্ষম", "answer": "RESILIENT"}
+      ],
+      "cluesDown": [
+        {"num": 2, "clue": "Great attention to detail and accuracy", "clueBn": "খুব সতর্ক ও পুঙ্খানুপুঙ্খ", "answer": "METICULOUS"}
+      ]
+    }
+  ],
+  "scramble": [
+    {
+      "id": "sc1",
+      "scrambled": "NTUEQLEO",
+      "answer": "ELOQUENT",
+      "hintEn": "Fluent in speaking or writing.",
+      "hintBn": "কথা বলায় বা লেখায় অত্যন্ত সাবলীল ও স্পষ্ট।"
+    },
+    {
+      "id": "sc2",
+      "scrambled": "LIENTISRE",
+      "answer": "RESILIENT",
+      "hintEn": "Able to recover quickly from difficulty.",
+      "hintBn": "কঠিন পরিস্থিতি থেকে দ্রুত ঘুরে দাঁড়াতে সক্ষম।"
+    },
+    {
+      "id": "sc3",
+      "scrambled": "RAPMGTACI",
+      "answer": "PRAGMATIC",
+      "hintEn": "Dealing with problems sensibly rather than following theoretical ideas.",
+      "hintBn": "বাস্তবধর্মী ও প্রায়োগিক চিন্তা।"
+    },
+    {
+      "id": "sc4",
+      "scrambled": "CUMETILOUS",
+      "answer": "METICULOUS",
+      "hintEn": "Showing extreme care and concern for details.",
+      "hintBn": "অতি সূক্ষ্ম ও নিখুঁত কাজের অধিকারী।"
+    }
+  ],
+  "memoryMatch": [
+    {
+      "pairs": [
+        {"en": "Eloquent", "bn": "বাকপটু, সাবলীল"},
+        {"en": "Resilient", "bn": "সহনশীল, স্থিতিস্থাপক"},
+        {"en": "Pragmatic", "bn": "বাস্তবসম্মত"},
+        {"en": "Meticulous", "bn": "অতি নিখুঁত, সূক্ষ্ম"},
+        {"en": "Ubiquitous", "bn": "সর্বব্যাপী"},
+        {"en": "Perseverance", "bn": "দৃঢ় অধ্যবসায়"}
+      ]
+    }
+  ],
+  "spellingBee": [
+    {
+      "id": "sb1",
+      "word": "Meticulous",
+      "ipa": "/məˈtɪk.jə.ləs/",
+      "definition": "Showing great attention to detail; very careful and precise.",
+      "definitionBn": "ছোট ছোট প্রতিটি বিষয়ে অত্যন্ত যত্নশীল ও নিখুঁত।"
+    },
+    {
+      "id": "sb2",
+      "word": "Resilient",
+      "ipa": "/rɪˈzɪl.jənt/",
+      "definition": "Able to withstand or recover quickly from difficult conditions.",
+      "definitionBn": "কঠিন পরিস্থিতি থেকে দ্রুত সামলে উঠতে পারার ক্ষমতা।"
+    },
+    {
+      "id": "sb3",
+      "word": "Conscientious",
+      "ipa": "/ˌkɒn.ʃiˈen.ʃəs/",
+      "definition": "Wishing to do one's work or duty thoroughly and well.",
+      "definitionBn": "কর্তব্যপরায়ণ এবং নিষ্ঠাবান।"
+    },
+    {
+      "id": "sb4",
+      "word": "Perseverance",
+      "ipa": "/ˌpɜː.sɪˈvɪə.rəns/",
+      "definition": "Persistence in doing something despite difficulty or delay.",
+      "definitionBn": "অবিরাম সাধনা বা একনিষ্ঠ অধ্যবসায়।"
+    }
+  ],
+  "grammarQuest": [
+    {
+      "id": "gq1",
+      "prompt": "By the time the police arrived, the suspect ___ away.",
+      "promptBn": "পুলিশ পৌঁছানোর আগেই সন্দেহভাজন ব্যক্তিটি ___।",
+      "options": ["ran", "had run", "has run", "was running"],
+      "correctIndex": 1,
+      "hintEn": "Earlier completed action in the past requires Past Perfect.",
+      "hintBn": "অতীতের ঘটনাগুলোর মধ্যে আগের ঘটনাটিতে Past Perfect (had + V3) ব্যবহৃত হয়।",
+      "explanationEn": "'Had run' is Past Perfect, indicating the escape occurred prior to the police arrival.",
+      "explanationBn": "পুলিশ আসার পূর্বে পলায়ন সম্পন্ন হওয়ায় Past Perfect 'had run' সঠিক।"
+    },
+    {
+      "id": "gq2",
+      "prompt": "If he ___ harder, he would have passed the examination.",
+      "promptBn": "যদি সে আরও কঠোর পরিশ্রম করত, তবে সে পরীক্ষায় উত্তীর্ণ হতো।",
+      "options": ["studied", "had studied", "studies", "would study"],
+      "correctIndex": 1,
+      "hintEn": "Third conditional requires Past Perfect in the if-clause.",
+      "hintBn": "Third conditional-এর if-ক্লজে Past Perfect (had + V3) বসে।",
+      "explanationEn": "Third Conditional structure: If + Past Perfect, would have + past participle.",
+      "explanationBn": "অতীতের অসম্ভব শর্ত বোঝাতে if + had + V3 ব্যবহৃত হয়।"
+    },
+    {
+      "id": "gq3",
+      "prompt": "Rarely ___ such an articulate presentation on environmental conservation.",
+      "promptBn": "পরিবেশ সংরক্ষণের ওপর এমন সাবলীল উপস্থাপনা আমরা খুব কমই ___।",
+      "options": ["we hear", "we have heard", "have we heard", "we did hear"],
+      "correctIndex": 2,
+      "hintEn": "Negative inversion at sentence start requires auxiliary verb before subject.",
+      "hintBn": "বাক্যের শুরুতে Rarely বসলে Subject-এর আগে সাহায্যকারী verb বসে।",
+      "explanationEn": "Negative adverb 'Rarely' triggers subject-auxiliary inversion: 'Rarely have we heard'.",
+      "explanationBn": "নেগেটিভ অ্যাডভার্ব ইনভার্সনে সাহায্যকারী verb আগে বসে।"
+    }
+  ],
+  "guessWord": [
+    {
+      "id": "gw1",
+      "word": "ITINERARY",
+      "clueEn": "A planned route or journey, including dates and places to visit.",
+      "clueBn": "ভ্রমণের স্থান ও তারিখসহ পরিকল্পিত সফরসূচি।"
+    },
+    {
+      "id": "gw2",
+      "word": "EQUANIMITY",
+      "clueEn": "Mental calmness, composure, and evenness of temper, especially in a difficult situation.",
+      "clueBn": "কঠিন পরিস্থিতিতেও মানসিক স্থিরতা ও ধীরতা বজায় রাখা।"
+    },
+    {
+      "id": "gw3",
+      "word": "PERSEVERANCE",
+      "clueEn": "Continued effort to do or achieve something despite difficulties or obstacles.",
+      "clueBn": "বাধার মুখেও অবিচল নিষ্ঠা ও অধ্যবসায়।"
+    }
+  ],
+  "quizBattle": [
+    {
+      "id": "qb1",
+      "prompt": "What is the synonym of 'Pragmatic'?",
+      "promptBn": "'Pragmatic' শব্দের সমার্থক শব্দ কোনটি?",
+      "options": ["Idealistic", "Practical", "Careless", "Hesitant"],
+      "correctIndex": 1,
+      "hintEn": "Relates to sensible real-world action.",
+      "hintBn": "বাস্তব দুনিয়ার ব্যবহারিক ক্ষেত্রের সাথে সম্পর্কিত।",
+      "explanationEn": "'Pragmatic' means dealing with things realistically, synonymous with 'Practical'.",
+      "explanationBn": "'Pragmatic' শব্দের অর্থ বাস্তবসম্মত বা ব্যবহারিক, যার সমার্থক হলো 'Practical'।"
+    },
+    {
+      "id": "qb2",
+      "prompt": "Identify the passive form: 'The committee approved the academic curriculum.'",
+      "promptBn": "বাক্যটির সঠিক Passive form চিহ্নিত করুন:",
+      "options": [
+        "The academic curriculum was approved by the committee.",
+        "The academic curriculum had approved by the committee.",
+        "The academic curriculum is approved by the committee.",
+        "The academic curriculum will be approved by the committee."
+      ],
+      "correctIndex": 0,
+      "hintEn": "Past simple passive: was/were + past participle.",
+      "hintBn": "Past Simple-এর প্যাসিভ গঠনে was/were + V3 বসে।",
+      "explanationEn": "Past Simple active 'approved' becomes 'was approved' in passive voice.",
+      "explanationBn": "Past Simple টেন্সের সঠিক প্যাসিভ স্ট্রাকচার 'was approved'।"
+    },
+    {
+      "id": "qb3",
+      "prompt": "Choose the correct preposition: 'She is capable ___ achieving Cambridge A* grade.'",
+      "promptBn": "সঠিক প্রিপজিশন নির্বাচন করুন:",
+      "options": ["for", "of", "to", "with"],
+      "correctIndex": 1,
+      "hintEn": "Appropriate preposition after 'capable' is 'of'.",
+      "hintBn": "'capable'-এর পর Appropriate Preposition হিসেবে 'of' বসে।",
+      "explanationEn": "'Capable of' is the fixed grammatical collocation.",
+      "explanationBn": "'Capable'-এর সাথে সর্বদা 'of' বসে।"
+    }
+  ],
+  "idiomDetective": [
+    {
+      "id": "id1",
+      "prompt": "Before starting the formal workshop, a funny joke helped 'break the ice'. What does the idiom mean?",
+      "promptBn": "ওয়ার্কশপের শুরুতে একটি মজার জোকস 'break the ice' করতে সাহায্য করেছে। রূপকটির অর্থ কী?",
+      "options": ["Melt frozen water", "Relieve tension and start conversation", "Cancel the event", "Argue with participants"],
+      "correctIndex": 1,
+      "hintEn": "Relates to making people feel comfortable in an uncomfortable environment.",
+      "hintBn": "অপরিচিত পরিবেশে অস্বস্তি দূর করতে সাহায্য করা।",
+      "explanationEn": "'Break the ice' means to relieve tension and get conversation started in a social setting.",
+      "explanationBn": "'Break the ice' কথাটির অর্থ হলো নতুন পরিবেশে মানুষের অস্বস্তি দূর করে কথা শুরু করা।"
+    },
+    {
+      "id": "id2",
+      "prompt": "After days of hesitation, he decided to 'bite the bullet' and face the challenging examination. Meaning?",
+      "promptBn": "'Bite the bullet' বাগধারাটির সঠিক অর্থ কী?",
+      "options": ["Eat metal", "Face a difficult situation with courage", "Refuse to take test", "Complain bitterly"],
+      "correctIndex": 1,
+      "hintEn": "To endure a grim situation with bravery.",
+      "hintBn": "সাহসের সাথে অপ্রিয় বা কঠিন সত্যকে মেনে নেওয়া।",
+      "explanationEn": "'Bite the bullet' means to bravely face an inevitable tough situation.",
+      "explanationBn": "কঠিন পরিস্থিতি সাহসের সাথে আলিঙ্গন করা।"
+    },
+    {
+      "id": "id3",
+      "prompt": "Scholars often 'burn the midnight oil' during the examination week. What does it signify?",
+      "promptBn": "'Burn the midnight oil' বাগধারাটি কী নির্দেশ করে?",
+      "options": ["Waste fuel", "Work or study late into the night", "Sleep excessively", "Cause a fire"],
+      "correctIndex": 1,
+      "hintEn": "Study till late night.",
+      "hintBn": "দেরি রাত পর্যন্ত জেগে পড়াশোনা বা কাজ করা।",
+      "explanationEn": "'Burn the midnight oil' means to work or study late into the night.",
+      "explanationBn": "রাত জেগে গভীর মনোযোগ দিয়ে পড়াশোনা করা।"
+    }
+  ],
+  "missingLetters": [
+    {
+      "id": "ml1",
+      "wordWithBlank": "E L _ Q U _ N T",
+      "correctLetters": ["O", "E"],
+      "fullWord": "ELOQUENT",
+      "options": ["O, E", "A, I", "E, U", "U, O"],
+      "hintEn": "Fluent or persuasive in speaking.",
+      "hintBn": "কথা বলায় বা লেখায় অত্যন্ত সাবলীল ও স্পষ্ট।"
+    },
+    {
+      "id": "ml2",
+      "wordWithBlank": "P R _ G M _ T I C",
+      "correctLetters": ["A", "A"],
+      "fullWord": "PRAGMATIC",
+      "options": ["A, A", "E, I", "O, A", "A, E"],
+      "hintEn": "Dealing with things sensibly and realistically.",
+      "hintBn": "বাস্তবসম্মত ও বুদ্ধিদীপ্ত।"
+    },
+    {
+      "id": "ml3",
+      "wordWithBlank": "R _ S I L _ E N T",
+      "correctLetters": ["E", "I"],
+      "fullWord": "RESILIENT",
+      "options": ["E, I", "A, E", "I, E", "O, I"],
+      "hintEn": "Recovering quickly from hardship.",
+      "hintBn": "বিপদে ধৈর্যশীল ও প্রতিকূলতায় টিকে থাকতে সক্ষম।"
+    }
+  ],
+  "synonymHunter": [
+    {
+      "id": "sh1",
+      "targetWord": "Meticulous",
+      "options": ["Sloppy", "Thorough", "Vague", "Noisy"],
+      "correctIndex": 1,
+      "hintEn": "Very careful and precise.",
+      "hintBn": "অত্যন্ত যত্নশীল ও নিখুঁত।",
+      "explanationEn": "'Meticulous' and 'Thorough' both mean paying great attention to detail.",
+      "explanationBn": "'Meticulous' এবং 'Thorough' উভয়ের অর্থ অত্যন্ত নিখুঁত ও সম্যক।"
+    },
+    {
+      "id": "sh2",
+      "targetWord": "Articulate",
+      "options": ["Fluent", "Confused", "Hesitant", "Silent"],
+      "correctIndex": 0,
+      "hintEn": "Expressing ideas clearly in speech.",
+      "hintBn": "কথা স্পষ্টভাবে প্রকাশ করতে পারদর্শী।",
+      "explanationEn": "'Articulate' means able to express thoughts and ideas clearly, synonymous with 'Fluent'.",
+      "explanationBn": "'Articulate' অর্থ স্পষ্ট ও সাবলীল বক্তা, যার সমার্থক 'Fluent'।"
+    },
+    {
+      "id": "sh3",
+      "targetWord": "Ubiquitous",
+      "options": ["Rare", "Omnipresent", "Hidden", "Fragile"],
+      "correctIndex": 1,
+      "hintEn": "Found everywhere.",
+      "hintBn": "যা সব স্থানে একযোগে বিদ্যমান।",
+      "explanationEn": "'Ubiquitous' means present everywhere simultaneously, synonymous with 'Omnipresent'.",
+      "explanationBn": "'Ubiquitous' শব্দের সমার্থক হলো 'Omnipresent' (সর্বব্যাপী)।"
+    }
+  ],
+  "antonymChallenge": [
+    {
+      "id": "ac1",
+      "targetWord": "Ambiguous",
+      "options": ["Vague", "Unclear", "Explicit", "Mysterious"],
+      "correctIndex": 2,
+      "hintEn": "Opposite of double-meaning or unclear.",
+      "hintBn": "অস্পষ্ট বা দ্ব্যর্থবোধক শব্দের বিপরীত।",
+      "explanationEn": "'Explicit' means clear and stated in detail, opposite of 'Ambiguous'.",
+      "explanationBn": "'Explicit' শব্দের অর্থ স্পষ্ট বা সুনির্দিষ্ট, যা 'Ambiguous' (অস্পষ্ট)-এর বিপরীত।"
+    },
+    {
+      "id": "ac2",
+      "targetWord": "Arrogant",
+      "options": ["Proud", "Humble", "Boastful", "Superior"],
+      "correctIndex": 1,
+      "hintEn": "Opposite of having an exaggerated sense of self-importance.",
+      "hintBn": "অহংকারী শব্দের বিপরীত হলো বিনয়ী।",
+      "explanationEn": "'Humble' means having a modest estimate of one's importance, opposite of 'Arrogant'.",
+      "explanationBn": "'Arrogant' (অহংকারী)-এর বিপরীত হলো 'Humble' (বিনয়ী)।"
+    },
+    {
+      "id": "ac3",
+      "targetWord": "Transient",
+      "options": ["Temporary", "Permanent", "Fleeting", "Brief"],
+      "correctIndex": 1,
+      "hintEn": "Opposite of lasting only for a short time.",
+      "hintBn": "ক্ষণস্থায়ী শব্দের বিপরীত হলো চিরস্থায়ী।",
+      "explanationEn": "'Permanent' means lasting indefinitely, opposite of 'Transient'.",
+      "explanationBn": "'Transient' (ক্ষণস্থায়ী)-এর বিপরীত হলো 'Permanent' (স্থায়ী)।"
+    }
+  ],
+  "oddOneOut": [
+    {
+      "id": "ooo1",
+      "options": ["Fluent", "Articulate", "Eloquent", "Silent"],
+      "correctIndex": 3,
+      "hintEn": "Three words describe expressive speech; one describes silence.",
+      "hintBn": "তিনটি শব্দ সুন্দর কথা বলা নির্দেশ করে, একটি নীরবতা প্রকাশ করে।",
+      "explanationEn": "'Silent' is the odd one out because all others mean fluent/expressive.",
+      "explanationBn": "'Silent' শব্দটি ভিন্ন অর্থ প্রকাশ করে, বাকিগুলো সাবলীল কথা বলার সমর্থক।"
+    },
+    {
+      "id": "ooo2",
+      "options": ["Joyful", "Ecstatic", "Euphoric", "Despondent"],
+      "correctIndex": 3,
+      "hintEn": "Three words describe high happiness; one describes deep sadness.",
+      "hintBn": "তিনটি শব্দ পরম আনন্দ বোঝায়, একটি গভীর বিষাদ বোঝায়।",
+      "explanationEn": "'Despondent' means disheartened, while all others mean extremely joyful.",
+      "explanationBn": "'Despondent' অর্থ বিষাদগ্রস্ত, বাকি সবগুলো চরম আনন্দময় অবস্থা নির্দেশ করে।"
+    },
+    {
+      "id": "ooo3",
+      "options": ["Analyze", "Synthesize", "Evaluate", "Ignore"],
+      "correctIndex": 3,
+      "hintEn": "Three words are higher-order Bloom's cognitive verbs; one is passive disregard.",
+      "hintBn": "তিনটি শব্দ বিশ্লেষণাত্মক চিন্তা নির্দেশ করে, একটি উপেক্ষা প্রকাশ করে।",
+      "explanationEn": "'Ignore' means disregard, whereas the others are formal analytical cognitive skills.",
+      "explanationBn": "'Ignore' অর্থ উপেক্ষা করা, বাকিগুলো চিন্তাশীল ও শিক্ষাগত দক্ষতা।"
+    }
+  ],
+  "pictureVocab": [
+    {
+      "id": "pv1",
+      "prompt": "Identify the word describing a planned travel route:",
+      "promptBn": "ভ্রমণের স্থান ও সফরসূচি নির্দেশকারী শব্দটি চিহ্নিত করুন:",
+      "options": ["Itinerary", "Passport", "Luggage", "Ticket"],
+      "correctIndex": 0,
+      "hintEn": "Schedule containing dates and places.",
+      "hintBn": "তারিখ ও স্থানসহ পরিকল্পিত সফরসূচি।",
+      "explanationEn": "An 'Itinerary' is a planned route or travel schedule.",
+      "explanationBn": "'Itinerary' হলো পরিকল্পিত ভ্রমণসূচি।"
+    },
+    {
+      "id": "pv2",
+      "prompt": "Identify the term for a high-level academic lecture or seminar:",
+      "promptBn": "উচ্চতর প্রাতিষ্ঠানিক আলোচনা বা গবেষণামূলক সেমিনার নির্দেশক শব্দ:",
+      "options": ["Symposium", "Carnival", "Auction", "Concert"],
+      "correctIndex": 0,
+      "hintEn": "A conference or meeting to discuss a particular subject.",
+      "hintBn": "নির্দিষ্ট বিষয়ের ওপর বিদগ্ধ ব্যক্তিদের আনুষ্ঠানিক সম্মেলন।",
+      "explanationEn": "A 'Symposium' is an academic conference on a specialized topic.",
+      "explanationBn": "'Symposium' হলো বিদগ্ধ ব্যক্তিদের প্রাতিষ্ঠানিক সম্মেলন।"
+    }
+  ],
+  "listeningDetective": [
+    {
+      "id": "ld1",
+      "audioText": "Good morning! Welcome to Wordly Café. What can I get started for you today?",
+      "prompt": "Where does this conversation take place?",
+      "promptBn": "এই কথোপকথনটি কোথায় সংঘটিত হচ্ছে?",
+      "options": ["Airport", "Café", "Library", "Hospital"],
+      "correctIndex": 1,
+      "hintEn": "Listen for 'Wordly Café'.",
+      "hintBn": "'Wordly Café' শব্দটি খেয়াল করুন।",
+      "explanationEn": "The barista greets the customer at Wordly Café.",
+      "explanationBn": "বক্তা কাস্টমারকে Wordly Café-তে স্বাগত জানাচ্ছেন।"
+    },
+    {
+      "id": "ld2",
+      "audioText": "Attention passengers on flight BA245 to London Heathrow, please proceed immediately to Gate 12 for boarding.",
+      "prompt": "What location is announced?",
+      "promptBn": "কোন স্থানের ঘোষণা দেওয়া হচ্ছে?",
+      "options": ["Train Station", "International Airport", "Bus Terminal", "Harbor"],
+      "correctIndex": 1,
+      "hintEn": "Flight BA245, Gate 12, boarding.",
+      "hintBn": "ফ্লাইট, গেট এবং বোর্ডিং শব্দগুলো খেয়াল করুন।",
+      "explanationEn": "The announcement refers to flight boarding at an airport.",
+      "explanationBn": "ফ্লাইটে উঠার বোর্ডিং ঘোষণা বিমানবন্দরকে নির্দেশ করে।"
+    }
+  ],
+  "pronunciationChallenge": [
+    {
+      "id": "pc1",
+      "targetSentence": "We must collaborate pragmatic solutions for academic growth.",
+      "targetSentenceBn": "একাডেমিক উন্নতির জন্য আমাদের বাস্তবসম্মত যৌথ সমাধান নিয়ে কাজ করতে হবে।"
+    },
+    {
+      "id": "pc2",
+      "targetSentence": "Consistent articulation and meticulous practice lead to complete fluency.",
+      "targetSentenceBn": "নিয়মিত স্পষ্ট উচ্চারণ এবং সূক্ষ্ম অনুশীলন পূর্ণাঙ্গ সাবলীলতা এনে দেয়।"
+    }
+  ],
+  "verbTenseRace": [
+    {
+      "id": "vtr1",
+      "baseVerb": "Drink",
+      "prompt": "Convert 'I drink coffee' to Past Simple:",
+      "promptBn": "'I drink coffee' বাক্যটিকে Past Simple-এ রূপান্তর করুন:",
+      "options": ["I drank coffee", "I have drunk coffee", "I am drinking coffee", "I will drink coffee"],
+      "correctIndex": 0,
+      "hintEn": "Past tense form of 'drink' is 'drank'.",
+      "hintBn": "'drink' ভার্বের অতীত রূপ (V2) হলো 'drank'।",
+      "explanationEn": "'I drank coffee' is the Past Simple form.",
+      "explanationBn": "'I drank coffee' বাক্যটি সঠিক Past Simple রূপ।"
+    },
+    {
+      "id": "vtr2",
+      "baseVerb": "Write",
+      "prompt": "Convert 'She writes an essay' to Present Perfect:",
+      "promptBn": "'She writes an essay' বাক্যটিকে Present Perfect-এ রূপান্তর করুন:",
+      "options": ["She wrote an essay", "She has written an essay", "She is writing an essay", "She will write an essay"],
+      "correctIndex": 1,
+      "hintEn": "Present Perfect formula: has/have + past participle (written).",
+      "hintBn": "Present Perfect-এর নিয়ম: has/have + V3 (written)।",
+      "explanationEn": "'She has written an essay' correctly uses has + V3.",
+      "explanationBn": "সঠিক Present Perfect রূপ হলো 'She has written an essay'।"
+    },
+    {
+      "id": "vtr3",
+      "baseVerb": "Begin",
+      "prompt": "What is the past participle (V3) of 'Begin'?",
+      "promptBn": "'Begin' ভার্বের Past Participle (V3) রূপ কোনটি?",
+      "options": ["Began", "Begun", "Beginning", "Begins"],
+      "correctIndex": 1,
+      "hintEn": "Begin -> Began -> Begun.",
+      "hintBn": "V1 Begin, V2 Began, V3 Begun.",
+      "explanationEn": "'Begun' is the past participle form of 'begin'.",
+      "explanationBn": "'Begin'-এর V3 রূপ হলো 'Begun'।"
+    }
+  ],
+  "phrasalVerbQuest": [
+    {
+      "id": "pvq1",
+      "prompt": "The research team will ___ a series of experiments tomorrow.",
+      "promptBn": "গবেষক দল আগামীকাল একাধিক পরীক্ষা ___ করবেন।",
+      "options": ["carry out", "carry on", "carry away", "carry off"],
+      "correctIndex": 0,
+      "hintEn": "Means to execute or perform a task.",
+      "hintBn": "কোন পরীক্ষা বা কাজ সম্পাদন করা অর্থ প্রকাশ করে।",
+      "explanationEn": "'Carry out' means to perform or execute a task.",
+      "explanationBn": "'Carry out' ফ্রেসাল ভার্বটির অর্থ হলো কাজ বা পরীক্ষা সম্পাদন করা।"
+    },
+    {
+      "id": "pvq2",
+      "prompt": "Never ___ your dreams despite facing temporary failures.",
+      "promptBn": "সাময়িক ব্যর্থতার মুখেও কখনো তোমার স্বপ্ন ___ করবে না।",
+      "options": ["give in", "give up", "give away", "give off"],
+      "correctIndex": 1,
+      "hintEn": "Means to stop trying or surrender.",
+      "hintBn": "হাল ছেড়ে দেওয়া বা ত্যাগ করা অর্থ প্রকাশ করে।",
+      "explanationEn": "'Give up' means to stop making an effort.",
+      "explanationBn": "'Give up' অর্থ কোনো কাজে হাল ছেড়ে দেওয়া।"
+    },
+    {
+      "id": "pvq3",
+      "prompt": "Due to heavy thunderstorms, the committee decided to ___ the sports tournament.",
+      "promptBn": "প্রবল ঝড়ের কারণে কমিটি টুর্নামেন্টটি ___ করার সিদ্ধান্ত নিয়েছে।",
+      "options": ["call off", "call for", "call on", "call out"],
+      "correctIndex": 0,
+      "hintEn": "Means to cancel an event.",
+      "hintBn": "কোনো অনুষ্ঠান বাতিল করা অর্থ প্রকাশ করে।",
+      "explanationEn": "'Call off' means to cancel.",
+      "explanationBn": "'Call off' ফ্রেসাল ভার্বের অর্থ হলো বাতিল করা।"
+    }
+  ],
+  "readingMystery": [
+    {
+      "id": "rm1",
+      "storyTitle": "The Lost Manuscript Clue",
+      "storyText": "Dr. Sarah discovered a meticulous handwritten document inside the ancient library. The itinerary mentioned three cities: London, Oxford, and Cambridge. However, the author left an ambiguous signature at the end.",
+      "prompt": "How many cities were mentioned in the author's itinerary?",
+      "promptBn": "লেখক কর্তৃক প্রস্তুতকৃত ভ্রমণসূচিতে কয়টি শহরের নাম উল্লেখ ছিল?",
+      "options": ["Two", "Three", "Four", "Five"],
+      "correctIndex": 1,
+      "hintEn": "Count: London, Oxford, and Cambridge.",
+      "hintBn": "লন্ডন, অক্সফোর্ড ও কেমব্রিজ শহরগুলো গুনে দেখুন।",
+      "explanationEn": "The story explicitly names three cities: London, Oxford, and Cambridge.",
+      "explanationBn": "গল্পটিতে স্পষ্ট করে তিনটি শহরের নাম (লন্ডন, অক্সফোর্ড, কেমব্রিজ) দেওয়া হয়েছে।"
+    },
+    {
+      "id": "rm2",
+      "storyTitle": "The Clock Tower Key",
+      "storyText": "At midnight, the quiet scholar unlocked the brass cabinet using an ancient iron key. Inside lay an eloquent letter from 1892 and a golden compass pointing due North.",
+      "prompt": "What two items were found inside the cabinet?",
+      "promptBn": "ক্যাবিনেটের ভেতর কোন দুটি বস্তু পাওয়া গিয়েছিল?",
+      "options": ["A letter and a compass", "A diary and a watch", "A book and a coin", "A map and a pen"],
+      "correctIndex": 0,
+      "hintEn": "Look for the letter and the golden compass.",
+      "hintBn": "চিঠি এবং কম্পাস শব্দ দুটি খুঁজুন।",
+      "explanationEn": "The text states: 'Inside lay an eloquent letter... and a golden compass'.",
+      "explanationBn": "পাঠ্যটিতে স্পষ্ট উল্লেখ আছে: একটি চিঠি ও একটি সোনার কম্পাস পাওয়া গিয়েছিল।"
+    }
+  ],
+  "sentenceBuilder": [
+    {
+      "id": "sb1",
+      "tokens": ["Consequently,", "analytical", "adaptability", "enables", "scholars", "to", "innovate."],
+      "correctSentence": "Consequently, analytical adaptability enables scholars to innovate.",
+      "hintEn": "Begin with the formal transitional discourse marker 'Consequently,'.",
+      "hintBn": "ফর্মাল কানেক্টর 'Consequently,' দিয়ে বাক্যটি শুরু করুন।"
+    },
+    {
+      "id": "sb2",
+      "tokens": ["Seldom", "have", "we", "witnessed", "such", "resilient", "dedication."],
+      "correctSentence": "Seldom have we witnessed such resilient dedication.",
+      "hintEn": "Apply negative inversion: 'Seldom' followed by auxiliary verb 'have'.",
+      "hintBn": "নেগেটিভ ইনভার্সন নিয়ম অনুযায়ী 'Seldom'-এর পরেই সাহায্যকারী ভার্ব 'have' বসান।"
+    },
+    {
+      "id": "sb3",
+      "tokens": ["Notwithstanding", "the", "formidable", "challenges,", "she", "persevered", "diligently."],
+      "correctSentence": "Notwithstanding the formidable challenges, she persevered diligently.",
+      "hintEn": "Start with the formal preposition 'Notwithstanding'.",
+      "hintBn": "উচ্চমানের ফর্মাল প্রিপজিশন 'Notwithstanding' দিয়ে বাক্যটি শুরু করুন।"
+    }
+  ]
+}
